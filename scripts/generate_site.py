@@ -756,6 +756,12 @@ def extract_product_specs(product: dict) -> dict:
     }
 
 
+def get_product_seo_title(product: dict, cat: dict) -> str:
+    specs = extract_product_specs(product)
+    guide = PILLAR_PRODUCT_GUIDES.get(product["id"]) or build_dynamic_product_guide(product, cat, specs)
+    return guide["title"]
+
+
 def generate_product_page(product: dict, cat: dict, related: list, categories: list) -> str:
     crumbs = [
         ("ホーム", "/"),
@@ -783,6 +789,18 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
         for q, a in faqs
     )
+    related_articles = [
+        a for a in MATOME_ARTICLES if a["category"] == product["category"]
+    ][:3]
+    if len(related_articles) < 3:
+        related_articles += [
+            a for a in MATOME_ARTICLES if a not in related_articles
+        ][: 3 - len(related_articles)]
+    related_articles_html = "".join(
+        f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
+        for a in related_articles
+    )
+
     guide_html = guide.get("guide_html", "")
 
     related_html = ""
@@ -868,6 +886,12 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </section>
 
         {guide_html}
+
+        <section>
+          <h2 class="section-title">この悩みに関連する特集記事</h2>
+          <ul style="padding-left:20px;">{related_articles_html}</ul>
+          <p style="margin-top:8px;"><a class="read-more" href="/categories/{cat['slug']}/">{esc(cat['name'])}の全商品を比較する →</a></p>
+        </section>
 
         <section>
           <h2 class="section-title">よくある質問（FAQ）</h2>
@@ -960,15 +984,18 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
                 matched.append(p)
     matched = matched[:5]
 
+    cat_map = {c["slug"]: c for c in categories}
     prod_cards = ""
     for p in matched:
+        p_cat = cat_map.get(p["category"], categories[0])
+        p_anchor = get_product_seo_title(p, p_cat)
         prod_cards += f"""
         <article class="card">
           <a href="/products/{p['id']}/" class="card-img-wrap">
             <img src="{esc(p['image'])}" alt="{esc(p['name'])}" loading="lazy" />
           </a>
           <div class="card-body">
-            <h3 class="card-title"><a href="/products/{p['id']}/">{esc(p['name'])}</a></h3>
+            <h3 class="card-title"><a href="/products/{p['id']}/">{esc(p_anchor)}</a></h3>
             <div class="card-price">{esc(format_price(p['price']))}</div>
             <a class="btn btn-primary" style="margin-top:10px;padding:8px 12px;font-size:0.85rem;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a>
           </div>
@@ -1020,12 +1047,14 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
 
     top3_rows = ""
     for idx, p in enumerate(matched[:3], 1):
+        p_cat = cat_map.get(p["category"], categories[0])
+        p_anchor = get_product_seo_title(p, p_cat)
         p_desc = " ".join(p.get("description", "").split())
         short_point = (p_desc[:55] + "…") if len(p_desc) > 55 else (p_desc or f"{article['category']}周りの整理に便利")
         top3_rows += f"""
         <tr>
           <td><strong>{idx}位</strong></td>
-          <td><a href="/products/{p['id']}/">{esc(p['name'])}</a></td>
+          <td><a href="/products/{p['id']}/">{esc(p_anchor)}</a></td>
           <td style="white-space:nowrap;font-weight:700;color:var(--primary-dark);">{esc(format_price(p['price']))}</td>
           <td>{esc(short_point)}</td>
           <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a></td>
