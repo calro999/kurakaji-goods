@@ -765,7 +765,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     base_name = product["name"].split("｜")[0].strip()
     guide = PILLAR_PRODUCT_GUIDES.get(product["id"], {})
-    page_h1 = guide.get("title", f"{base_name}の効果・使い方は？向く人・デメリットと仕様まとめ")
+    page_h1 = guide.get("title", f"{cat['name']}の「片付かない・使いにくい」を解決｜{base_name}の使い方と特徴")
     specs = extract_product_specs(product)
     good_for = guide.get("good_for", f"{cat['name']}周りの使い勝手を見直したい方、{base_name}を手軽に取り入れたい方")
     bad_for = guide.get("bad_for", "設置場所のサイズや用途が合わない場合、業務用の高耐久仕様を求める方")
@@ -836,7 +836,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </div>
 
         <section>
-          <h2 class="section-title">こんな方・シーンにおすすめ</h2>
+          <h2 class="section-title">{esc(cat['name'])}の悩みを解決するポイント（{esc(base_name)}）</h2>
           <p>「{esc(product['name'])}」は、{esc(cat['name'])}周りの使い勝手を見直したい方や、日々の片付け・暮らしの作業を少しでもスムーズにしたい方に向いているアイテムです。{esc(short_desc)}</p>
         </section>
 
