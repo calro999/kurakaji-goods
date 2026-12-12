@@ -529,7 +529,7 @@ def render_layout(
       <div class="footer-grid">
         <div>
           <strong>{esc(SITE_NAME)}</strong>
-          <p>毎日の暮らしを少し快適にする便利グッズ・収納雑貨をご紹介しています。商品のご購入は公式BASEショップにて承っております。</p>
+          <p>「{esc(title.split('｜')[0])}」をご覧いただきありがとうございます。毎日の暮らしを少し快適にする便利グッズ・収納雑貨をご紹介しており、商品のご購入は公式BASEショップにて承っております。</p>
         </div>
         <div>
           <strong>ショップ・コンテンツ</strong>
@@ -861,7 +861,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
 
         <section>
           <h2 class="section-title">{esc(cat['name'])}の悩みを解決するポイント（{esc(base_name)}）</h2>
-          <p>「{esc(product['name'])}」は、{esc(cat['name'])}周りの使い勝手を見直したい方や、日々の片付け・暮らしの作業を少しでもスムーズにしたい方に向いているアイテムです。{esc(short_desc)}</p>
+          <p>「{esc(product['name'])}」は、{esc(cat['name'])}周りの使い勝手を見直したい方や、日々の片付け・暮らしの作業を少しでもスムーズにしたい方に向いているアイテムです。</p>
         </section>
 
         <section>
