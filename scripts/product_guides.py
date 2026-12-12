@@ -203,3 +203,84 @@ PILLAR_PRODUCT_GUIDES: Dict[str, Dict[str, Any]] = {
         "<p>樹脂製の軽量な置物と比べ、真鍮ならではのずっしりとした重みと金属の質感があり、長く愛用できる逸品です。</p>",
     ),
 }
+
+
+def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[str, Any]:
+    """Build product-specific problem-query title, pros/cons, effect/failure sections, and 5 FAQs."""
+    name = product.get("name", "")
+    base = name.split("｜")[0].strip()
+    sub = name.split("｜")[1].strip() if "｜" in name else ""
+    desc = " ".join(product.get("description", "").split())
+    text = f"{name} {desc}"
+
+    # Determine problem-query angle based on product's actual domain/keywords
+    if any(k in text for k in ["消臭", "脱臭", "除湿", "乾燥", "湿気"]):
+        q_title = f"{base}は本当にニオイ・湿気に効く？効果が出る条件と使い方｜{sub or cat['name']}"
+        problem = "靴箱やクローゼットのこもったニオイ・湿気対策"
+        eff_cond = f"密閉された空間（下駄箱・クローゼット・衣装ケースなど）に規定個数を配置した場合に効果を発揮します。{sub + 'の仕様を活かし、' if sub else ''}風通しの悪い場所の湿気・ニオイ対策に向いています。"
+        ineff_cond = "ドアを開けっ放しの広い部屋や、すでにカビが深く根付いた場所の除去には効果が期待できません。定期的な天日干しや交換・換気と併用してください。"
+        fail_ex = "広いスペースに1個だけ置いて「効かない」と感じるケース。空間の広さに合わせて複数個を分散配置するのがコツです。"
+    elif any(k in text for k in ["収納", "ボックス", "ラック", "ハンガー", "ホルダー", "フック", "整理", "ケース"]):
+        q_title = f"{cat['name']}が片付かない・ごちゃつく悩み解消｜{base}の使い方と注意点"
+        problem = f"{cat['name']}周りの散らかり・デッドスペースの解消"
+        eff_cond = f"設置場所の実寸（幅・奥行き・高さ）を測った上で導入すると、{base}の収納力を最大限に活かせます。"
+        ineff_cond = "耐荷重を超える重いものを載せたり、凹凸・湿気の多い面に粘着タイプを貼ったりすると落下や変形の原因になります。"
+        fail_ex = "サイズを測らずに購入して棚や隙間に数センチ入らないケース。購入前に必ず設置場所の採寸を行いましょう。"
+    elif any(k in text for k in ["枕", "ピロー", "クッション", "マット", "睡眠", "安眠", "姿勢", "ストレッチ"]):
+        q_title = f"疲れ・姿勢の悩みを自宅でケアする方法｜{base}の効果と向かない人"
+        problem = "デスクワークや就寝時の体への負担・リラックス不足"
+        eff_cond = f"毎日決まった時間帯（就寝前やデスクワークの合間）に継続して使うことで、{base}のフィット感やサポート力を実感しやすくなります。"
+        ineff_cond = "医療機器ではないため、強い痛みや症状の治療目的には向きません。体格や好みの硬さに合わない場合は無理に使用しないでください。"
+        fail_ex = "初日だけ使ってしまい込んでしまうケース。ソファやベッドなど目につく定位置に置くのが続けるポイントです。"
+    elif any(k in text for k in ["天然石", "パワーストーン", "風水", "置物", "お香", "開運", "浄化"]):
+        q_title = f"玄関・部屋の雰囲気を整えるインテリア選び｜{base}の飾り方と注意点"
+        problem = "部屋の雰囲気づくり・毎日の気分を整える空間演出"
+        eff_cond = f"玄関やリビングの棚など、毎日目に入る清潔な場所に飾ることで、{base}ならではの質感やデザインを楽しめます。"
+        ineff_cond = "直射日光が長時間当たる窓辺や水回りに置くと、素材によっては変色や劣化の原因になります。"
+        fail_ex = "ホコリが溜まったまま放置してしまうこと。柔らかい乾いた布で定期的に拭くと美しい状態を保てます。"
+    elif any(k in text for k in ["ペット", "犬", "猫", "リード", "首輪", "給水"]):
+        q_title = f"ペットとの暮らし・お散歩の悩みを解決｜{base}の使い勝手と注意点"
+        problem = "ペットのお世話・お散歩時の安全性と快適さ"
+        eff_cond = f"ペットの体重・体格に合ったサイズを選び、使用前にバックルや固定部の緩みがないか確認することで安全に使えます。"
+        ineff_cond = "噛み癖が強い子に布・樹脂製アイテムを無監視で与え続けると破損や誤飲のリスクがあります。"
+        fail_ex = "サイズ表記を確認せずに注文して首回り・胴回りに合わないケース。事前の採寸が必須です。"
+    else:
+        q_title = f"{cat['name']}の不便を解消する便利グッズ｜{base}の効果と使い方"
+        problem = f"{cat['name']}周りの日常的な不便・手間の解消"
+        eff_cond = f"用途と使用環境に合わせて正しく使うことで、{base}の手軽さと実用性を実感できます。"
+        ineff_cond = "本来の用途以外での使用や、耐荷重・耐熱温度を超える環境では十分な効果が得られません。"
+        fail_ex = "使う場所を決めずに購入してしまい、結局使わなくなるケース。届いたらすぐ定位置を決めるのがおすすめです。"
+
+    good_for = f"{problem}を手軽に改善したい方、{base}の仕様（{specs['size']}）が自宅の環境に合う方"
+    bad_for = "設置・使用場所のサイズや条件を確認せずに購入したい方、業務用の高耐久仕様を求める方"
+
+    guide_html = f"""
+    <section>
+      <h2 class="section-title">本当に効果ある？効く条件と選ばれる理由</h2>
+      <p>{eff_cond}</p>
+      <p>{desc if desc else f'{base}は{cat["name"]}カテゴリーの中でも日常に取り入れやすい設計です。'}</p>
+    </section>
+    <section>
+      <h2 class="section-title">効かない条件・デメリットとよくある失敗例</h2>
+      <ul>
+        <li><strong>効かない・向かない条件：</strong>{ineff_cond}</li>
+        <li><strong>よくある失敗例：</strong>{fail_ex}</li>
+      </ul>
+    </section>
+    """
+
+    faqs = [
+        (f"{base}はどんな悩みに効果的ですか？", f"主に「{problem}」に悩んでいる方に向いています。{eff_cond}"),
+        (f"{base}が効かない・失敗するケースは？", f"{ineff_cond} また、{fail_ex}"),
+        (f"{base}のサイズ・素材・セット内容は？", f"確認できた表記は、サイズ：{specs['size']}／セット内容：{specs['set_count']}／カラー：{specs['color']}／素材：{specs['material']}です。"),
+        (f"{base}の価格はいくらですか？", f"参考価格は{product['price']:,}円です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
+        ("購入前に確認すべきポイントは？", "使用予定場所の実寸と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
+    ]
+
+    return {
+        "title": q_title,
+        "good_for": good_for,
+        "bad_for": bad_for,
+        "guide_html": guide_html,
+        "faqs": faqs,
+    }

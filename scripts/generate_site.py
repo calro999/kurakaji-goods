@@ -13,7 +13,7 @@ from datetime import datetime
 from pathlib import Path
 
 from articles_data import MATOME_ARTICLES
-from product_guides import PILLAR_PRODUCT_GUIDES
+from product_guides import PILLAR_PRODUCT_GUIDES, build_dynamic_product_guide
 
 # ==============================================================================
 # Configuration (Change SITE_DOMAIN here to update canonical, OGP, sitemap.xml)
@@ -535,6 +535,7 @@ def render_layout(
           <strong>ショップ・コンテンツ</strong>
           <ul>
             <li><a href="/">トップページ</a></li>
+            <li><a href="/about/">運営者情報</a></li>
             <li><a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></li>
             <li><a href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">姉妹サイト『クラカジ』</a></li>
           </ul>
@@ -764,14 +765,14 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
     short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     base_name = product["name"].split("｜")[0].strip()
-    guide = PILLAR_PRODUCT_GUIDES.get(product["id"], {})
-    page_h1 = guide.get("title", f"{cat['name']}の「片付かない・使いにくい」を解決｜{base_name}の使い方と特徴")
     specs = extract_product_specs(product)
-    good_for = guide.get("good_for", f"{cat['name']}周りの使い勝手を見直したい方、{base_name}を手軽に取り入れたい方")
-    bad_for = guide.get("bad_for", "設置場所のサイズや用途が合わない場合、業務用の高耐久仕様を求める方")
+    guide = PILLAR_PRODUCT_GUIDES.get(product["id"]) or build_dynamic_product_guide(product, cat, specs)
+    page_h1 = guide["title"]
+    good_for = guide["good_for"]
+    bad_for = guide["bad_for"]
     checked_nums = " / ".join([v for v in (specs["size"], specs["set_count"], specs["color"]) if v != "表記なし"]) or "商品ページ内表記なし（価格のみ確認済み）"
 
-    faqs = [
+    faqs = guide.get("faqs") or [
         (f"{base_name}の価格はいくらですか？", f"現在の参考価格は{format_price(product['price'])}です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
         (f"{base_name}のサイズやセット内容は？", f"確認できた表記は、サイズ・容量：{specs['size']}／セット内容・入数：{specs['set_count']}／カラー：{specs['color']}です。"),
         (f"{base_name}はどんな人に向いていますか？", good_for),
@@ -1134,6 +1135,49 @@ def write_page(rel_path: str, content: str, urls: list):
     urls.append(f"{SITE_DOMAIN}{url_path}")
 
 
+def generate_about_page(categories: list) -> str:
+    crumbs = [("ホーム", "/"), ("運営者情報", "/about/")]
+    body = f"""
+    <div class="container">
+      {render_breadcrumb_html(crumbs)}
+      <article class="article-wrap">
+        <header class="article-header">
+          <span class="badge">運営情報</span>
+          <h1>運営者情報・サイトについて</h1>
+          <p style="color:var(--text-muted);font-size:0.88rem;margin:6px 0 0;">最終更新日：{TODAY_ISO}</p>
+        </header>
+        <section>
+          <h2 class="section-title">当サイトについて</h2>
+          <p>「{esc(SITE_NAME)}」は、毎日の暮らし・家事・収納・防災・デスクワークの悩みを解決する便利グッズを、実際の用途や選び方の基準とあわせてわかりやすく紹介する情報サイトです。</p>
+          <p>商品の販売は公式BASEショップ（<a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">{esc(BASE_SHOP_URL)}</a>）にて行っております。</p>
+        </section>
+        <section>
+          <h2 class="section-title">運営情報・姉妹サイト</h2>
+          <table class="spec-table">
+            <tr><th>サイト名</th><td>{esc(SITE_NAME)}</td></tr>
+            <tr><th>運営</th><td>クラカジ編集部</td></tr>
+            <tr><th>公式ショップ</th><td><a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></td></tr>
+            <tr><th>姉妹サイト</th><td><a href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">クラカジ（暮らし・家事の時短メディア）</a></td></tr>
+            <tr><th>お問い合わせ</th><td>公式BASEショップのお問い合わせフォームよりご連絡ください。</td></tr>
+          </table>
+        </section>
+        <section>
+          <h2 class="section-title">免責事項・アフィリエイトについて</h2>
+          <p>当サイトでは、商品の価格・在庫・仕様について公式ショップの情報をもとに記載しておりますが、最新の正確な情報は必ず販売ページにてご確認ください。また、一部の記事内ではアフィリエイトプログラム（PR表記あり）を利用して商品・サービスを紹介しています。</p>
+        </section>
+      </article>
+    </div>
+    """
+    return render_layout(
+        title=f"運営者情報｜{SITE_NAME}",
+        description=f"{SITE_NAME}の運営者情報、公式BASEショップ、姉妹サイト、免責事項についてご案内します。",
+        canonical_path="/about/",
+        body_html=body,
+        categories=categories,
+        json_ld_list=[breadcrumb_ld(crumbs)],
+    )
+
+
 def main():
     data = load_data()
     categories = data["categories"]
@@ -1149,6 +1193,7 @@ def main():
 
     # 1. Top page
     write_page("index.html", generate_top_page(categories, products), sitemap_urls)
+    write_page("about/index.html", generate_about_page(categories), sitemap_urls)
 
     # 2. Category pages (10)
     for cat in categories:
