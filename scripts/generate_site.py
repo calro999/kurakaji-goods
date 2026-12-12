@@ -427,6 +427,7 @@ def render_layout(
           <ul>
             <li><a href="/">トップページ</a></li>
             <li><a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></li>
+            <li><a href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">姉妹サイト『クラカジ』</a></li>
           </ul>
         </div>
       </div>
@@ -528,6 +529,16 @@ def generate_top_page(categories: list, products: list) -> str:
       <section class="section">
         <h2 class="section-title">ピックアップ商品</h2>
         <div class="grid">{prod_cards}</div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-body">
+            <h2 class="section-title" style="margin-top:0;">姉妹サイト『クラカジ』のご案内</h2>
+            <p style="margin:0 0 12px;color:var(--text-muted);line-height:1.7;">暮らし・家事の時短アイデアや生活お役立ち情報を発信している姉妹サイト『クラカジ』もあわせてご覧ください。</p>
+            <a class="read-more" href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">姉妹サイト『クラカジ』を見る →</a>
+          </div>
+        </div>
       </section>
     </div>
     """
