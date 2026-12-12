@@ -323,6 +323,65 @@ img {{ max-width: 100%; height: auto; display: block; }}
   margin: 24px 0;
 }}
 
+/* Coupon Box */
+.coupon-box {{
+  background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+  border: 2px solid #f97316;
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin: 24px 0;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, 0.12);
+}}
+.coupon-badge {{
+  display: inline-block;
+  background: #ea580c;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}}
+.coupon-title {{
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #9a3412;
+  margin: 0 0 8px;
+}}
+.coupon-code-row {{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 14px;
+}}
+.coupon-code {{
+  display: inline-block;
+  background: #fff;
+  border: 2px dashed #ea580c;
+  color: #c2410c;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 8px;
+}}
+.coupon-meta {{
+  font-size: 0.88rem;
+  color: #7c2d12;
+  font-weight: 600;
+}}
+.btn-coupon {{
+  background: #ea580c;
+  color: #fff !important;
+  box-shadow: 0 2px 8px rgba(234, 88, 12, 0.25);
+}}
+.btn-coupon:hover {{
+  background: #c2410c;
+  text-decoration: none;
+}}
+
 /* Footer */
 .site-footer {{
   background: #111827;
@@ -457,6 +516,21 @@ def breadcrumb_ld(items: list) -> dict:
     }
 
 
+def render_coupon_box(cta_url: str) -> str:
+    return f"""
+    <aside class="coupon-box" aria-label="クーポン・送料無料キャンペーン">
+      <span class="coupon-badge">期間限定キャンペーン</span>
+      <h2 class="coupon-title">全品5%OFFクーポン配布中＆全品送料無料！</h2>
+      <div class="coupon-code-row">
+        <span class="coupon-code">7PWC9EJ3</span>
+        <span class="coupon-meta">有効期限：2027/1/31まで ／ 全品送料無料</span>
+      </div>
+      <p style="margin:0 0 14px;font-size:0.9rem;color:#7c2d12;">BASE公式ショップの購入手続き画面でクーポンコード「<strong>7PWC9EJ3</strong>」をご入力ください。</p>
+      <a class="btn btn-coupon" href="{esc(cta_url)}" target="_blank" rel="noopener">BASE公式ショップでクーポンを使う →</a>
+    </aside>
+    """
+
+
 def render_breadcrumb_html(items: list) -> str:
     parts = []
     for idx, (name, path) in enumerate(items):
@@ -516,6 +590,7 @@ def generate_top_page(categories: list, products: list) -> str:
     </section>
 
     <div class="container">
+      {render_coupon_box(BASE_SHOP_URL)}
       <section class="section">
         <h2 class="section-title">お悩み別・暮らしの特集記事</h2>
         <div class="grid">{matome_cards}</div>
@@ -662,6 +737,8 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
             </a>
           </div>
         </div>
+
+        {render_coupon_box(product['url'])}
 
         <section>
           <h2 class="section-title">こんな方・シーンにおすすめ</h2>
