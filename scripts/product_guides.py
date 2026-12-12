@@ -11,7 +11,7 @@ def _guide(title: str, good_for: str, bad_for: str, effect_html: str, usage_html
         "bad_for": bad_for,
         "guide_html": f"""
         <section>
-          <h2 class="section-title">期待できる効果と選ばれる理由</h2>
+          <h2 class="section-title">本当に効果ある？効く条件と選ばれる理由</h2>
           {effect_html}
         </section>
         <section>
@@ -19,7 +19,7 @@ def _guide(title: str, good_for: str, bad_for: str, effect_html: str, usage_html
           {usage_html}
         </section>
         <section>
-          <h2 class="section-title">デメリット・注意点とよくある失敗例</h2>
+          <h2 class="section-title">効かない条件・デメリットとよくある失敗例</h2>
           {cons_html}
         </section>
         <section>

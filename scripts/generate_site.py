@@ -930,14 +930,14 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     }
 
     return render_layout(
-        title=f"{product['name']}｜{SITE_NAME}",
-        description=short_desc,
+        title=f"{page_h1}｜{SITE_NAME}",
+        description=f"{page_h1}。{base_name}の効果・効く条件・向かないケース・確認済みスペックを解説。{short_desc}",
         canonical_path=f"/products/{product['id']}/",
         body_html=body,
         categories=categories,
         og_image=product["image"],
         og_type="article",
-        json_ld_list=[product_ld, article_ld, breadcrumb_ld(crumbs)],
+        json_ld_list=[product_ld, article_ld, breadcrumb_ld(crumbs), faq_ld],
     )
 
 
