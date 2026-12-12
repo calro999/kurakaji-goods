@@ -12,6 +12,8 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
+from articles_data import MATOME_ARTICLES
+
 # ==============================================================================
 # Configuration (Change SITE_DOMAIN here to update canonical, OGP, sitemap.xml)
 # ==============================================================================
@@ -24,140 +26,6 @@ TODAY_ISO = datetime.now().strftime("%Y-%m-%d")
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT_DIR / "data" / "products.json"
 DIST_DIR = ROOT_DIR / "dist"
-
-MATOME_ARTICLES = [
-    {
-        "slug": "hitorigurashi-storage",
-        "title": "一人暮らしの収納アイデア｜限られた空間をすっきり整える便利グッズ",
-        "description": "ワンルームや1Kなど限られたスペースでも無理なく片付く、一人暮らし向けの収納グッズと選び方のポイントをまとめました。",
-        "category": "storage",
-        "keywords": ["収納", "折りたたみ", "隙間", "ボックス", "ラック"],
-        "intro": "一人暮らしのお部屋は収納スペースが限られがちです。床に物を置かない工夫や、デッドスペースを活かせる収納グッズを取り入れることで、毎日の片付けがぐっと楽になります。",
-        "tips": [
-            "使わない時は畳める折りたたみ式ボックスを選ぶと模様替えも簡単です。",
-            "ベッド下や家具の隙間など、縦・横のデッドスペースを計測してから導入しましょう。",
-            "よく使う日用品は取り出しやすい高さにまとめると散らかりにくくなります。",
-        ],
-    },
-    {
-        "slug": "heyaboshi-odor",
-        "title": "部屋干し臭対策の工夫｜室内干しを快適にする洗濯便利グッズ",
-        "description": "雨の日や夜間の部屋干しで気になりやすいニオイ対策に。風通しを良くするハンガーや物干しグッズの活用法を紹介します。",
-        "category": "laundry-cleaning",
-        "keywords": ["部屋干し", "洗濯", "ハンガー", "物干し", "ピンチ"],
-        "intro": "室内干しで大切なのは、洗濯物同士の間隔を空けて空気の通り道を作ることです。干すスペースを工夫できる便利グッズを活用して、毎日の洗濯を快適にしましょう。",
-        "tips": [
-            "洗濯物同士が重ならないよう、間隔を保てるハンガーやラックを活用しましょう。",
-            "ドア枠やカーテンレール周辺など、空気の流れがある場所を干すスペースに。",
-            "小物はピンチハンガーでまとめて干すと、取り込みの手間も減らせます。",
-        ],
-    },
-    {
-        "slug": "small-kitchen-storage",
-        "title": "狭いキッチン収納のコツ｜省スペースで使いやすく整える便利アイテム",
-        "description": "作業スペースが狭いキッチンでも調理しやすくなる、省スペース収納や水切り・整理グッズの選び方を解説します。",
-        "category": "kitchen",
-        "keywords": ["キッチン", "シンク", "調味料", "水切り", "隙間"],
-        "intro": "狭いキッチンでは、シンク周りやコンロ周りの限られたスペースをどう活かすかがポイントです。縦の空間や壁面・引き出し内を整理できるアイテムを取り入れてみましょう。",
-        "tips": [
-            "シンク上やコンロ横の空きスペースに合うサイズを事前に測っておきましょう。",
-            "調味料やよく使う調理器具はワンアクションで取れる位置にまとめます。",
-            "水回りのアイテムはお手入れしやすい素材を選ぶと清潔に保ちやすいです。",
-        ],
-    },
-    {
-        "slug": "desk-organization",
-        "title": "デスク周り整理術｜在宅ワーク・学習が捗る収納＆便利グッズ",
-        "description": "散らかりがちなケーブルや文房具、小物をすっきり片付けるデスク周り整理グッズとレイアウトの工夫を紹介します。",
-        "category": "desk",
-        "keywords": ["デスク", "ケーブル", "配線", "スタンド", "文房具"],
-        "intro": "デスクの上が整っていると、作業への集中力も保ちやすくなります。配線や文房具、よく使う小物の定位置を決めて、すっきりとした作業環境を作りましょう。",
-        "tips": [
-            "スマホやタブレットはスタンドに立てて省スペース化するのがおすすめです。",
-            "ケーブル類はまとめて固定すると、見た目が整い掃除もしやすくなります。",
-            "ペンやメモなどの小物は仕切り付きトレイで分類すると探す時間が減ります。",
-        ],
-    },
-    {
-        "slug": "closet-storage",
-        "title": "クローゼット収納の見直し｜衣類や小物をすっきり収める工夫",
-        "description": "季節ごとの衣類やバッグ、小物がごちゃつきやすいクローゼットを、仕切りボックスやハンガーで整えるコツを紹介します。",
-        "category": "storage",
-        "keywords": ["クローゼット", "仕切り", "引き出し", "ハンガー", "衣類"],
-        "intro": "クローゼットの中は奥行きや高さがあるため、仕切りがないと物が積み重なりがちです。中身が見やすく取り出しやすい収納ボックスを活用して、衣替えも楽にしましょう。",
-        "tips": [
-            "引き出しや棚には仕切り付きボックスを使い、アイテム別に分けて収納します。",
-            "オフシーズンの衣類は蓋付きや折りたたみケースにまとめるとほこりを防げます。",
-            "ハンガーの種類や向きを揃えるだけでも、見た目がすっきり整います。",
-        ],
-    },
-    {
-        "slug": "laundry-timesaving",
-        "title": "洗濯物干しを時短する工夫｜毎日の家事を少し楽にする便利グッズ",
-        "description": "干す・取り込む・畳むの工程をスムーズにする洗濯便利グッズと、日々の家事負担を軽くするちょっとした工夫をまとめました。",
-        "category": "laundry-cleaning",
-        "keywords": ["洗濯", "物干し", "ハンガー", "時短", "ランドリー"],
-        "intro": "毎日の洗濯は「洗う・干す・取り込む・しまう」と工程が多い家事です。ワンタッチで扱えるハンガーやランドリーバスケットを取り入れて、無理なく時短を目指しましょう。",
-        "tips": [
-            "洗濯機から干す場所への移動が楽になる軽量バスケットがあると便利です。",
-            "Tシャツなどはハンガーのまま収納できるタイプを選ぶと畳む手間が減ります。",
-            "洗濯ネットや小物入れを洗濯機近くにまとめておくと準備がスムーズです。",
-        ],
-    },
-    {
-        "slug": "disaster-goods",
-        "title": "もしものための防災グッズ｜日常にも馴染む備えのチェックポイント",
-        "description": "停電や災害時に役立つライトや防寒アイテムなど、普段の暮らしにも取り入れやすい防災グッズの選び方をまとめました。",
-        "category": "disaster-life",
-        "keywords": ["防災", "ライト", "非常", "防寒", "緊急"],
-        "intro": "防災グッズはしまい込んでしまうと、いざという時にすぐ取り出せないことがあります。日常使いもしやすいライトや防寒・生活用品を備えておくと安心です。",
-        "tips": [
-            "懐中電灯やランタンは、普段から手の届く場所に置いておきましょう。",
-            "季節を問わず使える保温・防寒アイテムを備えておくと安心感が高まります。",
-            "定期的に電池や保管状態を確認する習慣をつけるとより確実です。",
-        ],
-    },
-    {
-        "slug": "trading-card-storage",
-        "title": "トレカ収納のおすすめ｜大切なカードをきれいに保管する便利ケース",
-        "description": "トレーディングカードや推し活グッズを折れ・汚れから守りながら整理できる収納ケースやファイルの選び方を紹介します。",
-        "category": "hobby",
-        "keywords": ["トレカ", "カード", "ケース", "収納", "コレクション"],
-        "intro": "増えがちなトレーディングカードは、シリーズやレアリティごとに整理しておくと管理しやすくなります。サイズに合ったケースやボックスで大切に保管しましょう。",
-        "tips": [
-            "スリーブに入れた状態でも収まる内寸かどうかを確認して選びましょう。",
-            "持ち運び用と自宅保管用でケースを分けると整理しやすくなります。",
-            "透明ケースや仕切り付きボックスなら、お目当てのカードがすぐ見つかります。",
-        ],
-    },
-    {
-        "slug": "winter-dry-cold",
-        "title": "冬の乾燥・冷え対策｜おうち時間を快適に過ごす暮らしのアイテム",
-        "description": "寒い季節のおうち時間を心地よく過ごすための、加湿・保温・冷え対策に役立つ暮らしの便利グッズを紹介します。",
-        "category": "disaster-life",
-        "keywords": ["乾燥", "加湿", "冷え", "防寒", "冬", "保温"],
-        "intro": "冬場はお部屋の乾燥や足元の冷えが気になりやすい季節です。デスク周りや寝室で手軽に使えるアイテムを取り入れて、快適な室内環境を整えましょう。",
-        "tips": [
-            "デスクやベッドサイドにはコンパクトな加湿アイテムが取り入れやすいです。",
-            "足元や首元など冷えやすい部分を温められる小物があると便利です。",
-            "使う場所の広さや電源の有無に合わせて選ぶと失敗しにくくなります。",
-        ],
-    },
-    {
-        "slug": "entrance-storage",
-        "title": "玄関収納のアイデア｜靴や小物をすっきりまとめる便利グッズ",
-        "description": "家の顔である玄関をすっきり保つための、靴収納や鍵・マスクなどお出かけ小物の整理グッズを紹介します。",
-        "category": "storage",
-        "keywords": ["玄関", "シューズ", "靴", "フック", "傘"],
-        "intro": "玄関は靴だけでなく、鍵や折りたたみ傘、宅配用の印鑑など細かな物が集まりやすい場所です。省スペースで使えるラックや小物入れを活用して、出入りしやすい玄関を作りましょう。",
-        "tips": [
-            "よく履く靴の定位置を決めると、たたきが散らかりにくくなります。",
-            "鍵やマスクなどの外出小物は、玄関ドアや棚の近くにまとめると忘れ物防止に。",
-            "縦の空間を活かせるスリムなラックなら狭い玄関でも圧迫感が出にくいです。",
-        ],
-    },
-]
-
 
 def esc(text: str) -> str:
     return html.escape(str(text), quote=True)
@@ -508,6 +376,7 @@ def render_layout(
   <meta property="og:type" content="{esc(og_type)}" />
   <meta property="og:url" content="{esc(canonical_url)}" />
   {og_img_tag}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/assets/style.css" />
   {ld_scripts}
 </head>
@@ -644,11 +513,6 @@ def generate_top_page(categories: list, products: list) -> str:
         <h2 class="section-title">ピックアップ商品</h2>
         <div class="grid">{prod_cards}</div>
       </section>
-
-      <!-- A8・もしもアフィリエイト プレースホルダ -->
-      <div class="affiliate-placeholder" id="affiliate-slot">
-        【広告・アフィリエイト枠プレースホルダ（A8.net / もしもアフィリエイト用）】
-      </div>
     </div>
     """
 
@@ -688,6 +552,22 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
     </div>
     """
 
+    item_list_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": f"{cat['name']}の便利グッズ一覧",
+        "numberOfItems": len(cat_products),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "url": f"{SITE_DOMAIN}/products/{p['id']}/",
+                "name": p["name"],
+            }
+            for idx, p in enumerate(cat_products, 1)
+        ],
+    }
+
     return render_layout(
         title=f"{cat['name']}の便利グッズ一覧｜{SITE_NAME}",
         description=f"{cat['name']}カテゴリの商品一覧です。{cat['description']}",
@@ -695,7 +575,7 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
         body_html=body,
         categories=categories,
         og_image=cat_products[0]["image"] if cat_products else "",
-        json_ld_list=[breadcrumb_ld(crumbs)],
+        json_ld_list=[breadcrumb_ld(crumbs), item_list_ld],
     )
 
 
@@ -785,6 +665,13 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         <h2 class="section-title">関連するおすすめ商品</h2>
         <div class="grid">{related_html}</div>
       </section>
+
+      <section class="section">
+        <h2 class="section-title">あわせて読みたい特集記事</h2>
+        <ul style="padding-left:20px;">
+          {"".join(f'<li><a href="/articles/{m["slug"]}/">{esc(m["title"])}</a></li>' for m in [a for a in MATOME_ARTICLES if a["category"] == cat["slug"]][:3] or MATOME_ARTICLES[:3])}
+        </ul>
+      </section>
     </div>
     """
 
@@ -826,17 +713,20 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
 def generate_matome_page(article: dict, products: list, categories: list) -> str:
     crumbs = [("ホーム", "/"), (article["title"], f"/articles/{article['slug']}/")]
 
-    # Pick matching products by keywords or category
     matched = []
     for p in products:
         text = f"{p['name']} {p['description']}".lower()
         if any(kw.lower() in text for kw in article["keywords"]):
             matched.append(p)
-    if len(matched) < 4:
+    if len(matched) < 5:
         for p in products:
             if p["category"] == article["category"] and p not in matched:
                 matched.append(p)
-    matched = matched[:6]
+    if len(matched) < 3:
+        for p in products:
+            if p not in matched:
+                matched.append(p)
+    matched = matched[:5]
 
     prod_cards = ""
     for p in matched:
@@ -852,28 +742,58 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           </div>
         </article>"""
 
-    tips_html = "".join(f"<li>{esc(t)}</li>" for t in article["tips"])
+    sections_html = ""
+    for h2_title, sub_items in article["sections"]:
+        sub_html = "".join(
+            f"<h3>{esc(h3_title)}</h3><p>{esc(para)}</p>"
+            for h3_title, para in sub_items
+        )
+        sections_html += f'<section><h2 class="section-title">{esc(h2_title)}</h2>{sub_html}</section>'
+
+    faq_html = "".join(
+        f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
+        for q, a in article["faqs"]
+    )
+
+    related_articles = [
+        a for a in MATOME_ARTICLES if a["slug"] != article["slug"] and a["category"] == article["category"]
+    ][:3]
+    if len(related_articles) < 3:
+        related_articles += [
+            a for a in MATOME_ARTICLES if a["slug"] != article["slug"] and a not in related_articles
+        ][: 3 - len(related_articles)]
+    related_articles_html = "".join(
+        f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
+        for a in related_articles
+    )
 
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
       <article class="article-wrap">
         <header class="article-header">
-          <span class="badge">暮らしの特集記事</span>
+          <span class="badge badge-accent">暮らしの特集記事</span>
           <h1>{esc(article['title'])}</h1>
           <p style="color:var(--text-muted);font-size:0.9rem;">公開日: {TODAY_ISO}</p>
         </header>
 
-        <p>{esc(article['intro'])}</p>
+        <p>{esc(article['description'])}</p>
 
-        <section>
-          <h2 class="section-title">選び方・活用のポイント</h2>
-          <ul>{tips_html}</ul>
-        </section>
+        {sections_html}
 
         <section class="section">
           <h2 class="section-title">おすすめの便利グッズ</h2>
           <div class="grid">{prod_cards}</div>
+        </section>
+
+        <section>
+          <h2 class="section-title">よくある質問（FAQ）</h2>
+          {faq_html}
+        </section>
+
+        <section>
+          <h2 class="section-title">あわせて読みたい関連記事</h2>
+          <ul style="padding-left:20px;">{related_articles_html}</ul>
         </section>
 
         <div class="cta-box">
@@ -894,6 +814,18 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         "datePublished": TODAY_ISO,
         "dateModified": TODAY_ISO,
     }
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": a},
+            }
+            for q, a in article["faqs"]
+        ],
+    }
 
     return render_layout(
         title=f"{article['title']}｜{SITE_NAME}",
@@ -903,7 +835,7 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         categories=categories,
         og_image=matched[0]["image"] if matched else "",
         og_type="article",
-        json_ld_list=[article_ld, breadcrumb_ld(crumbs)],
+        json_ld_list=[article_ld, faq_ld, breadcrumb_ld(crumbs)],
     )
 
 
@@ -978,7 +910,36 @@ Sitemap: {SITE_DOMAIN}/sitemap.xml
 """
     (DIST_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
 
-    print(f"Generated {len(sitemap_urls)} HTML pages in {DIST_DIR}")
+    # 7. favicon.svg
+    favicon_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="{PRIMARY_COLOR}"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="bold">ク</text>
+</svg>
+"""
+    (DIST_DIR / "favicon.svg").write_text(favicon_svg, encoding="utf-8")
+
+    # 8. 404.html
+    not_found_body = """
+    <div class="container">
+      <div class="article-wrap" style="text-align:center;padding:48px 24px;">
+        <h1>404 - ページが見つかりません</h1>
+        <p>お探しのページは移動または削除された可能性があります。</p>
+        <a class="btn btn-primary" href="/">トップページへ戻る</a>
+      </div>
+    </div>
+    """
+    (DIST_DIR / "404.html").write_text(
+        render_layout(
+            title=f"ページが見つかりません｜{SITE_NAME}",
+            description="お探しのページは見つかりませんでした。",
+            canonical_path="/404.html",
+            body_html=not_found_body,
+            categories=categories,
+        ),
+        encoding="utf-8",
+    )
+
+    print(f"Generated {len(sitemap_urls)} HTML pages (+ 404.html) in {DIST_DIR}")
 
 
 if __name__ == "__main__":
