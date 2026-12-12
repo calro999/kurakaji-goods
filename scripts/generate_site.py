@@ -1060,10 +1060,12 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a></td>
         </tr>"""
 
+    kw_main = article["keywords"][0] if article.get("keywords") else article["category"]
+    short_art = article["title"].split("｜")[0]
     conclusion_and_compare_html = f"""
         <div class="conclusion-box">
-          <strong>【結論】{esc(article['title'].split('｜')[0])}のポイント</strong>
-          <p style="margin:0;">{esc(article['description'])} まずは使用場所のサイズを測り、動線に合った上位3アイテムから取り入れるのが最短ルートです。</p>
+          <strong>【結論】{esc(short_art)}のポイント</strong>
+          <p style="margin:0;">{esc(article['description'])} 「{esc(kw_main)}」を軸に、自宅のスペースと用途に合う上位3アイテムから選ぶのが{esc(short_art)}で失敗しない近道です。</p>
         </div>
         <section>
           <h2 class="section-title">おすすめ商品3選 比較表</h2>

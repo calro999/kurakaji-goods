@@ -240,12 +240,13 @@ def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[s
         problem = f"{base}で{cat['name']}周りの日常的な不便・手間を減らす工夫"
 
     q_title = f"{q_prefix}｜{sub or base}"
-    eff_cond = f"{problem}において、{base}の仕様（{specs['size']}）と設置・使用環境が一致している場合に本来の効果を発揮します。"
+    spec_hint = f"（{specs['size']}）" if specs["size"] != "表記なし" else ""
+    eff_cond = f"{problem}において、{base}{spec_hint}の仕様と設置・使用環境が一致している場合に本来の効果を発揮します。"
     ineff_cond = f"本来の用途以外での使用や、耐荷重・サイズ・保管条件を無視した環境では{base}の十分な効果が得られません。"
-    fail_ex = f"使用場所やサイズを事前に確認せず「思っていた使い勝手と違う」となるケース。購入前に{base}の仕様と設置場所を照らし合わせるのがコツです。"
+    fail_ex = f"使用場所やサイズを事前に確認せず「{base}の使い勝手がイメージと違った」となるケースです。購入前に{base}の仕様と設置場所を照らし合わせるのがコツです。"
 
-    good_for = f"{problem}を手軽に改善したい方、{base}の仕様（{specs['size']}）が自宅の環境に合う方"
-    bad_for = "設置・使用場所のサイズや条件を確認せずに購入したい方、業務用の高耐久仕様を求める方"
+    good_for = f"{problem}を手軽に改善したい方、{base}{spec_hint}の仕様が自宅の環境に合う方"
+    bad_for = f"{base}の設置・使用場所のサイズや条件を確認せずに購入したい方、業務用の高耐久仕様を求める方"
 
     guide_html = f"""
     <section>
@@ -265,9 +266,9 @@ def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[s
     faqs = [
         (f"{base}はどんな悩みに効果的ですか？", f"主に「{problem}」に悩んでいる方に向いています。{eff_cond}"),
         (f"{base}が効かない・失敗するケースは？", f"{ineff_cond} また、{fail_ex}"),
-        (f"{base}のサイズ・素材・セット内容は？", f"確認できた表記は、サイズ：{specs['size']}／セット内容：{specs['set_count']}／カラー：{specs['color']}／素材：{specs['material']}です。"),
-        (f"{base}の価格はいくらですか？", f"参考価格は{product['price']:,}円です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
-        ("購入前に確認すべきポイントは？", "使用予定場所の実寸と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
+        (f"{base}のサイズ・素材・セット内容は？", f"{base}の確認できた表記は、サイズ：{specs['size']}／セット内容：{specs['set_count']}／カラー：{specs['color']}／素材：{specs['material']}です。"),
+        (f"{base}の価格はいくらですか？", f"{base}の参考価格は{product['price']:,}円です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
+        (f"{base}を購入する前に確認すべきポイントは？", f"{base}を使う予定場所の実寸と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
     ]
 
     return {
