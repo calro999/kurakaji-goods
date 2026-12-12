@@ -28,6 +28,12 @@ AFFILIATE_LINKS = {
     "rakuten": '<a href="//af.moshimo.com/af/c/click?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">楽天市場</a><img src="//i.moshimo.com/af/i/impression?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" width="1" height="1" style="border:none;" alt="" />',
     "tobest": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">TOBEST COOKER｜ゼロフライパン</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" width="1" height="1" style="border:none;" alt="" />',
     "wavewave": '<a href="//af.moshimo.com/af/c/click?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">WAVEWAVE｜Radiant Graceハイブリッド光美容器特別セット</a><img src="//i.moshimo.com/af/i/impression?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" width="1" height="1" style="border:none;" alt="" />',
+    "kasite": '<a href="https://px.a8.net/svt/ejp?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" rel="nofollow">かして！どっとこむ（家電・家具レンタル）</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" alt="" />',
+    "xross_oneroom": '<a href="https://px.a8.net/svt/ejp?a8mat=4B5RS3+CZDNRU+4EZ2+BZO4I" rel="nofollow">クロスワンルーム</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B5RS3+CZDNRU+4EZ2+BZO4I" alt="" />',
+    "xross_house": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=4741&pc_id=11243" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">クロスハウス（家具家電付き物件）</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=4741&pc_id=11243" width="1" height="1" style="border:none;" alt="" />',
+    "cucan": '<a href="https://px.a8.net/svt/ejp?a8mat=45F7P5+7RBYDE+4B7Y+5YJRM" rel="nofollow">cucan（クーカン）｜ラグ・カーテン・インテリア</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=45F7P5+7RBYDE+4B7Y+5YJRM" alt="" />',
+    "indoorplus": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=4765&pc_id=11371&pl_id=61071" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">INDOORPLUS（インドアプラス）</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=4765&pc_id=11371&pl_id=61071" width="1" height="1" style="border:none;" alt="" />',
+    "acex": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=6470&pc_id=18391" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">ACEX</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=6470&pc_id=18391" width="1" height="1" style="border:none;" alt="" />',
 }
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -930,6 +936,11 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         pr_items.append(f"<li><strong>調理器具の注目アイテム：</strong>{AFFILIATE_LINKS['tobest']}</li>")
     if article["slug"] in ("sleep-environment", "winter-dry-cold", "petit-gift"):
         pr_items.append(f"<li><strong>おうち美容・ケアアイテム：</strong>{AFFILIATE_LINKS['wavewave']}</li>")
+    if article["slug"] in ("hitorigurashi-storage", "hitorigurashi-kitchen", "moving-essentials"):
+        pr_items.append(f"<li><strong>家電・家具をレンタルで揃える：</strong>{AFFILIATE_LINKS['kasite']}</li>")
+        pr_items.append(f"<li><strong>初期費用を抑えた一人暮らし物件：</strong>{AFFILIATE_LINKS['xross_oneroom']} / {AFFILIATE_LINKS['xross_house']}</li>")
+    if article["category"] == "interior" or article["slug"] in ("living-table-organization", "sleep-environment", "hobby-room"):
+        pr_items.append(f"<li><strong>ラグ・カーテン・おしゃれインテリア：</strong>{AFFILIATE_LINKS['cucan']} / {AFFILIATE_LINKS['indoorplus']} / {AFFILIATE_LINKS['acex']}</li>")
     pr_items.append(f"<li><strong>幅広い日用品・雑貨を比較する：</strong>{AFFILIATE_LINKS['rakuten']}</li>")
     pr_links_html = f"""
         <section>
