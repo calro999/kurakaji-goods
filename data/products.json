@@ -1,0 +1,966 @@
+{
+  "shop_url": "https://rakukaji.base.shop",
+  "categories": [
+    {
+      "slug": "storage",
+      "name": "収納",
+      "description": "クローゼット・玄関・引き出しなど暮らしの整理整頓に役立つ収納アイテム"
+    },
+    {
+      "slug": "kitchen",
+      "name": "キッチン",
+      "description": "狭いキッチンでも使いやすい省スペース収納や調理・整理グッズ"
+    },
+    {
+      "slug": "laundry-cleaning",
+      "name": "洗濯・掃除",
+      "description": "部屋干しや毎日の洗濯・お掃除を快適にする便利アイテム"
+    },
+    {
+      "slug": "desk",
+      "name": "デスク周り",
+      "description": "在宅ワークや学習環境を整えるデスク整理・配線収納グッズ"
+    },
+    {
+      "slug": "hobby",
+      "name": "趣味・ホビー",
+      "description": "トレカ・推し活・コレクションの保護や整理に便利なホビー用品"
+    },
+    {
+      "slug": "interior",
+      "name": "インテリア・置物",
+      "description": "お部屋の雰囲気づくりや季節の飾りに使えるインテリア雑貨"
+    },
+    {
+      "slug": "fortune-stone",
+      "name": "開運・天然石",
+      "description": "天然石や縁起モチーフを取り入れた置物・インテリア小物"
+    },
+    {
+      "slug": "fashion",
+      "name": "ファッション・アクセサリー",
+      "description": "普段使いしやすいアクセサリーやファッション小物"
+    },
+    {
+      "slug": "pet",
+      "name": "ペット",
+      "description": "犬・猫など大切なペットとの暮らしをサポートするアイテム"
+    },
+    {
+      "slug": "disaster-life",
+      "name": "防災・暮らし",
+      "description": "もしもの備えや日常の安心・快適さを支える暮らしのグッズ"
+    }
+  ],
+  "products": [
+    {
+      "id": "168926142",
+      "url": "https://rakukaji.base.shop/items/168926142",
+      "name": "クローゼット収納ボックス 仕切り付き 折りたたみ｜引き出し2段・3段・小物3列",
+      "price": 4480,
+      "description": "クローゼットや棚の中をすっきり仕分ける、折りたたみ式の収納ボックスです。衣類・下着・靴下・タオルなどを種類ごとに分けて収納でき、取り出しもスムーズ。使わないときは折りたたんでコンパクトにしまえます。 【選べる3タイプ】 ・引き出しタイプ2段：約幅26×奥行34×高さ20cm ・引き出しタイプ3段：約幅25×奥行34×高さ30cm ・小物収納3列：約幅32×奥行34×高さ19cm 【仕様】 重量：約400g 素材：PP板、ポリエステル、綿麻 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5c7232ec37f8ddc738e7999824a4b188.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168926169",
+      "url": "https://rakukaji.base.shop/items/168926169",
+      "name": "低反発 足枕 レッグピロー 約50×20cm｜デスクワーク・就寝用フットピロー",
+      "price": 5980,
+      "description": "足・膝・太ももの下に置いて使う、低反発ウレタンのレッグピローです。デスクワーク中の足置きや、就寝時の足枕として。体圧を分散する低反発素材が、脚をやさしく支えます。 【仕様】 サイズ：約50×20×10cm 重量：約500g 本体：低反発ウレタン カバー：ジャガード生地 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/04b6f1b9222c7751dfe65a3cd1d2128d.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168926203",
+      "url": "https://rakukaji.base.shop/items/168926203",
+      "name": "滑らないアーチハンガー 30本セット｜肩に跡がつかない 乾湿両用",
+      "price": 6980,
+      "description": "滑り止め加工で衣類が落ちにくい、アーチ形状のハンガー30本セットです。肩のラインに沿うアーチ型で型崩れや跡つきを防ぎ、乾湿両用で洗濯物の室内干しにも使えます。防錆加工済み。 【仕様】 サイズ（1本）：約幅42×高さ19×厚み1.2cm（フック部分約8cm） 重量（1本）：約100g 素材：PVC、クロムメッキスチール 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/94f86e90997fc0a16e53deeb1a433df2.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168936515",
+      "url": "https://rakukaji.base.shop/items/168936515",
+      "name": "折りたたみバケツ 10L 横長ワイド｜洗い桶・たらい 持ち手付き 全3カラー",
+      "price": 5980,
+      "description": "横長ワイドで使いやすい、折りたたみ式のバケツ（洗い桶）です。つけ置き洗い、掃除、ペットのシャンプーなどマルチに活躍。使わないときは高さ約6cmに折りたためて、隙間にすっきり収納できます。持ち手付きで持ち運びも楽々。 【仕様】 容量：約10L 使用時：約21×45×高さ20cm 折りたたみ時：約21×45×高さ6cm 重量：約425g 素材：プラスチック、ゴム ※サイズには2cm程度の誤差がある場合があります。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d549d55ca52ea9a3580a485b5ef17a6e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168936548",
+      "url": "https://rakukaji.base.shop/items/168936548",
+      "name": "らくとりハンガー 42ピンチ｜ワンアクションで洗濯物取り込み ローラーピンチ",
+      "price": 4480,
+      "description": "洗濯物の取り込みがワンアクションで完了する、42ピンチのらくとりハンガーです。特殊形状のローラーピンチが風にやさしく、しっかり掴むグリップフックで竿から落ちにくい設計。毎日の洗濯がぐっと楽になります。 【仕様】 本体サイズ：約77×38×34cm 重量：約770g 素材：PP、スチール ピンチ数：42個 対応竿径：最大3cm 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ea3cdba8f436d8ec15feaee62801c08a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168936592",
+      "url": "https://rakukaji.base.shop/items/168936592",
+      "name": "コンパクト水切りラック 大容量｜平皿12〜14枚 排水プレート付き",
+      "price": 5980,
+      "description": "平皿12〜14枚が入る大容量の水切りラックです。コンパクトな見た目でシンク周りをすっきり保ち、排水プレート付きで水が溜まりにくい設計。一人暮らしのキッチンにもぴったりです。 【仕様】 サイズ：約40×30.5×30.5cm 重量：約1.3kg 素材：鉄（クロムメッキ・粉体塗装）、PP、PVC 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d7a1824e1dadf5064eaf17beacb8ee8c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "kitchen"
+    },
+    {
+      "id": "168936630",
+      "url": "https://rakukaji.base.shop/items/168936630",
+      "name": "フックラック 5段 幅80cm｜2〜5段に調整可能 簡単組立",
+      "price": 4980,
+      "description": "差し込むだけで組み立てられる、5段のフックラックです。2〜5段に高さを調整でき、玄関・リビング・クローゼットなど置き場所を選ばない万能ラック。上部フックと棚で、帽子・バッグ・小物をまとめて収納できます。 【仕様】 幅：約80cm 段数：5段（2〜5段に調整可能） 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba20ae047250ac6d62eec595b4f2e191.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168937412",
+      "url": "https://rakukaji.base.shop/items/168937412",
+      "name": "ティッシュケース バブルデザイン｜セラミック調 インテリア 全2カラー",
+      "price": 4480,
+      "description": "泡のようなバブルデザインが目を引く、セラミック調のティッシュケースです。リビングやキッチンのインテリアに馴染み、生活感を抑えておしゃれにティッシュを置けます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/525f57f9203c9f7053bde16c83b5a5f3.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "kitchen"
+    },
+    {
+      "id": "168937453",
+      "url": "https://rakukaji.base.shop/items/168937453",
+      "name": "折りたたみイス 収納一体型 軽量660g｜アウトドア・行列待ち・玄関に 全2カラー",
+      "price": 5980,
+      "description": "ポケットサイズに折りたためる収納一体型の軽量チェアです。重さ約660gのアルミ合金製で、アウトドア、イベントの行列待ち、玄関での靴の脱ぎ履きなど、ちょっと座りたい場面で活躍します。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/667f6f61ea46bd72e35d1ca9d4e458b1.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168937476",
+      "url": "https://rakukaji.base.shop/items/168937476",
+      "name": "ケーブル収納 マグネット式 6個セット｜デスク周りのケーブル整理 全2カラー",
+      "price": 3480,
+      "description": "マグネット式のケーブルホルダー6個セットです。充電ケーブルの落下や絡まりを防ぎ、デスク周りをすっきり整理。使いたいときにすぐ手が届きます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/42f2ad1852371591f9db656b8b941393.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168937493",
+      "url": "https://rakukaji.base.shop/items/168937493",
+      "name": "靴 消臭炭パック 12個セット 75g｜吊り下げ穴付き 脱臭・除湿",
+      "price": 4480,
+      "description": "吊り下げ穴付きの消臭炭パック12個セット（1パック75g）です。靴の中はもちろん、クローゼットや車内など気になる場所の脱臭・除湿に使えます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/da8c5294d017f0a9367d63d5e6cca589.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168937512",
+      "url": "https://rakukaji.base.shop/items/168937512",
+      "name": "ベルトハンガー 回転式 12スロット｜ベルト・ネクタイ・スカーフ収納 全2カラー",
+      "price": 3980,
+      "description": "12スロットでベルト・ネクタイ・スカーフをまとめて収納できる回転式ハンガーです。クローゼットの省スペース化にぴったりで、回転フックで取り出しもスムーズです。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/6e099d2caff7afef3716fa0052f1d0dc.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168937536",
+      "url": "https://rakukaji.base.shop/items/168937536",
+      "name": "シャンプーボトル ステンレス 350ml｜詰め替えディスペンサー",
+      "price": 4480,
+      "description": "ステンレス製の詰め替えディスペンサーボトル（容量350ml）です。シャンプーやボディソープを詰め替えて、バスルームをホテルライクにすっきり整えられます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ae7b0792f02b5fbaf7943ac77cdd1c6e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "kitchen"
+    },
+    {
+      "id": "168937559",
+      "url": "https://rakukaji.base.shop/items/168937559",
+      "name": "ウールボール 乾燥機用 3個セット 収納袋付き｜ドライヤーボール",
+      "price": 3480,
+      "description": "乾燥機に入れて使う羊毛のドライヤーボール3個セット（収納袋付き）です。衣類をふんわり仕上げ、乾燥時間の短縮や静電気の軽減をサポートします。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/1a1020a5cb4d2056303560f2441c6031.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168937573",
+      "url": "https://rakukaji.base.shop/items/168937573",
+      "name": "ウォールフック 粘着式 透明 10セット｜凸凹面対応 壁掛けフック",
+      "price": 3980,
+      "description": "壁に貼るだけの透明粘着フック10セットです。凸凹した面にも対応し、キッチン・玄関・洗面所など場所を選ばず使えます。透明なのでインテリアを邪魔しません。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba01bca90cb0839a1602d62fa8dc7519.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168937596",
+      "url": "https://rakukaji.base.shop/items/168937596",
+      "name": "衣類用脱湿アンブレラ 3個セット 乾燥剤300g付属｜クローゼット除湿 全3カラー",
+      "price": 3980,
+      "description": "傘型の吊り下げ除湿剤3個セット（乾燥剤300g付属）です。クローゼットに吊るすだけで湿気を吸収し、大切な衣類をカビやニオイから守ります。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2b4ec4ac7d4cfa2ed49c12684b8eec70.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168937624",
+      "url": "https://rakukaji.base.shop/items/168937624",
+      "name": "排水口キャッチャー 160cm バネ型｜排水管・排水溝のゴミ取り",
+      "price": 3980,
+      "description": "長さ160cmのバネ型アームで、排水管内の髪の毛やゴミを掴んで取り除く掃除用品です。シンクや浴室の排水口の詰まり・ニオイ対策に。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5baf4ab2261cfd79af7e9d6a8b64bb2a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168938758",
+      "url": "https://rakukaji.base.shop/items/168938758",
+      "name": "腰当てクッション ロール形状 全4カラー｜背もたれ 姿勢サポート",
+      "price": 3480,
+      "description": "腰を包み込むロール形状の腰当てクッションです。デスクワークや運転中の姿勢サポートに。約46×20×15cm、重さ約480g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/11ff2e637938da9fdb6ea092de479d42.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168938781",
+      "url": "https://rakukaji.base.shop/items/168938781",
+      "name": "メッシュ袋 巾着式 10枚セット ブラック｜中身が見える多用途収納袋",
+      "price": 1980,
+      "description": "中身が見えるメッシュの巾着袋10枚セットです。小物・旅行用品・洗濯物の仕分けなど多用途に使えます。約18×15cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5ea55b12e3cc4f0cdfb7177fec5dcea2.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168938807",
+      "url": "https://rakukaji.base.shop/items/168938807",
+      "name": "ほこり取りブラシ 毛取りクリーナー｜衣類・ソファのペット毛に",
+      "price": 2980,
+      "description": "衣類やソファについたペットの抜け毛・ほこりを掻き取るクリーナーです。木製ハンドルで持ちやすく、繰り返し使えます。約21×11×3cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/05a58f8835866848e655b17928e99f59.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168938827",
+      "url": "https://rakukaji.base.shop/items/168938827",
+      "name": "両面テープ 繰り返し使える超強力 5個セット｜水洗いで粘着復活",
+      "price": 2480,
+      "description": "水洗いで粘着力が復活する繰り返し使える両面テープ5個セットです。切って使えて、ポスターや小物の固定に便利。幅3cm×長さ50cm×厚さ2mm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e8e07a0ddce70f157d4131c8eae8bc2c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "desk"
+    },
+    {
+      "id": "168938879",
+      "url": "https://rakukaji.base.shop/items/168938879",
+      "name": "冷感パッド XLサイズ 約80×90cm｜接触冷感 ひんやりマット 全2カラー",
+      "price": 3480,
+      "description": "敷くだけでひんやりする接触冷感パッドです。ソファやベッド、ペットの暑さ対策にも。約80×90cm、重さ約400g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/58312d9412dd6c69b37344611b5bc33e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168938976",
+      "url": "https://rakukaji.base.shop/items/168938976",
+      "name": "洗車タオル 大判マイクロファイバー 5枚セット｜約68×140cm",
+      "price": 3980,
+      "description": "超特大サイズのマイクロファイバータオル5枚セットです。吸水性が高く、洗車の拭き上げや大掃除に。約68×140cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3629aed14796481512023a0987b61c5a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168938998",
+      "url": "https://rakukaji.base.shop/items/168938998",
+      "name": "S字フック 落ちないカラビナ構造 10個セット｜脱落防止",
+      "price": 1980,
+      "description": "カラビナ構造で落ちにくいS字フック10個セットです。クローゼットやキッチンの吊り下げ収納に。約10.5×5.5cm、鉄製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/232e7e5bcd82f9750269358cb1f222d5.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939020",
+      "url": "https://rakukaji.base.shop/items/168939020",
+      "name": "ハンガーフック クローバー 10個セット｜透明 粘着式",
+      "price": 2980,
+      "description": "貼るだけ簡単設置の透明ハンガーフック10個セットです。クローバー型で見た目もかわいく、玄関や洗面所に。約8×8cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/71b60ee8cc03dce3680bbc95c5aad5a5.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939035",
+      "url": "https://rakukaji.base.shop/items/168939035",
+      "name": "衣類圧縮袋 5枚セット 約40×60cm｜タンス・旅行の整理に",
+      "price": 2980,
+      "description": "衣類や枕を圧縮して収納できる圧縮袋5枚セットです。タンスの衣替えや旅行のパッキングに。約40×60cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/04999b8b67c5e09bcef5d2a6a8cb52bd.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939054",
+      "url": "https://rakukaji.base.shop/items/168939054",
+      "name": "洗濯機用 防振かさ上げ台 4個セット｜振動・騒音軽減 全4カラー",
+      "price": 2480,
+      "description": "洗濯機の振動・騒音を軽減し、かさ上げで掃除もしやすくなる防振台4個セットです。1段約8.5×8.5×3.5cm、2段約8.5×8.5×6.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8deb4a4d5dea48fa9432dc78baf60410.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168939089",
+      "url": "https://rakukaji.base.shop/items/168939089",
+      "name": "シンク用 自立型 水切りゴミ袋 60枚｜三角コーナー不要",
+      "price": 1980,
+      "description": "自立型で三角コーナーがいらない水切りゴミ袋60枚入りです。水切り穴付きで生ゴミの水気を切り、そのまま捨てられます。約20×17×18cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/72507c87534256b35b428ac57f7e0a19.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "kitchen"
+    },
+    {
+      "id": "168939100",
+      "url": "https://rakukaji.base.shop/items/168939100",
+      "name": "猫砂シャベル ステンレス メッシュ｜ゴミ袋1ロール付き",
+      "price": 2480,
+      "description": "ステンレス製メッシュの猫砂シャベルです。砂だけを落として固まった部分をすくいやすく、ゴミ袋1ロール付き。約27×11×3cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2aef5dda11a1ce834708b66417cf59f6.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "pet"
+    },
+    {
+      "id": "168939125",
+      "url": "https://rakukaji.base.shop/items/168939125",
+      "name": "ネックピロー 空気タイプ 全5色｜持ち運び 首枕",
+      "price": 2480,
+      "description": "空気入れ一体型でコンパクトに持ち運べるネックピローです。飛行機・車・デスクでの仮眠に。使用時約30×25×12cm、収納時約15×10×5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0a31d38eb94497e94f022f746abbc829.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168939154",
+      "url": "https://rakukaji.base.shop/items/168939154",
+      "name": "晴雨兼用日傘 24本骨 折りたたみ 完全遮光 全4色｜ワンタッチ式",
+      "price": 3980,
+      "description": "24本骨で強風に強い折りたたみ日傘です。完全遮光・UVカット99.9%以上、撥水加工で雨の日も使えます。直径約105cm、折りたたみ時約30cm、約380g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8583487a0dcd5242449685dd23542fe3.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168939170",
+      "url": "https://rakukaji.base.shop/items/168939170",
+      "name": "エアークッション 空気入れ一体型 全3カラー｜折りたたみ座布団 ポーチ付き",
+      "price": 3480,
+      "description": "押すだけで膨らむ空気入れ一体型のエアークッション座布団です。専用ポーチ付きで持ち運びに便利、防水仕様。約40×30×5cm、約150g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/65bd11130617ba0eb6bee0ac58b725d2.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168939392",
+      "url": "https://rakukaji.base.shop/items/168939392",
+      "name": "バッグハンガー テーブル用 折りたたみ 丸形 全5カラー｜カバン掛け",
+      "price": 1980,
+      "description": "テーブルの縁にかけてカバンを吊るせる折りたたみ式バッグハンガーです。床置きを避けたいカフェやオフィスに。約8.5×10.5×2cm、約30g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3fe1e697f79577f4cd920c3c4bc22f66.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939409",
+      "url": "https://rakukaji.base.shop/items/168939409",
+      "name": "バッグハンガー 2WAY スマホスタンド兼用 折りたたみ 全2カラー",
+      "price": 1980,
+      "description": "バッグ掛けとスマホスタンドの2WAY仕様。亜鉛合金製でしっかり支え、折りたたんで持ち運べます。約7.5×1.8×0.8cm、約65g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e5c749f83cd2de0c95058bdb575487c4.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939438",
+      "url": "https://rakukaji.base.shop/items/168939438",
+      "name": "ストームグラス 雫型 全4カラー｜天気予報インテリア",
+      "price": 3980,
+      "description": "結晶の変化で天気を楽しむストームグラスです。デスクや棚に置くだけで絵になる雫型デザイン。高さ約11cm・直径約6cm、約130g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/493e539a820df74ca108e314a487d11a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168939478",
+      "url": "https://rakukaji.base.shop/items/168939478",
+      "name": "静電気除去 キーホルダー 全4カラー｜ドアノブ・車のパチッと対策",
+      "price": 1980,
+      "description": "触れるだけで静電気を逃がすキーホルダーです。冬のドアノブや車の乗り降りのパチッと対策に。約5.5×0.9cm、約12g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/55d010e0aa5477523db3a249c77ea1b8.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168939510",
+      "url": "https://rakukaji.base.shop/items/168939510",
+      "name": "携帯トイレ 4個セット 750ml 全3カラー｜防災・車・渋滞用",
+      "price": 1980,
+      "description": "吸水ポリマーで固める使い捨て携帯トイレ4個セットです。1個あたり容量750ml、男女兼用。防災備蓄や車に。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8dfeab113440d4c2381de24e150281d3.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168939602",
+      "url": "https://rakukaji.base.shop/items/168939602",
+      "name": "衣類用脱湿 丸型 2個セット 全3カラー｜クローゼット 吊り下げ除湿",
+      "price": 2980,
+      "description": "クローゼットに吊るすだけの脱湿剤2個セットです。乾燥剤200g付属で衣類の湿気・カビ対策に。約22×8×5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/873747ed99c9ef05204613c0e1382cb9.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168939621",
+      "url": "https://rakukaji.base.shop/items/168939621",
+      "name": "戸当たりクッション 透明 8個セット｜ドア・壁の傷防止 粘着式",
+      "price": 1980,
+      "description": "ドアや家具の当たる部分に貼る透明シリコンクッション8個セットです。壁の傷や衝撃音を軽減。直径約40mm×厚み約8mm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e0c0526fc5b4c74e83419151efb1d03a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168939660",
+      "url": "https://rakukaji.base.shop/items/168939660",
+      "name": "超軽量 折りたたみ日傘 140g 晴雨兼用 全6カラー｜コンパクト",
+      "price": 3480,
+      "description": "わずか約140gの超軽量折りたたみ日傘です。UVカット・晴雨兼用でバッグに入れっぱなしでも気になりません。展開時直径約85cm、収納時約22cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/63249f303447d8693f1c3dbd5e506f98.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168939687",
+      "url": "https://rakukaji.base.shop/items/168939687",
+      "name": "偏光サングラス 折りたたみ ケース付き 全4カラー｜ドライブ・釣り",
+      "price": 2480,
+      "description": "小さく折りたためる偏光サングラスです。専用ケース付きでドライブや釣り、アウトドアに。約22g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ac0ea1718cff590124a558fda21aebe7.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168939711",
+      "url": "https://rakukaji.base.shop/items/168939711",
+      "name": "ペットスリング 抱っこ紐 全3サイズ｜犬・猫 飛び出し防止",
+      "price": 2980,
+      "description": "飛び出し防止・ポケット付きのペット用スリング抱っこ紐です。犬・猫の通院やお出かけに。ポリエステル製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0b2ea6f82b489e52337706c70d6e460d.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "pet"
+    },
+    {
+      "id": "168939741",
+      "url": "https://rakukaji.base.shop/items/168939741",
+      "name": "トレカ収納BOX ハーフサイズ アクリル マグネット式｜UVカット",
+      "price": 3980,
+      "description": "アクリル製マグネット式のトレカ収納BOXです。UVカット率約90%でカードの日焼けを防ぎます。外寸約5.5×9×15.5cm、約280g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/413ab531425e76aeac0c21d3571005d9.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "storage"
+    },
+    {
+      "id": "168939755",
+      "url": "https://rakukaji.base.shop/items/168939755",
+      "name": "オニヤンマ 虫除け 3個セット｜安全ピン・フック付き",
+      "price": 3480,
+      "description": "オニヤンマの姿で虫を寄せ付けにくくする虫除け3個セットです。安全ピン・フック付きで帽子やバッグ、ベランダに。約10.5×12×2cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/907d8177d160a56232d668219a032555.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168944216",
+      "url": "https://rakukaji.base.shop/items/168944216",
+      "name": "カードスリーブ パーフェクトスリーブ 100枚セット｜UVカット トレカ保護",
+      "price": 1980,
+      "description": "PSAケース用パーフェクトスリーブ100枚セットです。UVカットでトレカの日焼け・傷を防ぎます。約138×87mm、ナイロン製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d0b10044b3c24fd427524f6420743d5c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944248",
+      "url": "https://rakukaji.base.shop/items/168944248",
+      "name": "トップローダー 硬質スリーブ 25枚セット 全2カラー｜トレカ保護",
+      "price": 1980,
+      "description": "硬質PVC製トップローダー25枚セットです。大切なカードを折れ・傷から守ります。約10.2×7.7cm、対応カード約9×6.4cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/1d636ecf4559508c58b8cdd94cbbaa8e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944287",
+      "url": "https://rakukaji.base.shop/items/168944287",
+      "name": "耳栓 ノイズキャンセル 第3層構造 全5カラー｜睡眠・集中",
+      "price": 1980,
+      "description": "第3層構造で騒音をやわらげるシリコン耳栓1ペアです。睡眠・勉強・仕事の集中に。約2×1.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/df147e8b507af9a5339a2db8ec456aad.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168944307",
+      "url": "https://rakukaji.base.shop/items/168944307",
+      "name": "アイマスク 99%遮光 低反発メモリーフォーム｜安眠",
+      "price": 2480,
+      "description": "遮光率99%の低反発メモリーフォームアイマスクです。目元を圧迫しにくく安眠をサポート。約23×10cm、約30g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9a019e786b1953beddbe615549593ffa.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168944340",
+      "url": "https://rakukaji.base.shop/items/168944340",
+      "name": "おしりアニマル ドアクッション 全4タイプ｜ドア・壁の傷防止",
+      "price": 1980,
+      "description": "貼るだけでドアや壁の傷・衝撃をやわらげる、かわいいおしり型クッションです。粘着シール式、約8〜9cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/cd0ee13a3272cd336a944d5529116c44.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944405",
+      "url": "https://rakukaji.base.shop/items/168944405",
+      "name": "50色 固形水彩絵の具セット ケース・水筆付き｜イラスト・塗り絵",
+      "price": 3980,
+      "description": "50色の固形水彩絵の具と水筆・筆のセットです。合金ケース入りで持ち運びにも。ケース約8.5×20×3.3cm、約275g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/03143002044a8ff7efdad191d2bce650.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944429",
+      "url": "https://rakukaji.base.shop/items/168944429",
+      "name": "開かない貯金箱 ステンレス 立方体12cm 全2カラー｜500円玉貯金",
+      "price": 2980,
+      "description": "開け口のないスチール製貯金箱です。500円玉約1,150枚が目安で、本気の貯金に。一辺約12cm、約323g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8800a29ac98f7096b88f2a2682e162a1.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944450",
+      "url": "https://rakukaji.base.shop/items/168944450",
+      "name": "ハエ捕りネット ハエトリソウ型｜虫取り 折りたたみ",
+      "price": 3480,
+      "description": "ハエトリソウ型のユニークな虫取りネットです。全長約46cm、網部分約30.5×23cm、約107g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/48494533747e4995f3e8e7123f945645.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "laundry-cleaning"
+    },
+    {
+      "id": "168944467",
+      "url": "https://rakukaji.base.shop/items/168944467",
+      "name": "雪綿 フェイクスノー 100g｜クリスマス・冬の装飾 人工雪",
+      "price": 2480,
+      "description": "綿タイプの人工雪100g入りです。クリスマスツリーや冬のディスプレイ、撮影小物に。PP綿製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/fff8c30ca10a9fbed12fea327f83eeeb.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944484",
+      "url": "https://rakukaji.base.shop/items/168944484",
+      "name": "ジャンボボウリング 風船 ピン6本・ボール付き｜室内遊び",
+      "price": 4980,
+      "description": "空気で膨らませる巨大ボウリングセットです。ピン高さ約60cm×6本、ボール直径約40cm。室内パーティーや子どもの遊びに。PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3bfd473775742bf26ddb56d2a09e973f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944519",
+      "url": "https://rakukaji.base.shop/items/168944519",
+      "name": "風水 招き犬 ブルドッグ 全2カラー｜開運 置物",
+      "price": 4980,
+      "description": "風水モチーフの招き犬ブルドッグ置物です。玄関やデスクの開運インテリアに。約7×4×8cm、約80g、樹脂製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e43f28d389bc4cf8179ee916623983c7.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168944532",
+      "url": "https://rakukaji.base.shop/items/168944532",
+      "name": "クリスマス どんぐり オーナメント 20個セット｜ツリー飾り",
+      "price": 2480,
+      "description": "どんぐり型オーナメント20個セットです。ツリーやリースの飾り付けに。1個直径約2.5cm・高さ約3cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/29bc7d57ab3326676e7f544cb4c5db2b.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168944547",
+      "url": "https://rakukaji.base.shop/items/168944547",
+      "name": "丸まるハリネズミ ぬいぐるみ 25cm｜抱き枕 癒し",
+      "price": 5980,
+      "description": "丸まって眠る姿がかわいいハリネズミぬいぐるみです。約25×18×18cm、約330g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/02e6ed0d7074a67f46e2bb4f90e882e0.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944566",
+      "url": "https://rakukaji.base.shop/items/168944566",
+      "name": "プレシオサウルス ぬいぐるみ 首が曲がる｜恐竜",
+      "price": 3980,
+      "description": "首部ワイヤー入りでポーズを変えられるプレシオサウルスぬいぐるみです。約40×24×12cm、約210g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/1301055ccbbb2a6e9363f66899b4ac05.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944714",
+      "url": "https://rakukaji.base.shop/items/168944714",
+      "name": "木製 クリスマスツリー 卓上 全2種｜北欧風オブジェ",
+      "price": 2480,
+      "description": "差し込み式の木製卓上クリスマスツリーです。玄関やデスクに北欧風の彩りを。約21.5×11×4cm、約35g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ee3580d8fd5f4bc3565c2b8fc0378167.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168944798",
+      "url": "https://rakukaji.base.shop/items/168944798",
+      "name": "スクイーズ ブロックチーズ 飛び出すネズミ 全3カラー｜ストレス解消",
+      "price": 2480,
+      "description": "押すとネズミが飛び出すチーズ型スクイーズです。デスクの息抜きやストレス解消に。約4×4×4cm、約21g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b38b0cdaf294d664f67c2413d151be7c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944836",
+      "url": "https://rakukaji.base.shop/items/168944836",
+      "name": "無限キューブ フィジェットキューブ 全3カラー｜集中・暇つぶし",
+      "price": 4980,
+      "description": "合金製の無限キューブです。手の中で回し続ける感覚がクセになるフィジェットトイ。折りたたみ時一辺約4cm、約176g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c74af9dfac5b86b200954f7776dd66de.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944863",
+      "url": "https://rakukaji.base.shop/items/168944863",
+      "name": "業務用 クラフトテープ 50m 強粘着 10個セット｜梱包・引越し",
+      "price": 4980,
+      "description": "強粘着クラフトテープ10個セットです。1個あたり幅約5cm・長さ50m。梱包や引越しのまとめ買いに。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4195c65ffd86044ee250748d7749dc98.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "desk"
+    },
+    {
+      "id": "168944889",
+      "url": "https://rakukaji.base.shop/items/168944889",
+      "name": "かっさ カッサプレート テラヘルツ｜フェイス・ボディケア",
+      "price": 2480,
+      "description": "テラヘルツ素材のかっさプレートです。顔・首・肩のマッサージケアに。約8×5×0.6cm、約45g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0ca1a6b6784a7df04767a20a8fb21a81.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168944907",
+      "url": "https://rakukaji.base.shop/items/168944907",
+      "name": "ジャイアントバット インフレータブル 165cm｜応援・パーティー",
+      "price": 2480,
+      "description": "全長約165cmの巨大インフレータブルバットです。応援グッズやパーティーの盛り上げに。PVC製、約177g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7bf32d9f058078c9c26499ffec4fdd27.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168944949",
+      "url": "https://rakukaji.base.shop/items/168944949",
+      "name": "シトリン 原石 大粒 2個セット｜天然石 黄水晶",
+      "price": 1980,
+      "description": "天然シトリンの原石2個セットです。インテリアや浄化用に。1個約4×3×3cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/9f3c1811db97c849cf50736ae09b4b8f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945000",
+      "url": "https://rakukaji.base.shop/items/168945000",
+      "name": "黄金 干支守護符 十二支｜開運 お守り",
+      "price": 1980,
+      "description": "十二支から選べる黄金干支守護符です。財布やバッグに入れる開運お守りに。約5×3cm、真鍮製ゴールドカラー。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3bb54d63578fbca4fc35a1736c654bc1.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945015",
+      "url": "https://rakukaji.base.shop/items/168945015",
+      "name": "リップブラシ シリコン 使い捨て 10本セット｜メイク",
+      "price": 1980,
+      "description": "シリコン製使い捨てリップブラシ10本セットです。衛生的に使えてメイク直しや旅行に。全長約10cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/cca380bc01c82cab5c2fd6514fa66622.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945027",
+      "url": "https://rakukaji.base.shop/items/168945027",
+      "name": "カブトムシの幼虫 ぬいぐるみ｜昆虫 クッション",
+      "price": 4480,
+      "description": "リアルでかわいいカブトムシの幼虫ぬいぐるみです。全長約45cm、外寸約18×18×8cm、約125g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/565b707ab47d0fac135eb08eb0a7089d.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945046",
+      "url": "https://rakukaji.base.shop/items/168945046",
+      "name": "鉄扇 武術扇 全2カラー｜太極拳 演舞",
+      "price": 4980,
+      "description": "クロム鋼の鉄扇です。太極拳や武術演舞、舞台小物に。展開幅約60cm、収納時約32.5cm、約340g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4d667199f6d0fc81c61df6f3611c690f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945095",
+      "url": "https://rakukaji.base.shop/items/168945095",
+      "name": "ミニ 招福黄金蟹 置物 6cm｜開運 風水",
+      "price": 2980,
+      "description": "銅合金製の招福黄金蟹ミニ置物です。玄関やデスクの開運インテリアに。約3×6×4cm、約45g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/728e9b0f362d88ff15f89b91e9c5b7de.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945138",
+      "url": "https://rakukaji.base.shop/items/168945138",
+      "name": "刺繍ワッペン 猫 12種類｜シール＆アイロン接着",
+      "price": 1980,
+      "description": "猫12種類から選べる刺繍ワッペンです。シールとアイロン接着の両用でバッグや服のリメイクに。1枚約4.5×3.5〜5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/993bb36c130a8c6e941c1daa32132636.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945171",
+      "url": "https://rakukaji.base.shop/items/168945171",
+      "name": "もふもふアニマル パペットぬいぐるみ 全5種｜手人形",
+      "price": 3980,
+      "description": "手を入れて遊べるもふもふアニマルパペットです。読み聞かせやごっこ遊びに。約25×15cm、約90g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/f70425e06809b4ebf67872fd3aeeeef2.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945198",
+      "url": "https://rakukaji.base.shop/items/168945198",
+      "name": "黒猫 ステンドグラス風 しおり 6枚セット 全6タイプ｜読書",
+      "price": 2480,
+      "description": "黒猫モチーフのステンドグラス風しおり6枚セットです。光に透けるデザインで読書が楽しく。約11.8×4.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/df4ff49914c8234637b2259f08d54d11.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "desk"
+    },
+    {
+      "id": "168945218",
+      "url": "https://rakukaji.base.shop/items/168945218",
+      "name": "とうもろこし輪切り 食品サンプル 2個セット｜撮影・ディスプレイ",
+      "price": 2980,
+      "description": "リアルなとうもろこし輪切り食品サンプル2個セットです。撮影小物やディスプレイに。1個直径約4.5×高さ約3cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d3b310e002d9c0a58e77e238749bdbde.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945250",
+      "url": "https://rakukaji.base.shop/items/168945250",
+      "name": "ブルーベリー 食品サンプル 10個セット｜撮影・ディスプレイ",
+      "price": 1980,
+      "description": "リアルなブルーベリー食品サンプル10個セットです。撮影小物やスイーツディスプレイに。1個約1.2cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/612a0ec9cf4dbf486700e5cfa8e060ce.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945270",
+      "url": "https://rakukaji.base.shop/items/168945270",
+      "name": "餃子 食品サンプル 6個セット｜撮影・ディスプレイ",
+      "price": 3980,
+      "description": "リアルな焼き餃子食品サンプル6個セットです。撮影小物や店頭ディスプレイに。1個約4×8.3×3.7cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0aee72a7c01de42f22dde6e78b45aa5e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945299",
+      "url": "https://rakukaji.base.shop/items/168945299",
+      "name": "洋白 ミニ金属ボックス 直径3cm 全2種｜小物入れ",
+      "price": 5980,
+      "description": "イラン産の洋白（銀メッキ）ミニ金属ボックスです。アクセサリーや薬の小物入れに。直径約3×高さ約2cm、約13g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5e78e235e3db60143fa208d1b42791ea.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945338",
+      "url": "https://rakukaji.base.shop/items/168945338",
+      "name": "コスプレ エルフ つけ耳 1ペア｜ハロウィン 仮装",
+      "price": 1980,
+      "description": "エルフ風つけ耳左右1ペアです。コスプレやハロウィンの仮装に。ラテックス製、約30g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d55611931b97559e43b4e7e47afdd809.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945361",
+      "url": "https://rakukaji.base.shop/items/168945361",
+      "name": "A5 4ポケット 6穴 リフィル 10枚｜トレカ・チェキ収納",
+      "price": 1980,
+      "description": "A5用6穴・4ポケットの追加用リフィル10枚です。トレカやチェキの収納に。ポケット内寸約9.3×6.5cm、PP製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3f704d88c4daadad9baa584876435f86.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "desk"
+    },
+    {
+      "id": "168945420",
+      "url": "https://rakukaji.base.shop/items/168945420",
+      "name": "くつろぎビートル 置物 銅製 4.5cm｜昆虫 インテリア",
+      "price": 2980,
+      "description": "銅合金製のくつろぎビートル置物です。デスクや棚のアクセントに。全長約4.5cm、約20g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/70c998b879c94aa38b1b35fc44aa5cfd.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945443",
+      "url": "https://rakukaji.base.shop/items/168945443",
+      "name": "手作り ドリームキャッチャー 7cm 全3カラー｜壁掛け",
+      "price": 3480,
+      "description": "イラン産手作りのドリームキャッチャーです。寝室や窓辺の壁掛けインテリアに。リング直径約7cm、全長約32cm（ブラックホワイトは小型キーホルダータイプ）。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7fc7d4137d6f89597630a99197a0dd1f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945461",
+      "url": "https://rakukaji.base.shop/items/168945461",
+      "name": "カワウソ ぬいぐるみ 磁石入り｜手つなぎ 癒し",
+      "price": 4980,
+      "description": "手に磁石入りのカワウソぬいぐるみです。両手をくっつけて飾れます。約33×17×15cm、約320g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/a6378e2f0984cdbede69dbfc46b4ebd9.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945475",
+      "url": "https://rakukaji.base.shop/items/168945475",
+      "name": "風水クッション 福 35×35cm｜開運 クッション",
+      "price": 4980,
+      "description": "「福」の風水クッションです。ジップ式カバーで洗濯も可能。カバー約35×35cm、約500g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2995752b66bf4347c8224aa8a9d3b0c5.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945498",
+      "url": "https://rakukaji.base.shop/items/168945498",
+      "name": "EDC スライドカード フィジェットトイ 全4種｜集中",
+      "price": 2980,
+      "description": "磁石でスライドする感覚がクセになるEDCフィジェットトイです。約4.5×2.5×1.2cm、約85g、金属製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/b9d6b7098e2a15be4c58519739e0caac.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945544",
+      "url": "https://rakukaji.base.shop/items/168945544",
+      "name": "ハムスター 抱き枕ぬいぐるみ 全4カラー｜癒し クッション",
+      "price": 4480,
+      "description": "大きなハムスター抱き枕ぬいぐるみです。背面ファスナーで分割も可能。約80×43×10cm、約700g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e25283b2725ce2159cc514bd5cdddb03.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "hobby"
+    },
+    {
+      "id": "168945566",
+      "url": "https://rakukaji.base.shop/items/168945566",
+      "name": "災害用 折りたたみテント プライバシーテント｜防災 避難",
+      "price": 6980,
+      "description": "避難所でのプライバシー確保に使える折りたたみテントです。使用時約120×120×191.5cm、収納時約59×59×4cm、約1.89kg。ペグ・ロープ・収納袋付き。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/7b55f770373607c0706e00be8c053c81.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "disaster-life"
+    },
+    {
+      "id": "168945587",
+      "url": "https://rakukaji.base.shop/items/168945587",
+      "name": "黄金のリンゴ 置物 金箔風ガラス｜開運 インテリア",
+      "price": 3980,
+      "description": "金箔風ガラスの黄金リンゴ置物です。玄関やリビングの開運インテリアに。高さ約10×直径約8cm、約263g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5931a273d2c18710add87432418535a5.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945601",
+      "url": "https://rakukaji.base.shop/items/168945601",
+      "name": "クリスマス 木製サンタ ドア吊り下げ｜鈴付き",
+      "price": 3480,
+      "description": "鈴付きの木製サンタ吊り下げ飾りです。ドアや壁のクリスマス装飾に。約18×22cm、約38g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/1b8c2884b61639de68e7f8ec45b7ff41.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945618",
+      "url": "https://rakukaji.base.shop/items/168945618",
+      "name": "クリスマス 鹿・熊 木製置物 全2種｜北欧風",
+      "price": 3980,
+      "description": "北欧風の木製置物です。クリスマスや冬のインテリアに。鹿約18×14×2.5cm、熊約18×10×2.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c81310205afb812baa6d94abd61c7eb7.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "interior"
+    },
+    {
+      "id": "168945666",
+      "url": "https://rakukaji.base.shop/items/168945666",
+      "name": "クリスマス ランチョンマット6枚＋コースター6枚 赤",
+      "price": 3980,
+      "description": "クリスマスの食卓を彩るランチョンマット6枚とコースター6枚のセットです。マット約43×28cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/abfaa7ca51247028e5cb788a3d3277e4.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "kitchen"
+    },
+    {
+      "id": "168945692",
+      "url": "https://rakukaji.base.shop/items/168945692",
+      "name": "ローズクォーツ さざれ石 100g｜天然石 浄化",
+      "price": 1980,
+      "description": "ローズクォーツのさざれ石100gです。ブレスレットの浄化やインテリアに。1粒約0.5〜2cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c61b29542daf79628acadc88564962b1.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945715",
+      "url": "https://rakukaji.base.shop/items/168945715",
+      "name": "倒流香 お香立て 陶器 20cm｜煙の滝",
+      "price": 5980,
+      "description": "煙が滝のように流れる倒流香お香立て（陶器製）です。お香は付属しません。約20×12×14.5cm、約670g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/815fac0d64f7ab13eee7c7ca453702f2.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945732",
+      "url": "https://rakukaji.base.shop/items/168945732",
+      "name": "クリスタル球 5cm ドラゴン 台座付き｜天然石",
+      "price": 5980,
+      "description": "ドラゴンの彫刻入りクリスタル球5cm、台座付きです。全高約7.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8ed9bd2e8f51769cb4249970a837dd5e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945746",
+      "url": "https://rakukaji.base.shop/items/168945746",
+      "name": "アメジスト さざれ石 100g｜天然石 浄化",
+      "price": 1980,
+      "description": "アメジストのさざれ石100gです。ブレスレットの浄化やインテリアに。1粒約0.8〜1.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d5930224a333751a6cdf4577df3bb08b.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945768",
+      "url": "https://rakukaji.base.shop/items/168945768",
+      "name": "護符 南無観世音菩薩 ゴールドカラー｜お守り",
+      "price": 1980,
+      "description": "南無観世音菩薩の護符（ゴールドカラー金属）です。財布やバッグに入れてお守りに。約8.4×5.3cm、約7g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/dfa2e6b72339f2ef184274b549bad290.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945780",
+      "url": "https://rakukaji.base.shop/items/168945780",
+      "name": "龍の置物 五本爪 金龍 真鍮 12.5cm｜風水",
+      "price": 4980,
+      "description": "五本爪の金龍置物（真鍮製）です。風水インテリアや開運グッズに。約12.5×6.5×2.3cm、約285g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/203c150fed7528e99bde0037175feba3.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945798",
+      "url": "https://rakukaji.base.shop/items/168945798",
+      "name": "龍の鐘 龍頭 釣鐘 全2種｜風水 鈴",
+      "price": 3980,
+      "description": "龍頭の釣鐘風鈴です。玄関や窓辺の風水インテリアに。全体約12×9×7cm、約159g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/6571c45014d37ab3d4fe674a886bc819.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fortune-stone"
+    },
+    {
+      "id": "168945806",
+      "url": "https://rakukaji.base.shop/items/168945806",
+      "name": "星座リングネックレス 天球儀 15号｜天文 アクセサリー",
+      "price": 2980,
+      "description": "天球儀モチーフの星座リングネックレス（15号）です。革紐付きでリングにもネックレスにも。直径約2.8cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2554e6aaf9b6d0d5b9e02c11d86bd42f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945819",
+      "url": "https://rakukaji.base.shop/items/168945819",
+      "name": "フクロウリング 青い目 16号｜指輪",
+      "price": 2980,
+      "description": "青い目が印象的なフクロウリング（16号）です。合金製、約5g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0cc570a1a0dd2e9d353a917e9119b752.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945843",
+      "url": "https://rakukaji.base.shop/items/168945843",
+      "name": "コイン型 龍ネックレストップ ステンレス 3.8cm｜トップのみ",
+      "price": 3980,
+      "description": "コイン型の龍ネックレストップ（ステンレス製）です。トップのみでチェーンは付属しません。直径約3.8cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/c4997b7c40096db8af64206403f02a25.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    },
+    {
+      "id": "168945853",
+      "url": "https://rakukaji.base.shop/items/168945853",
+      "name": "黒曜石 六角形ネックレス 天然石｜魔除け",
+      "price": 3980,
+      "description": "黒曜石の六角形トップネックレスです。魔除けの天然石アクセサリーに。トップ約2.5×2.7cm、紐長約72cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
+      "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d87c9e965cedb8520b3a3fa05d1fae19.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+      "category": "fashion"
+    }
+  ]
+}

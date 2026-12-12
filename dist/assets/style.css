@@ -1,0 +1,257 @@
+/* クラカジ便利グッズ店 Stylesheet */
+:root {
+  --primary: #0E7C6B;
+  --primary-dark: #095c4f;
+  --primary-light: #e6f4f1;
+  --text: #1f2937;
+  --text-muted: #4b5563;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e5e7eb;
+  --accent: #d97706;
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
+}
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; display: block; }
+
+.container { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+.site-header {
+  background: var(--surface);
+  border-bottom: 2px solid var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.site-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: 0.02em;
+}
+.site-logo:hover { text-decoration: none; }
+.header-cta {
+  background: var(--primary);
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.header-cta:hover { background: var(--primary-dark); text-decoration: none; }
+
+.nav-bar {
+  background: var(--primary-light);
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+}
+.nav-list {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+  white-space: nowrap;
+  font-size: 0.875rem;
+}
+.nav-list a { color: var(--primary-dark); font-weight: 600; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #fff;
+  padding: 40px 16px;
+  text-align: center;
+}
+.hero h1 { margin: 0 0 12px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+.hero p { margin: 0 auto 20px; max-width: 680px; opacity: 0.95; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn-primary { background: var(--primary); color: #fff !important; }
+.btn-primary:hover { background: var(--primary-dark); text-decoration: none; }
+.btn-white { background: #fff; color: var(--primary-dark) !important; }
+.btn-white:hover { background: var(--primary-light); text-decoration: none; }
+.btn-block { display: block; width: 100%; max-width: 420px; margin: 16px auto; }
+
+/* Breadcrumb */
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 16px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Grids & Cards */
+.section { padding: 28px 0; }
+.section-title {
+  font-size: 1.35rem;
+  border-left: 4px solid var(--primary);
+  padding-left: 12px;
+  margin: 0 0 18px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card-img-wrap {
+  aspect-ratio: 1 / 1;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+.card-price {
+  color: var(--primary-dark);
+  font-weight: 800;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.badge {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+/* Article Layout */
+.article-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin: 16px 0 32px;
+}
+.article-header h1 {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  margin: 8px 0 14px;
+  line-height: 1.35;
+}
+.product-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+@media (max-width: 720px) {
+  .product-hero { grid-template-columns: 1fr; }
+}
+.product-hero img {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  width: 100%;
+}
+.cta-box {
+  background: var(--primary-light);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 20px 0;
+  text-align: center;
+}
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+.spec-table th, .spec-table td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 0.92rem;
+}
+.spec-table th {
+  background: #f8fafc;
+  width: 30%;
+  color: var(--text-muted);
+}
+
+/* Affiliate Placeholder */
+.affiliate-placeholder {
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+  border-radius: var(--radius);
+  padding: 14px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 24px 0;
+}
+
+/* Footer */
+.site-footer {
+  background: #111827;
+  color: #d1d5db;
+  padding: 32px 16px;
+  margin-top: 40px;
+  font-size: 0.875rem;
+}
+.site-footer a { color: #99f6e4; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+.footer-bottom {
+  border-top: 1px solid #374151;
+  margin-top: 24px;
+  padding-top: 16px;
+  text-align: center;
+  font-size: 0.8rem;
+}
