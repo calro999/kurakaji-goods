@@ -529,12 +529,12 @@ def render_layout(
       <div class="footer-grid">
         <div>
           <strong>{esc(SITE_NAME)}</strong>
-          <p>「{esc(title.split('｜')[0])}」をご覧いただきありがとうございます。毎日の暮らしを少し快適にする便利グッズ・収納雑貨をご紹介しており、商品のご購入は公式BASEショップにて承っております。</p>
+          <p>「{esc(title.split('｜')[0])}」をご覧いただきありがとうございます。{esc(title.split('｜')[0])}をはじめ、毎日の暮らしを少し快適にする便利グッズ・収納雑貨のご購入は公式BASEショップにて承っております。</p>
         </div>
         <div>
           <strong>ショップ・コンテンツ</strong>
           <ul>
-            <li><a href="/">トップページ</a></li>
+            <li><a href="/">トップページ（{esc(title.split('｜')[0])}から戻る）</a></li>
             <li><a href="/about/">運営者情報</a></li>
             <li><a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></li>
             <li><a href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">姉妹サイト『クラカジ』</a></li>
