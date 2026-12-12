@@ -644,8 +644,8 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </div>
 
         <section>
-          <h2 class="section-title">こんなお悩みにおすすめ</h2>
-          <p>{esc(cat['name'])}周りが散らかりやすい、限られたスペースを有効活用したい、といった日常のお悩みをお持ちの方に取り入れやすいアイテムです。</p>
+          <h2 class="section-title">こんな方・シーンにおすすめ</h2>
+          <p>「{esc(product['name'])}」は、{esc(cat['name'])}周りの使い勝手を見直したい方や、日々の片付け・暮らしの作業を少しでもスムーズにしたい方に向いているアイテムです。{esc(short_desc)}</p>
         </section>
 
         <section>
