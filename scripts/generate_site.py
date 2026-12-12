@@ -770,7 +770,8 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     ]
     base_name = product["name"].split("｜")[0].strip()
     desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
-    desc_text = re.sub(r"【配送・返品について】.*", "", desc_text, flags=re.S).strip()
+    desc_text = re.sub(r"【配送・返品について】.*", "", desc_text, flags=re.S)
+    desc_text = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc_text, flags=re.S).strip()
     desc_text = f"{desc_text}（{base_name}はご注文確認後3〜7日程度で全国送料無料にて発送予定。初期不良等は到着後3日以内にご連絡ください）"
     short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     specs = extract_product_specs(product)
@@ -781,11 +782,11 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     checked_nums = " / ".join([v for v in (specs["size"], specs["set_count"], specs["color"]) if v != "表記なし"]) or "商品ページ内表記なし（価格のみ確認済み）"
 
     faqs = guide.get("faqs") or [
-        (f"{base_name}の価格はいくらですか？", f"現在の参考価格は{format_price(product['price'])}です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
-        (f"{base_name}のサイズやセット内容は？", f"確認できた表記は、サイズ・容量：{specs['size']}／セット内容・入数：{specs['set_count']}／カラー：{specs['color']}です。"),
+        (f"{base_name}の価格はいくらですか？", f"{base_name}の参考価格は{format_price(product['price'])}で、全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
+        (f"{base_name}のサイズやセット内容は？", f"{base_name}の確認できた表記は、サイズ・容量：{specs['size']}／セット内容・入数：{specs['set_count']}／カラー：{specs['color']}です。"),
         (f"{base_name}はどんな人に向いていますか？", good_for),
         (f"{base_name}が向かないケースはありますか？", bad_for),
-        ("購入前に確認すべきポイントは？", "設置・収納予定場所の実寸（幅・奥行き・高さ）と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
+        (f"{base_name}を購入する前に確認すべきポイントは？", f"{base_name}の設置・収納予定場所の実寸（幅・奥行き・高さ）と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
     ]
     faq_html = "".join(
         f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
@@ -799,7 +800,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
             a for a in MATOME_ARTICLES if a not in related_articles
         ][: 3 - len(related_articles)]
     related_articles_html = "".join(
-        f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
+        f'<li><a href="/articles/{a["slug"]}/">{esc(base_name)}とあわせて読みたい：{esc(a["title"].split("｜")[0])}</a></li>'
         for a in related_articles
     )
 
@@ -837,7 +838,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
               {esc(format_price(product['price']))}
             </p>
             <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 16px;">
-              ※価格・在庫・送料条件の最新情報はBASE公式ショップの商品ページにてご確認ください。
+              ※{esc(base_name)}の価格・在庫・送料条件の最新情報はBASE公式ショップでご確認ください。
             </p>
             <a class="btn btn-primary btn-block" href="{esc(product['url'])}" target="_blank" rel="noopener">
               BASE公式ショップで詳細・購入を見る
@@ -867,7 +868,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </section>
 
         <div class="cta-box">
-          <p style="margin:0 0 10px;font-weight:700;">サイズやカラー展開、最新の在庫状況は公式ショップで確認できます</p>
+          <p style="margin:0 0 10px;font-weight:700;">{esc(base_name)}のサイズやカラー展開、最新の在庫状況は公式ショップで確認できます</p>
           <a class="btn btn-primary" href="{esc(product['url'])}" target="_blank" rel="noopener">
             {esc(product['name'])}をBASEで見る
           </a>
@@ -1023,8 +1024,9 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         related_articles += [
             a for a in MATOME_ARTICLES if a["slug"] != article["slug"] and a not in related_articles
         ][: 3 - len(related_articles)]
+    short_art_rel = article["title"].split("｜")[0]
     related_articles_html = "".join(
-        f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
+        f'<li><a href="/articles/{a["slug"]}/">{esc(short_art_rel)}とあわせて読みたい：{esc(a["title"].split("｜")[0])}</a></li>'
         for a in related_articles
     )
 
