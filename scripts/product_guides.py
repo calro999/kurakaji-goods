@@ -267,7 +267,7 @@ def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[s
         (f"{base}はどんな悩みに効果的ですか？", f"主に「{problem}」に悩んでいる方に向いており、{cat['name']}周りの使い勝手を改善したい場面で活躍します。"),
         (f"{base}が効かない・失敗するケースは？", f"{base}を本来の用途以外で使ったり、設置場所のサイズ・耐荷重を確認せずに購入したりすると期待通りの効果が得られません。"),
         (f"{base}のサイズ・素材・セット内容は？", f"{base}の確認できた表記は、サイズ：{specs['size']}／セット内容：{specs['set_count']}／カラー：{specs['color']}／素材：{specs['material']}です。"),
-        (f"{base}の価格はいくらですか？", f"{base}の参考価格は{product['price']:,}円です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
+        (f"{base}の価格はいくらですか？", f"{base}の参考価格は{product['price']:,}円で、全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
         (f"{base}を購入する前に確認すべきポイントは？", f"{base}を使う予定場所の実寸と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
     ]
 

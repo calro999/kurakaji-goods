@@ -567,16 +567,16 @@ def breadcrumb_ld(items: list) -> dict:
     }
 
 
-def render_coupon_box(cta_url: str) -> str:
+def render_coupon_box(cta_url: str, context_label: str = "クラカジ便利グッズ店") -> str:
     return f"""
     <aside class="coupon-box" aria-label="クーポン・送料無料キャンペーン">
       <span class="coupon-badge">期間限定キャンペーン</span>
-      <h2 class="coupon-title">全品5%OFFクーポン配布中＆全品送料無料！</h2>
+      <h2 class="coupon-title">{esc(context_label)}も対象！全品5%OFFクーポン＆送料無料</h2>
       <div class="coupon-code-row">
         <span class="coupon-code">7PWC9EJ3</span>
         <span class="coupon-meta">有効期限：2027/1/31まで ／ 全品送料無料</span>
       </div>
-      <p style="margin:0 0 14px;font-size:0.9rem;color:#7c2d12;">BASE公式ショップの購入手続き画面でクーポンコード「<strong>7PWC9EJ3</strong>」をご入力ください。</p>
+      <p style="margin:0 0 14px;font-size:0.9rem;color:#7c2d12;">{esc(context_label)}をご検討の方は、BASE公式ショップの購入手続き画面でクーポンコード「<strong>7PWC9EJ3</strong>」をご入力ください。</p>
       <a class="btn btn-coupon" href="{esc(cta_url)}" target="_blank" rel="noopener">BASE公式ショップでクーポンを使う →</a>
     </aside>
     """
@@ -641,7 +641,7 @@ def generate_top_page(categories: list, products: list) -> str:
     </section>
 
     <div class="container">
-      {render_coupon_box(BASE_SHOP_URL)}
+      {render_coupon_box(BASE_SHOP_URL, "クラカジ便利グッズ店トップ")}
       <section class="section">
         <h2 class="section-title">お悩み別・暮らしの特集記事</h2>
         <div class="grid">{matome_cards}</div>
@@ -768,9 +768,11 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         (cat["name"], f"/categories/{cat['slug']}/"),
         (product["name"], f"/products/{product['id']}/"),
     ]
-    desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
-    short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     base_name = product["name"].split("｜")[0].strip()
+    desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
+    desc_text = re.sub(r"【配送・返品について】.*", "", desc_text, flags=re.S).strip()
+    desc_text = f"{desc_text}（{base_name}はご注文確認後3〜7日程度で全国送料無料にて発送予定。初期不良等は到着後3日以内にご連絡ください）"
+    short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     specs = extract_product_specs(product)
     guide = PILLAR_PRODUCT_GUIDES.get(product["id"]) or build_dynamic_product_guide(product, cat, specs)
     page_h1 = guide["title"]
@@ -843,7 +845,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           </div>
         </div>
 
-        {render_coupon_box(product['url'])}
+        {render_coupon_box(product['url'], base_name)}
 
         <div class="conclusion-box">
           <strong>【結論】{esc(base_name)}が向く人・向かない人・確認数値</strong>
@@ -1050,7 +1052,8 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         p_cat = cat_map.get(p["category"], categories[0])
         p_anchor = get_product_seo_title(p, p_cat)
         p_desc = " ".join(p.get("description", "").split())
-        short_point = (p_desc[:55] + "…") if len(p_desc) > 55 else (p_desc or f"{article['category']}周りの整理に便利")
+        p_base = p["name"].split("｜")[0].strip()
+        short_point = f"{p_base}（{article['keywords'][0]}向け）：" + ((p_desc[:40] + "…") if len(p_desc) > 40 else (p_desc or f"{article['category']}周りの整理に便利"))
         top3_rows += f"""
         <tr>
           <td><strong>{idx}位</strong></td>
