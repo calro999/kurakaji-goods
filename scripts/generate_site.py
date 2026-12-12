@@ -374,7 +374,7 @@ def render_layout(
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="coZPyZG8hEgx-5f5ttYr8XADEwgpewCeQQ" />
+  <meta name="google-site-verification" content="d20QMfnfdcoZPyZG8hEgx-5f5ttYr8XADEwgpewCeQQ" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-QQ2NKC7KVZ"></script>
   <script>
