@@ -382,6 +382,49 @@ img {{ max-width: 100%; height: auto; display: block; }}
   text-decoration: none;
 }}
 
+/* SEO Conclusion & Comparison Table */
+.conclusion-box {{
+  background: #f0fdfa;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 16px 20px;
+  margin: 20px 0;
+}}
+.conclusion-box strong {{
+  display: block;
+  color: var(--primary-dark);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}}
+.compare-table-wrap {{
+  overflow-x: auto;
+  margin: 16px 0 28px;
+}}
+.compare-table {{
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: #fff;
+}}
+.compare-table th, .compare-table td {{
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}}
+.compare-table th {{
+  background: #f8fafc;
+  font-weight: 700;
+  white-space: nowrap;
+}}
+.checklist-box {{
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin: 16px 0;
+}}
+
 /* Footer */
 .site-footer {{
   background: #111827;
@@ -894,6 +937,38 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           <ul style="padding-left:20px;">{"".join(pr_items)}</ul>
         </section>"""
 
+    top3_rows = ""
+    for idx, p in enumerate(matched[:3], 1):
+        p_desc = " ".join(p.get("description", "").split())
+        short_point = (p_desc[:55] + "…") if len(p_desc) > 55 else (p_desc or f"{article['category']}周りの整理に便利")
+        top3_rows += f"""
+        <tr>
+          <td><strong>{idx}位</strong></td>
+          <td><a href="/products/{p['id']}/">{esc(p['name'])}</a></td>
+          <td style="white-space:nowrap;font-weight:700;color:var(--primary-dark);">{esc(format_price(p['price']))}</td>
+          <td>{esc(short_point)}</td>
+          <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a></td>
+        </tr>"""
+
+    conclusion_and_compare_html = f"""
+        <div class="conclusion-box">
+          <strong>【結論】{esc(article['title'].split('｜')[0])}のポイント</strong>
+          <p style="margin:0;">{esc(article['description'])} まずは使用場所のサイズを測り、動線に合った上位3アイテムから取り入れるのが最短ルートです。</p>
+        </div>
+        <section>
+          <h2 class="section-title">おすすめ商品3選 比較表</h2>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr><th>順位</th><th>商品名</th><th>価格</th><th>特徴・おすすめポイント</th><th>公式ショップ</th></tr>
+              </thead>
+              <tbody>{top3_rows}</tbody>
+            </table>
+          </div>
+        </section>"""
+
+    extra_html = article.get("extra_html", "")
+
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
@@ -906,7 +981,10 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
 
         <p>{esc(article['description'])}</p>
 
+        {conclusion_and_compare_html}
+
         {sections_html}
+        {extra_html}
 
         <section class="section">
           <h2 class="section-title">おすすめの便利グッズ</h2>
