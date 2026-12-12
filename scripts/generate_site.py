@@ -23,6 +23,13 @@ BASE_SHOP_URL = "https://rakukaji.base.shop"
 PRIMARY_COLOR = "#0E7C6B"
 TODAY_ISO = datetime.now().strftime("%Y-%m-%d")
 
+AFFILIATE_LINKS = {
+    "shirai": '<a href="https://px.a8.net/svt/ejp?a8mat=4B89KS+9H3DEA+4D8Q+5YZ77" rel="nofollow">SHIRAI STORE</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B89KS+9H3DEA+4D8Q+5YZ77" alt="" />',
+    "rakuten": '<a href="//af.moshimo.com/af/c/click?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">楽天市場</a><img src="//i.moshimo.com/af/i/impression?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" width="1" height="1" style="border:none;" alt="" />',
+    "tobest": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">TOBEST COOKER｜ゼロフライパン</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" width="1" height="1" style="border:none;" alt="" />',
+    "wavewave": '<a href="//af.moshimo.com/af/c/click?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">WAVEWAVE｜Radiant Graceハイブリッド光美容器特別セット</a><img src="//i.moshimo.com/af/i/impression?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" width="1" height="1" style="border:none;" alt="" />',
+}
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT_DIR / "data" / "products.json"
 DIST_DIR = ROOT_DIR / "dist"
@@ -541,12 +548,21 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
           </div>
         </article>"""
 
+    pr_section = ""
+    if cat["slug"] == "storage":
+        pr_section = f"""
+        <div class="cta-box" style="text-align:left;">
+          <span class="badge">PR</span>
+          <p style="margin:4px 0 0;font-size:0.95rem;">家具・収納棚をまとめて探すなら：{AFFILIATE_LINKS["shirai"]}</p>
+        </div>"""
+
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
       <section class="section">
         <h1 class="section-title">{esc(cat['name'])}の便利グッズ一覧（{len(cat_products)}件）</h1>
         <p>{esc(cat['description'])}</p>
+        {pr_section}
         <div class="grid">{cards}</div>
       </section>
     </div>
@@ -767,6 +783,20 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         for a in related_articles
     )
 
+    pr_items = []
+    if article["category"] == "storage":
+        pr_items.append(f"<li><strong>収納家具・ラックを探す：</strong>{AFFILIATE_LINKS['shirai']}</li>")
+    if article["category"] == "kitchen":
+        pr_items.append(f"<li><strong>調理器具の注目アイテム：</strong>{AFFILIATE_LINKS['tobest']}</li>")
+    if article["slug"] in ("sleep-environment", "winter-dry-cold", "petit-gift"):
+        pr_items.append(f"<li><strong>おうち美容・ケアアイテム：</strong>{AFFILIATE_LINKS['wavewave']}</li>")
+    pr_items.append(f"<li><strong>幅広い日用品・雑貨を比較する：</strong>{AFFILIATE_LINKS['rakuten']}</li>")
+    pr_links_html = f"""
+        <section>
+          <h2 class="section-title">関連ショップ・参考リンク（PR）</h2>
+          <ul style="padding-left:20px;">{"".join(pr_items)}</ul>
+        </section>"""
+
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
@@ -795,6 +825,8 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           <h2 class="section-title">あわせて読みたい関連記事</h2>
           <ul style="padding-left:20px;">{related_articles_html}</ul>
         </section>
+
+        {pr_links_html}
 
         <div class="cta-box">
           <p style="margin:0 0 10px;font-weight:700;">その他のアイテムもBASE公式ショップでチェックできます</p>
