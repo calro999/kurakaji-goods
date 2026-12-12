@@ -8,7 +8,10 @@ def _make_article(slug: str, title: str, category: str, keywords: List[str], des
     parts = title.split("｜", 1)
     short = parts[0]
     subtitle = parts[1] if len(parts) > 1 else description[:28]
-    seo_title = f"【2027年最新】{short}おすすめ5選｜{subtitle}"
+    if "おすすめ" in short:
+        seo_title = f"【2027年最新】{short}5選｜{subtitle}"
+    else:
+        seo_title = f"【2027年最新】{short}おすすめ5選｜{subtitle}"
     return {
         "slug": slug,
         "title": seo_title,

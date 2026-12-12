@@ -13,6 +13,7 @@ from datetime import datetime
 from pathlib import Path
 
 from articles_data import MATOME_ARTICLES
+from product_guides import PILLAR_PRODUCT_GUIDES
 
 # ==============================================================================
 # Configuration (Change SITE_DOMAIN here to update canonical, OGP, sitemap.xml)
@@ -739,6 +740,21 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
     )
 
 
+def extract_product_specs(product: dict) -> dict:
+    text = f"{product.get('name', '')} {product.get('description', '')}"
+    size_matches = re.findall(r"約?\d+(?:[.\-〜～×xX]\d+)*\s*(?:cm|mm|m|g|kg|L|ml|インチ)", text, re.I)
+    color_match = re.search(r"全\d+(?:色|カラー|種)", text)
+    set_matches = re.findall(r"\d+\s*(?:個セット|本セット|枚セット|ピンチ|個|本|枚|組)", text)
+    mat_keywords = ["アクリル", "真鍮", "陶器", "ステンレス", "スチール", "シリコン", "低反発", "メモリーフォーム", "不織布", "PP", "ABS", "PVC", "ガラス", "木製", "綿", "コットン", "ポリエステル", "アルミ"]
+    found_mats = [m for m in mat_keywords if m.lower() in text.lower()]
+    return {
+        "size": " / ".join(dict.fromkeys(size_matches)) if size_matches else "表記なし",
+        "color": color_match.group(0) if color_match else "表記なし",
+        "set_count": " / ".join(dict.fromkeys(set_matches)) if set_matches else "表記なし",
+        "material": "・".join(found_mats) if found_mats else "表記なし",
+    }
+
+
 def generate_product_page(product: dict, cat: dict, related: list, categories: list) -> str:
     crumbs = [
         ("ホーム", "/"),
@@ -747,6 +763,26 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     ]
     desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
     short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
+    base_name = product["name"].split("｜")[0].strip()
+    guide = PILLAR_PRODUCT_GUIDES.get(product["id"], {})
+    page_h1 = guide.get("title", f"{base_name}の効果・使い方は？向く人・デメリットと仕様まとめ")
+    specs = extract_product_specs(product)
+    good_for = guide.get("good_for", f"{cat['name']}周りの使い勝手を見直したい方、{base_name}を手軽に取り入れたい方")
+    bad_for = guide.get("bad_for", "設置場所のサイズや用途が合わない場合、業務用の高耐久仕様を求める方")
+    checked_nums = " / ".join([v for v in (specs["size"], specs["set_count"], specs["color"]) if v != "表記なし"]) or "商品ページ内表記なし（価格のみ確認済み）"
+
+    faqs = [
+        (f"{base_name}の価格はいくらですか？", f"現在の参考価格は{format_price(product['price'])}です。全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
+        (f"{base_name}のサイズやセット内容は？", f"確認できた表記は、サイズ・容量：{specs['size']}／セット内容・入数：{specs['set_count']}／カラー：{specs['color']}です。"),
+        (f"{base_name}はどんな人に向いていますか？", good_for),
+        (f"{base_name}が向かないケースはありますか？", bad_for),
+        ("購入前に確認すべきポイントは？", "設置・収納予定場所の実寸（幅・奥行き・高さ）と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
+    ]
+    faq_html = "".join(
+        f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
+        for q, a in faqs
+    )
+    guide_html = guide.get("guide_html", "")
 
     related_html = ""
     for r in related:
@@ -767,7 +803,8 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
       <article class="article-wrap">
         <header class="article-header">
           <span class="badge">{esc(cat['name'])}</span>
-          <h1>{esc(product['name'])}</h1>
+          <h1>{esc(page_h1)}</h1>
+          <p style="color:var(--text-muted);font-size:0.88rem;margin:6px 0 0;">対象商品：{esc(product['name'])} ／ 最終更新日：{TODAY_ISO}</p>
         </header>
 
         <div class="product-hero">
@@ -789,6 +826,15 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
 
         {render_coupon_box(product['url'])}
 
+        <div class="conclusion-box">
+          <strong>【結論】{esc(base_name)}が向く人・向かない人・確認数値</strong>
+          <ul style="margin:6px 0 0;padding-left:20px;">
+            <li><strong>向く人：</strong>{esc(good_for)}</li>
+            <li><strong>向かない人：</strong>{esc(bad_for)}</li>
+            <li><strong>確認数値：</strong>{esc(checked_nums)}（参考価格：{esc(format_price(product['price']))}）</li>
+          </ul>
+        </div>
+
         <section>
           <h2 class="section-title">こんな方・シーンにおすすめ</h2>
           <p>「{esc(product['name'])}」は、{esc(cat['name'])}周りの使い勝手を見直したい方や、日々の片付け・暮らしの作業を少しでもスムーズにしたい方に向いているアイテムです。{esc(short_desc)}</p>
@@ -807,13 +853,24 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </div>
 
         <section>
-          <h2 class="section-title">商品スペック・概要</h2>
+          <h2 class="section-title">商品スペック・概要（確認済み仕様）</h2>
           <table class="spec-table">
             <tr><th>商品名</th><td>{esc(product['name'])}</td></tr>
             <tr><th>カテゴリ</th><td><a href="/categories/{cat['slug']}/">{esc(cat['name'])}</a></td></tr>
+            <tr><th>サイズ・容量</th><td>{esc(specs['size'])}</td></tr>
+            <tr><th>カラー・種類</th><td>{esc(specs['color'])}</td></tr>
+            <tr><th>セット内容・入数</th><td>{esc(specs['set_count'])}</td></tr>
+            <tr><th>素材</th><td>{esc(specs['material'])}</td></tr>
             <tr><th>価格（参考）</th><td>{esc(format_price(product['price']))}</td></tr>
             <tr><th>販売ショップ</th><td><a href="{esc(product['url'])}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></td></tr>
           </table>
+        </section>
+
+        {guide_html}
+
+        <section>
+          <h2 class="section-title">よくある質問（FAQ）</h2>
+          {faq_html}
         </section>
 
         <div class="cta-box">
@@ -858,6 +915,18 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         "datePublished": TODAY_ISO,
         "dateModified": TODAY_ISO,
         "image": [product["image"]] if product["image"] else [],
+    }
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": a},
+            }
+            for q, a in faqs
+        ],
     }
 
     return render_layout(
