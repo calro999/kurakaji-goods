@@ -806,15 +806,17 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
 
     guide_html = guide.get("guide_html", "")
 
+    related_sorted = sorted(related, key=lambda r: (int(product["id"]) + int(r["id"])) % 997)
     related_html = ""
-    for r in related:
+    for r in related_sorted:
+        r_base = r["name"].split("｜")[0].strip()
         related_html += f"""
         <article class="card">
           <a href="/products/{r['id']}/" class="card-img-wrap">
             <img src="{esc(r['image'])}" alt="{esc(r['name'])}" loading="lazy" />
           </a>
           <div class="card-body">
-            <h3 class="card-title"><a href="/products/{r['id']}/">{esc(r['name'])}</a></h3>
+            <h3 class="card-title"><a href="/products/{r['id']}/">{esc(base_name)}の比較候補：{esc(r_base)}</a></h3>
             <div class="card-price">{esc(format_price(r['price']))}</div>
           </div>
         </article>"""
@@ -1053,9 +1055,8 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
     for idx, p in enumerate(matched[:3], 1):
         p_cat = cat_map.get(p["category"], categories[0])
         p_anchor = get_product_seo_title(p, p_cat)
-        p_desc = " ".join(p.get("description", "").split())
         p_base = p["name"].split("｜")[0].strip()
-        short_point = f"{p_base}（{article['keywords'][0]}向け）：" + ((p_desc[:40] + "…") if len(p_desc) > 40 else (p_desc or f"{article['category']}周りの整理に便利"))
+        short_point = f"{p_base}は{article['keywords'][0]}や{p_cat['name']}の整理に活用でき、{format_price(p['price'])}で導入しやすいアイテムです"
         top3_rows += f"""
         <tr>
           <td><strong>{idx}位</strong></td>

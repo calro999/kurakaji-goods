@@ -1,5 +1,6 @@
 """P1: 20 pillar product guides with unique, long-tail SEO content (effect, usage, cons, failures, comparisons)."""
 
+import re
 from typing import Dict, Any
 
 
@@ -211,6 +212,8 @@ def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[s
     base = name.split("｜")[0].strip()
     sub = name.split("｜")[1].strip() if "｜" in name else ""
     desc = " ".join(product.get("description", "").split())
+    desc = re.sub(r"【配送・返品について】.*", "", desc)
+    desc = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc).strip()
     text = f"{name} {desc}"
 
     # Build a 100% product-specific problem-query prefix (no generic category-only prefixes)
