@@ -219,7 +219,8 @@ def build_dynamic_product_guide(product: dict, cat: dict, specs: dict) -> Dict[s
     sub = name.split("｜")[1].strip() if "｜" in name else ""
     desc = " ".join(product.get("description", "").split())
     desc = re.sub(r"【配送・返品について】.*", "", desc)
-    desc = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc).strip()
+    desc = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc)
+    desc = re.sub(r"[※・\s]*モニター環境により[^。]*。?", "", desc).strip()
     text = f"{name} {desc}"
     spec_hint = f"（{specs['size']}）" if specs["size"] else ""
     size_or_std = specs["size"] or "商品ページ記載のサイズ"

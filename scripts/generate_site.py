@@ -812,7 +812,8 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     base_name = product["name"].split("｜")[0].strip()
     desc_text = product["description"] or f"{product['name']}は、{cat['name']}の整理や日々の暮らしに取り入れやすいアイテムです。"
     desc_text = re.sub(r"【配送・返品について】.*", "", desc_text, flags=re.S)
-    desc_text = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc_text, flags=re.S).strip()
+    desc_text = re.sub(r"ご注文確認後、通常3〜7日程度で発送します.*", "", desc_text, flags=re.S)
+    desc_text = re.sub(r"[※・\s]*モニター環境により[^。]*。?", "", desc_text, flags=re.S).strip()
     desc_text = f"{desc_text}（{base_name}はご注文確認後3〜7日程度で全国送料無料にて発送予定。初期不良等は到着後3日以内にご連絡ください）"
     short_desc = desc_text[:140] + ("..." if len(desc_text) > 140 else "")
     specs = extract_product_specs(product)
@@ -847,7 +848,29 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
 
     guide_html = guide.get("guide_html", "")
 
-    related_sorted = sorted(related, key=lambda r: (int(product["id"]) + int(r["id"])) % 997)
+    use_case_groups = [
+        ["トレカ", "スリーブ", "ローダー", "リフィル"],
+        ["ハンガー", "ピンチ", "脱湿", "ウールボール"],
+        ["水切り", "シンク", "ゴミ袋", "排水口"],
+        ["日傘", "折りたたみ日傘"],
+        ["手袋", "ミトン", "スノーグローブ"],
+        ["レッグウォーマー", "フットカバー"],
+        ["ネックレス", "リング", "ペンダント"],
+        ["アラジンランプ", "スルメダン", "ストームグラス", "お香", "キャンドルホルダー"],
+        ["枕", "ピロー", "クッション", "耳栓", "アイマスク"],
+        ["ケーブル収納", "電源"],
+    ]
+    p_text = f"{product['name']} {product.get('description', '')}"
+    p_groups = [g for g in use_case_groups if any(k in p_text for k in g)]
+    filtered_related = []
+    if p_groups:
+        kws = [k for g in p_groups for k in g]
+        for r in related:
+            r_text = f"{r['name']} {r.get('description', '')}"
+            if any(k in r_text for k in kws):
+                filtered_related.append(r)
+
+    related_sorted = sorted(filtered_related, key=lambda r: (int(product["id"]) + int(r["id"])) % 997)[:4]
     related_html = ""
     for r in related_sorted:
         r_base = r["name"].split("｜")[0].strip()
@@ -952,10 +975,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         </div>
       </article>
 
-      <section class="section">
-        <h2 class="section-title">関連するおすすめ商品</h2>
-        <div class="grid">{related_html}</div>
-      </section>
+      {f'<section class="section"><h2 class="section-title">関連するおすすめ商品</h2><div class="grid">{related_html}</div></section>' if related_html else ''}
 
       <section class="section">
         <h2 class="section-title">あわせて読みたい特集記事</h2>
