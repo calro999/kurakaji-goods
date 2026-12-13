@@ -60,7 +60,7 @@
       "price": 4480,
       "description": "クローゼットや棚の中をすっきり仕分ける、折りたたみ式の収納ボックスです。衣類・下着・靴下・タオルなどを種類ごとに分けて収納でき、取り出しもスムーズ。使わないときは折りたたんでコンパクトにしまえます。 【選べる3タイプ】 ・引き出しタイプ2段：約幅26×奥行34×高さ20cm ・引き出しタイプ3段：約幅25×奥行34×高さ30cm ・小物収納3列：約幅32×奥行34×高さ19cm 【仕様】 重量：約400g 素材：PP板、ポリエステル、綿麻 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5c7232ec37f8ddc738e7999824a4b188.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "fashion"
+      "category": "storage"
     },
     {
       "id": "168926169",
@@ -87,7 +87,7 @@
       "price": 5980,
       "description": "横長ワイドで使いやすい、折りたたみ式のバケツ（洗い桶）です。つけ置き洗い、掃除、ペットのシャンプーなどマルチに活躍。使わないときは高さ約6cmに折りたためて、隙間にすっきり収納できます。持ち手付きで持ち運びも楽々。 【仕様】 容量：約10L 使用時：約21×45×高さ20cm 折りたたみ時：約21×45×高さ6cm 重量：約425g 素材：プラスチック、ゴム ※サイズには2cm程度の誤差がある場合があります。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d549d55ca52ea9a3580a485b5ef17a6e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "pet"
+      "category": "laundry-cleaning"
     },
     {
       "id": "168936548",
@@ -114,7 +114,7 @@
       "price": 4980,
       "description": "差し込むだけで組み立てられる、5段のフックラックです。2〜5段に高さを調整でき、玄関・リビング・クローゼットなど置き場所を選ばない万能ラック。上部フックと棚で、帽子・バッグ・小物をまとめて収納できます。 【仕様】 幅：約80cm 段数：5段（2〜5段に調整可能） 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ba20ae047250ac6d62eec595b4f2e191.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "fashion"
+      "category": "storage"
     },
     {
       "id": "168937412",
@@ -123,7 +123,7 @@
       "price": 4480,
       "description": "泡のようなバブルデザインが目を引く、セラミック調のティッシュケースです。リビングやキッチンのインテリアに馴染み、生活感を抑えておしゃれにティッシュを置けます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/525f57f9203c9f7053bde16c83b5a5f3.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "interior"
     },
     {
       "id": "168937453",
@@ -141,7 +141,7 @@
       "price": 3480,
       "description": "マグネット式のケーブルホルダー6個セットです。充電ケーブルの落下や絡まりを防ぎ、デスク周りをすっきり整理。使いたいときにすぐ手が届きます。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/42f2ad1852371591f9db656b8b941393.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "desk"
     },
     {
       "id": "168937493",
@@ -177,7 +177,7 @@
       "price": 3480,
       "description": "乾燥機に入れて使う羊毛のドライヤーボール3個セット（収納袋付き）です。衣類をふんわり仕上げ、乾燥時間の短縮や静電気の軽減をサポートします。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/1a1020a5cb4d2056303560f2441c6031.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "disaster-life"
+      "category": "laundry-cleaning"
     },
     {
       "id": "168937573",
@@ -195,7 +195,7 @@
       "price": 3980,
       "description": "傘型の吊り下げ除湿剤3個セット（乾燥剤300g付属）です。クローゼットに吊るすだけで湿気を吸収し、大切な衣類をカビやニオイから守ります。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/2b4ec4ac7d4cfa2ed49c12684b8eec70.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "disaster-life"
+      "category": "laundry-cleaning"
     },
     {
       "id": "168937624",
@@ -204,7 +204,7 @@
       "price": 3980,
       "description": "長さ160cmのバネ型アームで、排水管内の髪の毛やゴミを掴んで取り除く掃除用品です。シンクや浴室の排水口の詰まり・ニオイ対策に。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/5baf4ab2261cfd79af7e9d6a8b64bb2a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "laundry-cleaning"
     },
     {
       "id": "168938758",
@@ -366,7 +366,7 @@
       "price": 3980,
       "description": "結晶の変化で天気を楽しむストームグラスです。デスクや棚に置くだけで絵になる雫型デザイン。高さ約11cm・直径約6cm、約130g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/493e539a820df74ca108e314a487d11a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "desk"
+      "category": "interior"
     },
     {
       "id": "168939478",
@@ -393,7 +393,7 @@
       "price": 2980,
       "description": "クローゼットに吊るすだけの脱湿剤2個セットです。乾燥剤200g付属で衣類の湿気・カビ対策に。約22×8×5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/873747ed99c9ef05204613c0e1382cb9.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "disaster-life"
+      "category": "laundry-cleaning"
     },
     {
       "id": "168939621",
@@ -501,7 +501,7 @@
       "price": 3980,
       "description": "50色の固形水彩絵の具と水筆・筆のセットです。合金ケース入りで持ち運びにも。ケース約8.5×20×3.3cm、約275g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/03143002044a8ff7efdad191d2bce650.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "hobby"
     },
     {
       "id": "168944429",
@@ -510,7 +510,7 @@
       "price": 2980,
       "description": "開け口のないスチール製貯金箱です。500円玉約1,150枚が目安で、本気の貯金に。一辺約12cm、約323g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/8800a29ac98f7096b88f2a2682e162a1.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "hobby"
     },
     {
       "id": "168944450",
@@ -528,7 +528,7 @@
       "price": 2480,
       "description": "綿タイプの人工雪100g入りです。クリスマスツリーや冬のディスプレイ、撮影小物に。PP綿製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/fff8c30ca10a9fbed12fea327f83eeeb.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "interior"
     },
     {
       "id": "168944484",
@@ -537,7 +537,7 @@
       "price": 4980,
       "description": "空気で膨らませる巨大ボウリングセットです。ピン高さ約60cm×6本、ボール直径約40cm。室内パーティーや子どもの遊びに。PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/3bfd473775742bf26ddb56d2a09e973f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "fashion"
+      "category": "hobby"
     },
     {
       "id": "168944519",
@@ -546,7 +546,7 @@
       "price": 4980,
       "description": "風水モチーフの招き犬ブルドッグ置物です。玄関やデスクの開運インテリアに。約7×4×8cm、約80g、樹脂製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/e43f28d389bc4cf8179ee916623983c7.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "pet"
+      "category": "fortune-stone"
     },
     {
       "id": "168944532",
@@ -582,7 +582,7 @@
       "price": 2480,
       "description": "差し込み式の木製卓上クリスマスツリーです。玄関やデスクに北欧風の彩りを。約21.5×11×4cm、約35g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/ee3580d8fd5f4bc3565c2b8fc0378167.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "desk"
+      "category": "interior"
     },
     {
       "id": "168944798",
@@ -672,7 +672,7 @@
       "price": 4980,
       "description": "クロム鋼の鉄扇です。太極拳や武術演舞、舞台小物に。展開幅約60cm、収納時約32.5cm、約340g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/4d667199f6d0fc81c61df6f3611c690f.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "hobby"
     },
     {
       "id": "168945095",
@@ -690,7 +690,7 @@
       "price": 1980,
       "description": "猫12種類から選べる刺繍ワッペンです。シールとアイロン接着の両用でバッグや服のリメイクに。1枚約4.5×3.5〜5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/993bb36c130a8c6e941c1daa32132636.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "pet"
+      "category": "hobby"
     },
     {
       "id": "168945171",
@@ -708,7 +708,7 @@
       "price": 2480,
       "description": "黒猫モチーフのステンドグラス風しおり6枚セットです。光に透けるデザインで読書が楽しく。約11.8×4.5cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/df4ff49914c8234637b2259f08d54d11.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "pet"
+      "category": "hobby"
     },
     {
       "id": "168945218",
@@ -717,7 +717,7 @@
       "price": 2980,
       "description": "リアルなとうもろこし輪切り食品サンプル2個セットです。撮影小物やディスプレイに。1個直径約4.5×高さ約3cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d3b310e002d9c0a58e77e238749bdbde.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "interior"
     },
     {
       "id": "168945250",
@@ -726,7 +726,7 @@
       "price": 1980,
       "description": "リアルなブルーベリー食品サンプル10個セットです。撮影小物やスイーツディスプレイに。1個約1.2cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/612a0ec9cf4dbf486700e5cfa8e060ce.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "interior"
     },
     {
       "id": "168945270",
@@ -735,7 +735,7 @@
       "price": 3980,
       "description": "リアルな焼き餃子食品サンプル6個セットです。撮影小物や店頭ディスプレイに。1個約4×8.3×3.7cm、PVC製。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/0aee72a7c01de42f22dde6e78b45aa5e.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "kitchen"
+      "category": "interior"
     },
     {
       "id": "168945299",
@@ -753,7 +753,7 @@
       "price": 1980,
       "description": "エルフ風つけ耳左右1ペアです。コスプレやハロウィンの仮装に。ラテックス製、約30g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/d55611931b97559e43b4e7e47afdd809.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "hobby"
     },
     {
       "id": "168945361",
@@ -771,7 +771,7 @@
       "price": 2980,
       "description": "銅合金製のくつろぎビートル置物です。デスクや棚のアクセントに。全長約4.5cm、約20g。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/70c998b879c94aa38b1b35fc44aa5cfd.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "desk"
+      "category": "interior"
     },
     {
       "id": "168945443",
@@ -861,7 +861,7 @@
       "price": 3980,
       "description": "クリスマスの食卓を彩るランチョンマット6枚とコースター6枚のセットです。マット約43×28cm。 【配送・返品について】 送料無料（全国一律）。ご注文確認後、通常3〜7日程度で発送します（在庫状況により遅れる場合があります）。初期不良・誤配送の場合は到着後3日以内にご連絡ください。お客様都合による返品・交換はお受けできません。",
       "image": "https://baseec-img-mng.akamaized.net/images/item/origin/abfaa7ca51247028e5cb788a3d3277e4.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-      "category": "storage"
+      "category": "interior"
     },
     {
       "id": "168945692",

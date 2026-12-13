@@ -14,6 +14,8 @@ from pathlib import Path
 
 from articles_data import MATOME_ARTICLES
 from product_guides import PILLAR_PRODUCT_GUIDES, build_dynamic_product_guide
+from category_guides import CATEGORY_GUIDES
+from top_summaries import TOP_SUMMARIES
 
 # ==============================================================================
 # Configuration (Change SITE_DOMAIN here to update canonical, OGP, sitemap.xml)
@@ -465,6 +467,7 @@ def render_layout(
     og_image: str = "",
     og_type: str = "website",
     json_ld_list: list = None,
+    footer_label: str = "",
 ) -> str:
     canonical_url = f"{SITE_DOMAIN}{canonical_path}"
     nav_links = "".join(
@@ -529,12 +532,12 @@ def render_layout(
       <div class="footer-grid">
         <div>
           <strong>{esc(SITE_NAME)}</strong>
-          <p>「{esc(title.split('｜')[0])}」をご覧いただきありがとうございます。{esc(title.split('｜')[0])}をはじめ、毎日の暮らしを少し快適にする便利グッズ・収納雑貨のご購入は公式BASEショップにて承っております。</p>
+          <p>「{esc(footer_label or title.split('｜')[0])}」をご覧いただきありがとうございます。{esc(footer_label or title.split('｜')[0])}をはじめ、毎日の暮らしを少し快適にする便利グッズ・収納雑貨のご購入は公式BASEショップにて承っております。</p>
         </div>
         <div>
           <strong>ショップ・コンテンツ</strong>
           <ul>
-            <li><a href="/">トップページ（{esc(title.split('｜')[0])}から戻る）</a></li>
+            <li><a href="/">トップページ（{esc(footer_label or title.split('｜')[0])}から戻る）</a></li>
             <li><a href="/about/">運営者情報</a></li>
             <li><a href="{esc(BASE_SHOP_URL)}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></li>
             <li><a href="https://kurakaji.vercel.app/" target="_blank" rel="noopener">姉妹サイト『クラカジ』</a></li>
@@ -567,16 +570,22 @@ def breadcrumb_ld(items: list) -> dict:
     }
 
 
-def render_coupon_box(cta_url: str, context_label: str = "クラカジ便利グッズ店") -> str:
+def render_coupon_box(cta_url: str, context_label: str = "TOP") -> str:
+    if context_label == "TOP":
+        heading = "全品5%OFFクーポン配布中（2027/1/31まで・全品送料無料）"
+        body_p = "公式BASEショップでの全商品のお買い物に、購入画面でクーポンコード「<strong>7PWC9EJ3</strong>」をご入力いただけます。"
+    else:
+        heading = f"{esc(context_label)}も5%OFF対象！期間限定クーポン＆送料無料"
+        body_p = f"「{esc(context_label)}」をお求めの際は、BASE公式ショップの購入手続き画面でコード「<strong>7PWC9EJ3</strong>」をご入力ください。"
     return f"""
     <aside class="coupon-box" aria-label="クーポン・送料無料キャンペーン">
       <span class="coupon-badge">期間限定キャンペーン</span>
-      <h2 class="coupon-title">{esc(context_label)}も対象！全品5%OFFクーポン＆送料無料</h2>
+      <h2 class="coupon-title">{heading}</h2>
       <div class="coupon-code-row">
         <span class="coupon-code">7PWC9EJ3</span>
         <span class="coupon-meta">有効期限：2027/1/31まで ／ 全品送料無料</span>
       </div>
-      <p style="margin:0 0 14px;font-size:0.9rem;color:#7c2d12;">{esc(context_label)}をご検討の方は、BASE公式ショップの購入手続き画面でクーポンコード「<strong>7PWC9EJ3</strong>」をご入力ください。</p>
+      <p style="margin:0 0 14px;font-size:0.9rem;color:#7c2d12;">{body_p}</p>
       <a class="btn btn-coupon" href="{esc(cta_url)}" target="_blank" rel="noopener">BASE公式ショップでクーポンを使う →</a>
     </aside>
     """
@@ -607,13 +616,15 @@ def generate_top_page(categories: list, products: list) -> str:
 
     matome_cards = ""
     for m in MATOME_ARTICLES:
+        m_short = m["title"].split("｜")[0]
+        top_summary = TOP_SUMMARIES.get(m["slug"], m["description"])
         matome_cards += f"""
         <article class="card">
           <div class="card-body">
             <span class="badge badge-accent">特集まとめ</span>
             <h3 class="card-title"><a href="/articles/{m['slug']}/">{esc(m['title'])}</a></h3>
-            <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 8px;line-height:1.7;">{esc(m['description'])}</p>
-            <a class="read-more" href="/articles/{m['slug']}/">記事を読む →</a>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 8px;line-height:1.7;">{esc(top_summary)}</p>
+            <a class="read-more" href="/articles/{m['slug']}/">{esc(m_short)}の詳細を見る →</a>
           </div>
         </article>"""
 
@@ -641,7 +652,7 @@ def generate_top_page(categories: list, products: list) -> str:
     </section>
 
     <div class="container">
-      {render_coupon_box(BASE_SHOP_URL, "クラカジ便利グッズ店トップ")}
+      {render_coupon_box(BASE_SHOP_URL, "TOP")}
       <section class="section">
         <h2 class="section-title">お悩み別・暮らしの特集記事</h2>
         <div class="grid">{matome_cards}</div>
@@ -702,14 +713,43 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
           <p style="margin:4px 0 0;font-size:0.95rem;">家具・収納棚をまとめて探すなら：{AFFILIATE_LINKS["shirai"]}</p>
         </div>"""
 
+    cat_articles = [a for a in MATOME_ARTICLES if a["category"] == cat["slug"]][:5]
+    cat_art_html = "".join(
+        f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
+        for a in cat_articles
+    )
+    cg = CATEGORY_GUIDES[cat["slug"]]
+    points_html = "".join(f"<li>{esc(pt)}</li>" for pt in cg["points"])
+    cat_faq_html = "".join(
+        f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
+        for q, a in cg["faqs"]
+    )
+    cat_faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in cg["faqs"]
+        ],
+    }
+
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
       <section class="section">
-        <h1 class="section-title">{esc(cat['name'])}の便利グッズ一覧（{len(cat_products)}件）</h1>
-        <p>{esc(cat['description'])}</p>
+        <h1 class="section-title">{esc(cg['h1'])}（{len(cat_products)}件）</h1>
+        <p>{esc(cg['intro'])}</p>
+        <div class="conclusion-box">
+          <strong>{esc(cat['name'])}で押さえておきたい3つの視点</strong>
+          <ul style="margin:6px 0 0;padding-left:20px;">{points_html}</ul>
+        </div>
+        {f'<section style="margin:16px 0;"><h2 class="section-title">{esc(cat["name"])}の関連特集記事</h2><ul style="padding-left:20px;">{cat_art_html}</ul></section>' if cat_art_html else ''}
         {pr_section}
         <div class="grid">{cards}</div>
+        <section style="margin-top:28px;">
+          <h2 class="section-title">{esc(cat['name'])}のよくある質問（FAQ）</h2>
+          {cat_faq_html}
+        </section>
       </section>
     </div>
     """
@@ -731,13 +771,13 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
     }
 
     return render_layout(
-        title=f"{cat['name']}の便利グッズ一覧｜{SITE_NAME}",
-        description=f"{cat['name']}カテゴリの商品一覧です。{cat['description']}",
+        title=f"{cg['title']}｜{SITE_NAME}",
+        description=cg["intro"],
         canonical_path=f"/categories/{cat['slug']}/",
         body_html=body,
         categories=categories,
         og_image=cat_products[0]["image"] if cat_products else "",
-        json_ld_list=[breadcrumb_ld(crumbs), item_list_ld],
+        json_ld_list=[breadcrumb_ld(crumbs), item_list_ld, cat_faq_ld],
     )
 
 
@@ -745,14 +785,15 @@ def extract_product_specs(product: dict) -> dict:
     text = f"{product.get('name', '')} {product.get('description', '')}"
     size_matches = re.findall(r"約?\d+(?:[.\-〜～×xX]\d+)*\s*(?:cm|mm|m|g|kg|L|ml|インチ)", text, re.I)
     color_match = re.search(r"全\d+(?:色|カラー|種)", text)
-    set_matches = re.findall(r"\d+\s*(?:個セット|本セット|枚セット|ピンチ|個|本|枚|組)", text)
+    clean_for_set = re.sub(r"平皿\d+[〜～\-]?\d*枚", "", text)
+    set_matches = re.findall(r"\d+\s*(?:個セット|本セット|枚セット|ピンチ|組)", clean_for_set)
     mat_keywords = ["アクリル", "真鍮", "陶器", "ステンレス", "スチール", "シリコン", "低反発", "メモリーフォーム", "不織布", "PP", "ABS", "PVC", "ガラス", "木製", "綿", "コットン", "ポリエステル", "アルミ"]
     found_mats = [m for m in mat_keywords if m.lower() in text.lower()]
     return {
-        "size": " / ".join(dict.fromkeys(size_matches)) if size_matches else "表記なし",
-        "color": color_match.group(0) if color_match else "表記なし",
-        "set_count": " / ".join(dict.fromkeys(set_matches)) if set_matches else "表記なし",
-        "material": "・".join(found_mats) if found_mats else "表記なし",
+        "size": " / ".join(dict.fromkeys(size_matches)) if size_matches else "",
+        "color": color_match.group(0) if color_match else "",
+        "set_count": " / ".join(dict.fromkeys(set_matches)) if set_matches else "",
+        "material": "・".join(found_mats) if found_mats else "",
     }
 
 
@@ -881,10 +922,11 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           <table class="spec-table">
             <tr><th>商品名</th><td>{esc(product['name'])}</td></tr>
             <tr><th>カテゴリ</th><td><a href="/categories/{cat['slug']}/">{esc(cat['name'])}</a></td></tr>
-            <tr><th>サイズ・容量</th><td>{esc(specs['size'])}</td></tr>
-            <tr><th>カラー・種類</th><td>{esc(specs['color'])}</td></tr>
-            <tr><th>セット内容・入数</th><td>{esc(specs['set_count'])}</td></tr>
-            <tr><th>素材</th><td>{esc(specs['material'])}</td></tr>
+            {f"<tr><th>サイズ・容量</th><td>{esc(specs['size'])}</td></tr>" if specs['size'] else ""}
+            {f"<tr><th>カラー・種類</th><td>{esc(specs['color'])}</td></tr>" if specs['color'] else ""}
+            {f"<tr><th>セット内容・入数</th><td>{esc(specs['set_count'])}</td></tr>" if specs['set_count'] else ""}
+            {f"<tr><th>素材</th><td>{esc(specs['material'])}</td></tr>" if specs['material'] else ""}
+            {"" if any(specs.values()) else "<tr><th>メーカー仕様詳細</th><td>BASE商品ページにて要確認</td></tr>"}
             <tr><th>価格（参考）</th><td>{esc(format_price(product['price']))}</td></tr>
             <tr><th>販売ショップ</th><td><a href="{esc(product['url'])}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></td></tr>
           </table>
@@ -968,39 +1010,39 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         og_image=product["image"],
         og_type="article",
         json_ld_list=[product_ld, article_ld, breadcrumb_ld(crumbs), faq_ld],
+        footer_label=f"{base_name}の商品詳細",
     )
 
 
 def generate_matome_page(article: dict, products: list, categories: list) -> str:
     crumbs = [("ホーム", "/"), (article["title"], f"/articles/{article['slug']}/")]
 
-    matched = []
-    for p in products:
-        text = f"{p['name']} {p['description']}".lower()
-        if any(kw.lower() in text for kw in article["keywords"]):
-            matched.append(p)
-    if len(matched) < 5:
+    if "product_ids" in article:
+        id_map = {p["id"]: p for p in products}
+        matched = [id_map[pid] for pid in article["product_ids"] if pid in id_map]
+    else:
+        matched = []
         for p in products:
-            if p["category"] == article["category"] and p not in matched:
+            if p["category"] != article["category"]:
+                continue
+            text = f"{p['name']} {p['description']}".lower()
+            if any(kw.lower() in text for kw in article["keywords"]):
                 matched.append(p)
-    if len(matched) < 3:
-        for p in products:
-            if p not in matched:
-                matched.append(p)
-    matched = matched[:5]
+        if len(matched) < 3:
+            for p in products:
+                if p["category"] == article["category"] and p not in matched:
+                    matched.append(p)
+        matched = matched[:5]
 
-    cat_map = {c["slug"]: c for c in categories}
     prod_cards = ""
     for p in matched:
-        p_cat = cat_map.get(p["category"], categories[0])
-        p_anchor = get_product_seo_title(p, p_cat)
         prod_cards += f"""
         <article class="card">
           <a href="/products/{p['id']}/" class="card-img-wrap">
             <img src="{esc(p['image'])}" alt="{esc(p['name'])}" loading="lazy" />
           </a>
           <div class="card-body">
-            <h3 class="card-title"><a href="/products/{p['id']}/">{esc(p_anchor)}</a></h3>
+            <h3 class="card-title"><a href="/products/{p['id']}/">{esc(p['name'])}</a></h3>
             <div class="card-price">{esc(format_price(p['price']))}</div>
             <a class="btn btn-primary" style="margin-top:10px;padding:8px 12px;font-size:0.85rem;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a>
           </div>
@@ -1051,16 +1093,18 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           <ul style="padding-left:20px;">{"".join(pr_items)}</ul>
         </section>"""
 
+    compare_reasons = article.get("compare_reasons", {})
     top3_rows = ""
     for idx, p in enumerate(matched[:3], 1):
-        p_cat = cat_map.get(p["category"], categories[0])
-        p_anchor = get_product_seo_title(p, p_cat)
         p_base = p["name"].split("｜")[0].strip()
-        short_point = f"{p_base}は{article['keywords'][0]}や{p_cat['name']}の整理に活用でき、{format_price(p['price'])}で導入しやすいアイテムです"
+        short_point = compare_reasons.get(
+            p["id"],
+            f"{p_base}は{article['keywords'][0]}の用途に合い、{format_price(p['price'])}で導入しやすいアイテムです",
+        )
         top3_rows += f"""
         <tr>
           <td><strong>{idx}位</strong></td>
-          <td><a href="/products/{p['id']}/">{esc(p_anchor)}</a></td>
+          <td><a href="/products/{p['id']}/">{esc(p['name'])}</a></td>
           <td style="white-space:nowrap;font-weight:700;color:var(--primary-dark);">{esc(format_price(p['price']))}</td>
           <td>{esc(short_point)}</td>
           <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="{esc(p['url'])}" target="_blank" rel="noopener">BASEで見る</a></td>
@@ -1068,13 +1112,11 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
 
     kw_main = article["keywords"][0] if article.get("keywords") else article["category"]
     short_art = article["title"].split("｜")[0]
-    conclusion_and_compare_html = f"""
-        <div class="conclusion-box">
-          <strong>【結論】{esc(short_art)}のポイント</strong>
-          <p style="margin:0;">{esc(article['description'])} 「{esc(kw_main)}」を軸に、自宅のスペースと用途に合う上位3アイテムから選ぶのが{esc(short_art)}で失敗しない近道です。</p>
-        </div>
+    compare_table_section = ""
+    if top3_rows:
+        compare_table_section = f"""
         <section>
-          <h2 class="section-title">おすすめ商品3選 比較表</h2>
+          <h2 class="section-title">商品比較表（{len(matched[:3])}件）</h2>
           <div class="compare-table-wrap">
             <table class="compare-table">
               <thead>
@@ -1084,6 +1126,13 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
             </table>
           </div>
         </section>"""
+
+    conclusion_and_compare_html = f"""
+        <div class="conclusion-box">
+          <strong>【結論】{esc(short_art)}のポイント</strong>
+          <p style="margin:0;">{esc(article['description'])} 「{esc(kw_main)}」を軸に、自宅のスペースと用途に合うアイテムから選ぶのが{esc(short_art)}で失敗しない近道です。</p>
+        </div>
+        {compare_table_section}"""
 
     extra_html = article.get("extra_html", "")
 
@@ -1104,10 +1153,7 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         {sections_html}
         {extra_html}
 
-        <section class="section">
-          <h2 class="section-title">おすすめの便利グッズ</h2>
-          <div class="grid">{prod_cards}</div>
-        </section>
+        {f'<section class="section"><h2 class="section-title">{esc(short_art)}に合うアイテム一覧</h2><div class="grid">{prod_cards}</div></section>' if prod_cards else ''}
 
         <section>
           <h2 class="section-title">よくある質問（FAQ）</h2>

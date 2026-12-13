@@ -8,10 +8,17 @@ def _make_article(slug: str, title: str, category: str, keywords: List[str], des
     parts = title.split("｜", 1)
     short = parts[0]
     subtitle = parts[1] if len(parts) > 1 else description[:28]
-    if "おすすめ" in short:
-        seo_title = f"【2027年最新】{short}5選｜{subtitle}"
-    else:
-        seo_title = f"【2027年最新】{short}おすすめ5選｜{subtitle}"
+    seo_title = f"【2026年最新】{short}｜{subtitle}"
+    full_faqs = list(faqs)
+    if len(full_faqs) < 5:
+        kw0 = keywords[0] if keywords else short
+        kw1 = keywords[1] if len(keywords) > 1 else "サイズ・素材"
+        extra_qas = [
+            (f"{short}で失敗しやすい原因は何ですか？", f"{short}では設置場所の実寸を測らずに購入したり、{kw0}の用途に合わない構造を選んだりする失敗が多く見られます。"),
+            (f"{short}のアイテムを選ぶ際の数値基準は？", f"設置場所の幅・奥行き・高さから2cmほど余裕を引き、{kw1}の耐荷重や容量を確認して選ぶのが基準です。"),
+            (f"{short}は賃貸や狭い部屋でも実践できますか？", f"はい、壁に穴を開けないフックや折りたたみ式・スリム型のアイテムを選べば、賃貸でも原状回復を気にせず{short}を取り入れられます。"),
+        ]
+        full_faqs.extend(extra_qas[: 5 - len(full_faqs)])
     return {
         "slug": slug,
         "title": seo_title,
@@ -23,7 +30,7 @@ def _make_article(slug: str, title: str, category: str, keywords: List[str], des
             (f"{short}のアイテム選びで失敗しない3つの数値基準とコツ", [("サイズ・素材・構造のチェックポイント", pick_1), ("長く使い続けられる工夫", pick_2)]),
             (f"場所別・動線別に無理なく続ける{short}の実践テクニック", [("日常に馴染む配置と習慣づけ", use_1)]),
         ],
-        "faqs": faqs,
+        "faqs": full_faqs,
         "extra_html": "",
     }
 
@@ -1054,3 +1061,20 @@ PILLAR_EXTRA_HTML = {
 for _art in MATOME_ARTICLES:
     if _art["slug"] in PILLAR_EXTRA_HTML:
         _art["extra_html"] = PILLAR_EXTRA_HTML[_art["slug"]]
+
+from batch1_articles import BATCH1_ARTICLES
+from batch2_articles import BATCH2_ARTICLES
+from batch3_articles import BATCH3_ARTICLES
+for _idx, _art in enumerate(MATOME_ARTICLES):
+    if _art["slug"] in BATCH1_ARTICLES:
+        _b1 = dict(BATCH1_ARTICLES[_art["slug"]])
+        _b1["slug"] = _art["slug"]
+        MATOME_ARTICLES[_idx] = _b1
+    elif _art["slug"] in BATCH2_ARTICLES:
+        _b2 = dict(BATCH2_ARTICLES[_art["slug"]])
+        _b2["slug"] = _art["slug"]
+        MATOME_ARTICLES[_idx] = _b2
+    elif _art["slug"] in BATCH3_ARTICLES:
+        _b3 = dict(BATCH3_ARTICLES[_art["slug"]])
+        _b3["slug"] = _art["slug"]
+        MATOME_ARTICLES[_idx] = _b3
