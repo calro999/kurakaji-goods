@@ -570,6 +570,17 @@ def breadcrumb_ld(items: list) -> dict:
     }
 
 
+SOLDOUT_NOTICES = {
+    "169185270": "【販売終了のお知らせ】イラン産ファーラハルモチーフネックレスはBASE公式ショップでの取り扱いを終了いたしました。商品仕様の参考情報として記事のみ公開を継続しています。",
+    "169185247": "【販売終了のお知らせ】真鍮製コホル入れスルメダンは現在BASEショップでの販売を終了しております。デザインや飾り方の参考資料として本ページを残しています。",
+    "169185226": "【販売終了のお知らせ】イラン産真鍮製アラジンランプ置物は取り扱いを終了いたしました。サイズ感やインテリア活用の記録として記事を公開しています。",
+    "169185119": "【販売終了のお知らせ】ハータムカーリー八角木製ミニボックスはBASEでの販売を終了しております。伝統工芸小箱の仕様確認用として本文のみ残しています。",
+    "169184552": "【販売終了のお知らせ】イラン産木製LEDティーライトキャンドルホルダーは販売終了となりました。間接照明としての使い方の参考として記事を継続公開しています。",
+    "168945443": "【販売終了のお知らせ】手作りドリームキャッチャー7cmはBASE公式ショップでの掲載を終了いたしました。飾り方やお手入れの記録としてご覧いただけます。",
+    "168945299": "【販売終了のお知らせ】洋白ミニ金属ボックス直径3cmは取り扱いを終了しております。極小パーツ収納の参考情報として本記事を公開しています。",
+}
+SOLDOUT_IDS = set(SOLDOUT_NOTICES.keys())
+
 def render_coupon_box(cta_url: str, context_label: str = "TOP") -> str:
     if context_label == "TOP":
         heading = "全品5%OFFクーポン配布中（2027/1/31まで・全品送料無料）"
@@ -628,7 +639,7 @@ def generate_top_page(categories: list, products: list) -> str:
           </div>
         </article>"""
 
-    featured_products = products[:12]
+    featured_products = [p for p in products if p["id"] not in SOLDOUT_IDS][:12]
     prod_cards = ""
     for p in featured_products:
         prod_cards += f"""
@@ -691,6 +702,7 @@ def generate_top_page(categories: list, products: list) -> str:
 
 
 def generate_category_page(cat: dict, cat_products: list, categories: list) -> str:
+    cat_products = [p for p in cat_products if p["id"] not in SOLDOUT_IDS]
     crumbs = [("ホーム", "/"), (cat["name"], f"/categories/{cat['slug']}/")]
     cards = ""
     for p in cat_products:
@@ -823,6 +835,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
     bad_for = guide["bad_for"]
     checked_nums = " / ".join([v for v in (specs["size"], specs["set_count"], specs["color"]) if v != "表記なし"]) or "商品ページ内表記なし（価格のみ確認済み）"
 
+    is_soldout = product["id"] in SOLDOUT_IDS
     faqs = guide.get("faqs") or [
         (f"{base_name}の価格はいくらですか？", f"{base_name}の参考価格は{format_price(product['price'])}で、全品5%OFFクーポン「7PWC9EJ3」（2027/1/31まで）および全品送料無料の対象です。"),
         (f"{base_name}のサイズやセット内容は？", f"{base_name}の確認できた表記は、サイズ・容量：{specs['size']}／セット内容・入数：{specs['set_count']}／カラー：{specs['color']}です。"),
@@ -830,6 +843,16 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         (f"{base_name}が向かないケースはありますか？", bad_for),
         (f"{base_name}を購入する前に確認すべきポイントは？", f"{base_name}の設置・収納予定場所の実寸（幅・奥行き・高さ）と、BASE公式ショップ上の最新在庫・注意事項をご確認ください。"),
     ]
+    if is_soldout:
+        faqs = [
+            (
+                q,
+                f"{base_name}は現在BASE公式ショップでの販売を終了しており、価格案内やクーポン・在庫確認の対象外です。"
+                if any(k in a for k in ["円", "クーポン", "7PWC9EJ3", "BASE", "在庫"])
+                else a,
+            )
+            for q, a in faqs
+        ]
     faq_html = "".join(
         f'<div style="margin-bottom:14px;"><h3>Q. {esc(q)}</h3><p style="margin:4px 0 0;">A. {esc(a)}</p></div>'
         for q, a in faqs
@@ -870,7 +893,7 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
             if any(k in r_text for k in kws):
                 filtered_related.append(r)
 
-    related_sorted = sorted(filtered_related, key=lambda r: (int(product["id"]) + int(r["id"])) % 997)[:4]
+    related_sorted = sorted([r for r in filtered_related if r["id"] not in SOLDOUT_IDS], key=lambda r: (int(product["id"]) + int(r["id"])) % 997)[:4]
     related_html = ""
     for r in related_sorted:
         r_base = r["name"].split("｜")[0].strip()
@@ -885,6 +908,25 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           </div>
         </article>"""
 
+    hero_right_html = (
+        f'<p style="font-size:1.15rem;font-weight:800;color:#991b1b;margin:0 0 12px;">販売終了（取り扱い終了）</p>'
+        f'<p style="font-size:0.9rem;color:var(--text-muted);margin:0;">{esc(SOLDOUT_NOTICES[product["id"]])}</p>'
+        if is_soldout
+        else f'''<p style="font-size:1.35rem;font-weight:800;color:var(--primary-dark);margin:0 0 12px;">
+              {esc(format_price(product['price']))}
+            </p>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 16px;">
+              ※{esc(base_name)}の価格・在庫・送料条件の最新情報はBASE公式ショップでご確認ください。
+            </p>
+            <a class="btn btn-primary btn-block" href="{esc(product['url'])}" target="_blank" rel="noopener">
+              BASE公式ショップで詳細・購入を見る
+            </a>'''
+    )
+    soldout_banner_html = (
+        f'<div class="conclusion-box" style="border-left-color:#dc2626;background:#fef2f2;margin-bottom:16px;"><strong style="color:#991b1b;">販売終了のお知らせ</strong><p style="margin:0;">{esc(SOLDOUT_NOTICES[product["id"]])}</p></div>'
+        if is_soldout else ""
+    )
+
     body = f"""
     <div class="container">
       {render_breadcrumb_html(crumbs)}
@@ -894,32 +936,25 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           <h1>{esc(page_h1)}</h1>
           <p style="color:var(--text-muted);font-size:0.88rem;margin:6px 0 0;">対象商品：{esc(product['name'])} ／ 最終更新日：{TODAY_ISO}</p>
         </header>
+        {soldout_banner_html}
 
         <div class="product-hero">
           <div>
             <img src="{esc(product['image'])}" alt="{esc(product['name'])}" />
           </div>
           <div>
-            <p style="font-size:1.35rem;font-weight:800;color:var(--primary-dark);margin:0 0 12px;">
-              {esc(format_price(product['price']))}
-            </p>
-            <p style="font-size:0.9rem;color:var(--text-muted);margin:0 0 16px;">
-              ※{esc(base_name)}の価格・在庫・送料条件の最新情報はBASE公式ショップでご確認ください。
-            </p>
-            <a class="btn btn-primary btn-block" href="{esc(product['url'])}" target="_blank" rel="noopener">
-              BASE公式ショップで詳細・購入を見る
-            </a>
+            {hero_right_html}
           </div>
         </div>
 
-        {render_coupon_box(product['url'], base_name)}
+        {"" if is_soldout else render_coupon_box(product['url'], base_name)}
 
         <div class="conclusion-box">
           <strong>【結論】{esc(base_name)}が向く人・向かない人・確認数値</strong>
           <ul style="margin:6px 0 0;padding-left:20px;">
             <li><strong>向く人：</strong>{esc(good_for)}</li>
             <li><strong>向かない人：</strong>{esc(bad_for)}</li>
-            <li><strong>確認数値：</strong>{esc(checked_nums)}（参考価格：{esc(format_price(product['price']))}）</li>
+            <li><strong>確認数値：</strong>{esc(checked_nums)}{"" if is_soldout else f"（参考価格：{esc(format_price(product['price']))}）"}</li>
           </ul>
         </div>
 
@@ -933,12 +968,12 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           <p>{esc(desc_text)}</p>
         </section>
 
-        <div class="cta-box">
+        {"" if is_soldout else f'''<div class="cta-box">
           <p style="margin:0 0 10px;font-weight:700;">{esc(base_name)}のサイズやカラー展開、最新の在庫状況は公式ショップで確認できます</p>
           <a class="btn btn-primary" href="{esc(product['url'])}" target="_blank" rel="noopener">
             {esc(product['name'])}をBASEで見る
           </a>
-        </div>
+        </div>'''}
 
         <section>
           <h2 class="section-title">商品スペック・概要（確認済み仕様）</h2>
@@ -949,9 +984,9 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
             {f"<tr><th>カラー・種類</th><td>{esc(specs['color'])}</td></tr>" if specs['color'] else ""}
             {f"<tr><th>セット内容・入数</th><td>{esc(specs['set_count'])}</td></tr>" if specs['set_count'] else ""}
             {f"<tr><th>素材</th><td>{esc(specs['material'])}</td></tr>" if specs['material'] else ""}
-            {"" if any(specs.values()) else "<tr><th>メーカー仕様詳細</th><td>BASE商品ページにて要確認</td></tr>"}
-            <tr><th>価格（参考）</th><td>{esc(format_price(product['price']))}</td></tr>
-            <tr><th>販売ショップ</th><td><a href="{esc(product['url'])}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></td></tr>
+            {"" if any(specs.values()) else "<tr><th>メーカー仕様詳細</th><td>詳細仕様は未記載</td></tr>"}
+            {"" if is_soldout else f"<tr><th>価格（参考）</th><td>{esc(format_price(product['price']))}</td></tr>"}
+            {"" if is_soldout else f'<tr><th>販売ショップ</th><td><a href="{esc(product["url"])}" target="_blank" rel="noopener">クラカジ BASE公式ショップ</a></td></tr>'}
           </table>
         </section>
 
@@ -968,11 +1003,11 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
           {faq_html}
         </section>
 
-        <div class="cta-box">
+        {"" if is_soldout else f'''<div class="cta-box">
           <a class="btn btn-primary btn-block" href="{esc(product['url'])}" target="_blank" rel="noopener">
             BASE公式ショップで購入手続きへ進む
           </a>
-        </div>
+        </div>'''}
       </article>
 
       {f'<section class="section"><h2 class="section-title">関連するおすすめ商品</h2><div class="grid">{related_html}</div></section>' if related_html else ''}
@@ -992,13 +1027,17 @@ def generate_product_page(product: dict, cat: dict, related: list, categories: l
         "name": product["name"],
         "image": [product["image"]] if product["image"] else [],
         "description": short_desc,
-        "offers": {
-            "@type": "Offer",
-            "url": product["url"],
-            "priceCurrency": "JPY",
-            "price": product["price"],
-            "availability": "https://schema.org/InStock",
-        },
+        "offers": (
+            {"@type": "Offer", "availability": "https://schema.org/OutOfStock"}
+            if is_soldout
+            else {
+                "@type": "Offer",
+                "url": product["url"],
+                "priceCurrency": "JPY",
+                "price": product["price"],
+                "availability": "https://schema.org/InStock",
+            }
+        ),
     }
     article_ld = {
         "@context": "https://schema.org",
@@ -1038,19 +1077,19 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
     crumbs = [("ホーム", "/"), (article["title"], f"/articles/{article['slug']}/")]
 
     if "product_ids" in article:
-        id_map = {p["id"]: p for p in products}
+        id_map = {p["id"]: p for p in products if p["id"] not in SOLDOUT_IDS}
         matched = [id_map[pid] for pid in article["product_ids"] if pid in id_map]
     else:
         matched = []
         for p in products:
-            if p["category"] != article["category"]:
+            if p["id"] in SOLDOUT_IDS or p["category"] != article["category"]:
                 continue
             text = f"{p['name']} {p['description']}".lower()
             if any(kw.lower() in text for kw in article["keywords"]):
                 matched.append(p)
         if len(matched) < 3:
             for p in products:
-                if p["category"] == article["category"] and p not in matched:
+                if p["id"] not in SOLDOUT_IDS and p["category"] == article["category"] and p not in matched:
                     matched.append(p)
         matched = matched[:5]
 
