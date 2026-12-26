@@ -33,10 +33,10 @@ AFFILIATE_LINKS = {
     "wavewave": '<a href="//af.moshimo.com/af/c/click?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">WAVEWAVE｜Radiant Graceハイブリッド光美容器特別セット</a><img src="//i.moshimo.com/af/i/impression?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" width="1" height="1" style="border:none;" alt="" />',
     "kasite": '<a href="https://px.a8.net/svt/ejp?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" rel="nofollow">かして！どっとこむ（家電・家具レンタル）</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" alt="" />',
     "xross_oneroom": '<a href="https://px.a8.net/svt/ejp?a8mat=4B5RS3+CZDNRU+4EZ2+BZO4I" rel="nofollow">クロスワンルーム</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B5RS3+CZDNRU+4EZ2+BZO4I" alt="" />',
-    "xross_house": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=4741&pc_id=11243" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">クロスハウス（家具家電付き物件）</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=4741&pc_id=11243" width="1" height="1" style="border:none;" alt="" />',
+    "xross_house": '<a href="https://px.a8.net/svt/ejp?a8mat=4B5RS3+CZDBFE+4EZ2+BX3J6" rel="nofollow">クロスハウス（家具家電付き物件）</a>',
     "cucan": '<a href="https://px.a8.net/svt/ejp?a8mat=45F7P5+7RBYDE+4B7Y+5YJRM" rel="nofollow">cucan（クーカン）｜ラグ・カーテン・インテリア</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=45F7P5+7RBYDE+4B7Y+5YJRM" alt="" />',
-    "indoorplus": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=4765&pc_id=11371&pl_id=61071" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">INDOORPLUS（インドアプラス）</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=4765&pc_id=11371&pl_id=61071" width="1" height="1" style="border:none;" alt="" />',
-    "acex": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=6470&pc_id=18391" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">ACEX</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=6470&pc_id=18391" width="1" height="1" style="border:none;" alt="" />',
+    "indoorplus": '<a href="https://px.a8.net/svt/ejp?a8mat=4BIZXF+3X41YA+55BE+5YRHE" rel="nofollow">INDOORPLUS（インドアプラス）</a>',
+    "acex": '<a href="https://px.a8.net/svt/ejp?a8mat=4BIZXF+432E02+55BE+NTRMQ" rel="nofollow">ACEX</a>',
 }
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
