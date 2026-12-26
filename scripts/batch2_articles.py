@@ -89,7 +89,7 @@ BATCH2_ARTICLES: Dict[str, Dict[str, Any]] = {
             ("暖房で喉が乾燥する時の簡単な対策は？", "寝る前に洗濯物や濡れタオルを1枚室内に干しておくだけでも、手軽に加湿の補助になります。"),
             ("アイマスクを着けると朝起きた時に跡が残りませんか？", "ベルトをきつく締めすぎず、少し余裕を持たせて装着することで跡残りを防げます。"),
         ],
-        "extra_html": '<section><h2 class="section-title">場所別の冬の環境目安と対策</h2><div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>場所</th><th>気をつけたい数値</th><th>手軽な対策</th></tr></thead><tbody><tr><td>デスク下</td><td>床面の底冷え</td><td>低反発足枕（約50×20cm）で足を浮かせる</td></tr><tr><td>寝室</td><td>湿度40〜60%維持</td><td>濡れタオル干し＋99%遮光アイマスク</td></tr></tbody></table></div></section>',
+        "extra_html": '<section><h2 class="section-title">場所別の冬の環境目安と対策</h2><div class="compare-table-wrap"><table class="compare-table"><thead><tr><th>場所</th><th>気をつけたい数値</th><th>手軽な対策</th></tr></thead><tbody><tr><td>デスク下</td><td>床面の底冷え</td><td>低反発足枕（約50×20cm）で足を浮かせる</td></tr><tr><td>寝室</td><td>湿度40〜60%維持</td><td>濡れタオル干し＋99%遮光アイマスク</td></tr></tbody></table></div><p style="margin-top:12px;">室内の乾燥に加えて、冬の水仕事による指先の荒れや冷たい洗い物が負担になっている場合は、<a href="/articles/winter-hand-care-tank-dishwasher/">冬の冷たい水と手荒れを減らす工事不要食洗機の選び方</a>で給水方式別の対策を確認できます。</p></section>',
     },
     "laundry-flow": {
         "title": "賃貸の洗濯機まわり収納を増やす工夫｜隙間活用と「干す・取り込む」の時短",

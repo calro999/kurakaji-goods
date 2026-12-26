@@ -234,6 +234,26 @@ img { max-width: 100%; height: auto; display: block; }
   border: 1px solid var(--border);
   width: 100%;
 }
+.dishwasher-card-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.dishwasher-img-box {
+  background: #fff;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+  padding: 10px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 640px) {
+  .dishwasher-card-grid { grid-template-columns: 1fr; }
+  .dishwasher-img-box { max-width: 220px; margin: 0 auto; }
+}
 .cta-box {
   background: var(--primary-light);
   border: 1px solid var(--primary);

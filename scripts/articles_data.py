@@ -1078,3 +1078,201 @@ for _idx, _art in enumerate(MATOME_ARTICLES):
         _b3 = dict(BATCH3_ARTICLES[_art["slug"]])
         _b3["slug"] = _art["slug"]
         MATOME_ARTICLES[_idx] = _b3
+
+MATOME_ARTICLES.append({
+    "slug": "winter-hand-care-tank-dishwasher",
+    "title": "冬の冷たい水と手荒れを減らす工事不要食洗機の選び方｜賃貸の狭いシンク横に置けるタンク式と分岐水栓式の比較",
+    "description": "雪や冷え込みが厳しい季節に、冷たい水道水や給湯と洗剤による手荒れ・食後の洗い物放置を減らすための食器洗い乾燥機ガイド。賃貸でも工事不要で使えるタンク式と分岐水栓式の違い、狭いシンク横の採寸方法、世帯人数別の実在5機種を解説します。",
+    "category": "kitchen",
+    "keywords": ["食洗機", "工事不要", "タンク式", "手荒れ", "賃貸"],
+    "product_ids": ["168936592", "168939089"],
+    "prod_grid_heading": "食洗機を置くスペースづくりに役立つシンク周りの補助アイテム",
+    "og_image": "https://thumbnail.image.rakuten.co.jp/@0_mall/panasonic-store/cabinet/banner/12923490/np-tsp2_th005.jpg?_ex=600x600",
+    "lead_paragraphs": [
+        "外に雪が舞うような寒い夜は、蛇口から出る水の冷たさだけでシンクに立つ足が重くなります。油汚れを落とそうとお湯の温度を上げれば、今度は洗剤と温水の両方によって指先の皮脂が奪われ、ひび割れやカサつきに悩まされがちです。結果として夕食後の皿や小鍋をシンクに積み上げたまま寝てしまい、翌朝に乾いて固まった汚れを見てため息をつく悪循環が起こりやすくなります。",
+        "食器洗い乾燥機というと広い一戸建て向けの贅沢な設備に見られがちですが、現在は水道工事が一切いらないタンク式や奥行30cm台のスリムモデルが充実しており、冬の家事負担と水仕事の手荒れをまとめて減らす実用家電として賃貸世帯にも広がっています。まずは自宅の調理台に無理なく収まる寸法の測り方から確認していきましょう。",
+    ],
+    "custom_conclusion_html": """
+        <div class="conclusion-box">
+          <strong>冬の洗い物と手荒れ対策に食洗機を取り入れる3つの判断ポイント</strong>
+          <ul style="margin:6px 0 0;padding-left:20px;">
+            <li><strong>工事できない賃貸・すぐ使いたい家：</strong>付属カップや着脱タンクへ給水するタンク式なら、届いた当日から水道工事なしで使えます。</li>
+            <li><strong>置き場所の確保：</strong>本体外寸だけでなく「扉を開いた手前の張り出し（または上方の高さ）」と、既存の<a href="/articles/small-kitchen-storage/">狭いキッチンの水切り・シンク下整理</a>による作業台確保が鍵になります。</li>
+            <li><strong>世帯人数と乾燥方式：</strong>1〜2人暮らしなら幅約31cmの省スペース機、3〜5人世帯なら奥行34〜36cm前後のスリム大容量機を選び、電気代を抑えたい時は送風・余熱乾燥を活用します。コンセント容量の基準は<a href="/articles/power-strip-safety/">タコ足配線・1,500W上限の安全対策記事</a>もあわせてご確認ください。</li>
+          </ul>
+        </div>
+    """,
+    "sections": [
+        ("購入前にメジャーで測るべき設置3寸法とシンク横の空け方", [
+            ("本体サイズに加えて「扉の開閉軌道」と「壁との隙間」を測る", "賃貸キッチンで多い失敗は、調理台の幅と奥行きだけを測って購入し、前に開くドアが蛇口のレバーや反対側の通路にぶつかってしまうケースです。前開き式はドア開放時の奥行きが約48〜73cmまで伸びる機種が多く、ドアが上に持ち上がるリフトアップ式は高さ約71cm前後の上部空間が必要になります。背面や側面の放熱・排水ホース用の余白（2cm前後）と、アース付きコンセントまでの距離もあわせて実測してください。"),
+            ("据え置きの水切りカゴと三角コーナーを見直して設置面を作る", "ワンルームや2DKの調理台では、大きな水切りカゴが食洗機1台分の面積を塞いでいることが少なくありません。食洗機に入りきらない鍋蓋や木製椀用には省スペースな排水プレート付きコンパクト水切りラックへ切り替え、シンク内の三角コーナーを自立型水切りゴミ袋に置き換えると、まな板を置く余白を残したまま食洗機の定位置を作りやすくなります。"),
+        ]),
+    ],
+    "extra_html": """
+        <section>
+          <h2 class="section-title">暮らし方・世帯人数で選ぶ工事不要＆2WAY食洗機5モデル</h2>
+          <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:16px;">※掲載している仕様・価格は各メーカー公表仕様および楽天市場の販売ページで確認した情報に基づきます（PRを含みます）。最新の在庫や送料条件は各販売ページにてご確認ください。</p>
+
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr><th>モデル名</th><th>向いている暮らし</th><th>給水方式</th><th>本体寸法（幅×奥行×高さ）</th><th>容量・乾燥</th><th>販売ページ</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>パナソニック NP-TSP2-W</strong></td>
+                  <td>賃貸で工事不可の3〜4人世帯・省奥行重視</td>
+                  <td>タンク式（別売分岐水栓も可）</td>
+                  <td>約550×341×600mm</td>
+                  <td>24点（約4人分）／送風乾燥</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnp-tsp2-w%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnp-tsp2-w%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td><strong>サンコー ラクア ファミリーワイド TKDWWDHWH</strong></td>
+                  <td>4〜5人家族・フライパンもまとめ洗い</td>
+                  <td>タンク式／分岐水栓 2WAY</td>
+                  <td>548×360×496mm</td>
+                  <td>28点（4〜5人用）／温風乾燥</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000004557%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000004557%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td><strong>シロカ SS-MU251</strong></td>
+                  <td>1〜3人暮らし・UV除菌と将来の分岐水栓対応</td>
+                  <td>タンク式／分岐水栓 2WAY</td>
+                  <td>約420×440×470mm</td>
+                  <td>16点（1〜3人用）／送風乾燥＋UV除菌</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4589919820207%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4589919820207%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td><strong>サンコー ラクア mini Plus ホワイト TK-MDW22W</strong></td>
+                  <td>1〜2人暮らし・温風乾燥が欲しい賃貸</td>
+                  <td>タンク式（工事不要）</td>
+                  <td>308×315×415mm</td>
+                  <td>11〜12点（1〜2人用）／温風乾燥</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000003922%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000003922%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td><strong>パナソニック SOLOTA NP-TML1-W</strong></td>
+                  <td>1人暮らし・極小スペースのワンルーム</td>
+                  <td>着脱タンク式（工事不要）</td>
+                  <td>310×225×435mm</td>
+                  <td>6点（1人分）／送風乾燥</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980655245%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980655245%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:22px 0;background:#fff;">
+            <span class="badge">賃貸の3〜4人世帯・省奥行スリム</span>
+            <h3 style="margin:6px 0 12px;">1. パナソニック タンク式スリム食器洗い乾燥機 NP-TSP2-W</h3>
+            <div class="dishwasher-card-grid">
+              <div class="dishwasher-img-box">
+                <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/panasonic-store/cabinet/banner/12923490/np-tsp2_th005.jpg?_ex=600x600" alt="パナソニック タンク式スリム食器洗い乾燥機 NP-TSP2-W" style="width:100%;height:100%;object-fit:contain;" loading="lazy" />
+              </div>
+              <div>
+                <p style="margin-top:0;">賃貸住宅で分岐水栓の許可が下りないものの、家族3〜4人分の食器（24点）や直径26cm以下のフライパンまで一度に洗いたい世帯に適した奥行約34.1cmのスリムモデルです。ドアが上方向へ開くリフトアップオープンドアを採用しているため、手前に蛇口があるシンク横にも置きやすく、水温・室温に合わせて節電運転を行うエコナビとストリーム除菌洗浄、送風乾燥を搭載しています。2026年12月26日確認のパナソニック公式 楽天市場店での販売価格は税込69,935円です。</p>
+                <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+                  <li>外形寸法：約 幅550×奥行341×高さ600mm（ドア開放時高さ712mm）</li>
+                  <li>標準使用水量：約9L ／ 最大消費電力：1,168W（50Hz）・1,188W（60Hz） ／ 運転音：約39dB・41dB</li>
+                </ul>
+                <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnp-tsp2-w%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Fnp-tsp2-w%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:22px 0;background:#fff;">
+            <span class="badge">4〜5人家族・工事不要の大容量</span>
+            <h3 style="margin:6px 0 12px;">2. サンコー タンク式食器洗い乾燥機 ラクア ファミリーワイド TKDWWDHWH</h3>
+            <div class="dishwasher-card-grid">
+              <div class="dishwasher-img-box">
+                <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/thanko/cabinet/other21/tkdwwdhwh-rakuten.jpg?_ex=600x600" alt="サンコー タンク式食器洗い乾燥機 ラクア ファミリーワイド TKDWWDHWH" style="width:100%;height:100%;object-fit:contain;" loading="lazy" />
+              </div>
+              <div>
+                <p style="margin-top:0;">4〜5人分の食器28点やフライパンをまとめて収められるワイド庫内を持ちながら、上から給水するタンク式と分岐水栓接続の両方に対応した2WAYモデルです。1回あたりの使用水量が約5.2Lに抑えられており、洗浄後は温風乾燥まで自動で行えるため、冬の夕食後に大量の皿を布巾で拭き上げる手間を減らせます。2026年12月26日確認のサンコー公式通販 楽天市場店での販売価格は税込41,800円です。</p>
+                <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+                  <li>外形寸法：幅548×奥行360×高さ496mm（開扉時奥行730mm）</li>
+                  <li>使用水量：約5.2L ／ 定格消費電力：約950W ／ 乾燥方式：温風乾燥</li>
+                </ul>
+                <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000004557%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000004557%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:22px 0;background:#fff;">
+            <span class="badge">1〜3人暮らし・UV除菌コース搭載</span>
+            <h3 style="margin:6px 0 12px;">3. シロカ 2WAY食器洗い乾燥機 UV除菌タイプ SS-MU251</h3>
+            <div class="dishwasher-card-grid">
+              <div class="dishwasher-img-box">
+                <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/6520/00000009242990_a01.jpg?_ex=600x600" alt="シロカ 2WAY食器洗い乾燥機 UV除菌タイプ SS-MU251 ホワイト" style="width:100%;height:100%;object-fit:contain;" loading="lazy" />
+              </div>
+              <div>
+                <p style="margin-top:0;">二人暮らしや自炊中心の一人暮らしで扱いやすい16点収納サイズに、水を使わず小物の除菌にも使えるUVライト照射機能を備えた2WAYモデルです。賃貸住まいのうちは手動給水のタンク式として使い、引っ越し後に分岐水栓へ切り替えるといった長期運用にも対応します。2026年12月26日確認のビックカメラ楽天市場店での販売価格は税込59,400円です。</p>
+                <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+                  <li>外形寸法：約 幅42×奥行44×高さ47cm ／ 標準収納容量：16点（1〜3人用）</li>
+                  <li>使用水量：約6L ／ 消費電力：726W（50Hz）・740W（60Hz） ／ 運転音：約56〜58dB</li>
+                </ul>
+                <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4589919820207%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4589919820207%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:22px 0;background:#fff;">
+            <span class="badge">1〜2人暮らし・省スペース温風乾燥</span>
+            <h3 style="margin:6px 0 12px;">4. サンコー タンク式食洗機 ラクア mini Plus ホワイト TK-MDW22W</h3>
+            <div class="dishwasher-card-grid">
+              <div class="dishwasher-img-box">
+                <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/thanko/cabinet/other19/tk-mdw22w-rakuten4.jpg?_ex=600x600" alt="サンコー タンク式食洗機 ラクア mini Plus ホワイト TK-MDW22W" style="width:100%;height:100%;object-fit:contain;" loading="lazy" />
+              </div>
+              <div>
+                <p style="margin-top:0;">幅30.8cm・奥行31.5cmのコンパクトボディに、上下ダブルノズル噴射と温風乾燥を詰め込んだ1〜2人向けタンク式食洗機です。1回の給水量が約3.2Lと少ないため給水ピッチャーでの注水負担が軽く、1Kや1DKの限られたキッチンラック上にも設置しやすいサイズ感にまとまっています。2026年12月26日確認のサンコー公式通販 楽天市場店での販売価格は税込27,200円です。</p>
+                <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+                  <li>外形寸法：幅308×奥行315×高さ415mm（開扉時奥行594mm）</li>
+                  <li>標準収納容量：11〜12点 ／ 使用水量：約3.2L ／ 定格消費電力：900W</li>
+                </ul>
+                <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000003922%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fthanko%2F000000003922%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:22px 0;background:#fff;">
+            <span class="badge">1人暮らし・着脱タンク＆最小級奥行</span>
+            <h3 style="margin:6px 0 12px;">5. パナソニック パーソナル食洗機 SOLOTA NP-TML1-W</h3>
+            <div class="dishwasher-card-grid">
+              <div class="dishwasher-img-box">
+                <img src="https://thumbnail.image.rakuten.co.jp/@0_mall/emedama/cabinet/5245/4549980655245_1.jpg?_ex=600x600" alt="パナソニック パーソナル食洗機 SOLOTA NP-TML1-W ホワイト" style="width:100%;height:100%;object-fit:contain;" loading="lazy" />
+              </div>
+              <div>
+                <p style="margin-top:0;">奥行わずか22.5cmとA4ファイル程度の面積に置ける1人用パーソナルモデルです。背面下の給水タンクを取り外して蛇口から直接約2.5Lの水を入れられるため、本体上部へ何度も水を汲み上げる動作がいりません。最大消費電力も270W（50Hz）／267W（60Hz）と低く、アンペア数に余裕がない単身物件でも扱いやすい設計です。2026年12月26日確認のemedama楽天市場店（メーカー公認店）での販売価格は税込37,965円です。</p>
+                <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+                  <li>外形寸法：幅310×奥行225×高さ435mm（ドア開放時奥行485mm）</li>
+                  <li>標準収納容量：6点（1人分） ／ 乾燥方式：送風乾燥 ／ 運転音：約41dB（50Hz）・約43dB（60Hz）</li>
+                </ul>
+                <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980655245%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4549980655245%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              </div>
+            </div>
+          </div>
+        </section>
+    """,
+    "sections_after_extra": [
+        ("給水の手間・乾燥方式・運転音・冬の光熱費を比べる基準", [
+            ("タンク式の給水量（2.5L〜9L）と分岐水栓式の切り替え判断", "タンク式は工事費ゼロで賃貸にそのまま置ける反面、運転のたびに水を入れる作業が発生します。1人用の約2.5L〜3.2Lなら片手ピッチャーや着脱タンクで数十秒ですが、4人用の約9Lクラスになるとピッチャーで複数回往復する重さになります。1日2回以上回す家族世帯で管理会社の承諾が得られる水栓形状なら、後からでも分岐水栓へ接続できる2WAY機種を選んでおくと給水負担をなくせます。"),
+            ("送風乾燥と温風乾燥の違い、冬のお湯手洗いとのコスト比較", "食洗機の消費電力はヒーターを使う洗浄時と温風乾燥時に大きくなります。ヒーターを使わずファンで風を送る送風乾燥や、運転後に扉を少し開けて余熱で乾かす方法なら電気代を抑えやすく、すぐに食器棚へ戻したい冬場は温風乾燥が便利です。また冬の手洗いでは冷水を避けるため給湯器で38〜42℃のお湯を流し続けることが多く、1回30〜40Lの水道量にガス代・給湯電気代が重なります。少量の湯を庫内で循環させる食洗機は使用水量を約2.5〜9Lに絞れるため、光熱費の急増を抑えながら手荒れの原因となる温水・洗剤への接触時間を減らせます。"),
+            ("ワンルームや夜間運転で気をつけたい運転音（dB）と電源タップの扱い", "運転音は約39〜43dBの静音設計モデルから約56〜58dBのモデルまで幅があります。キッチンと寝室に仕切り扉がないワンルームで就寝前に回すなら40dB前後の機種が穏やかです。なおヒーター内蔵で900W〜1,188Wを使う機種は、延長コードの過熱を防ぐため1回路1,500Wの上限を守り、壁面コンセントへ直接接続してください。"),
+        ]),
+        ("食洗機に入れられない食器・調理器具の見分け方", [
+            ("高温洗浄と専用アルカリ洗剤で傷みやすい素材", "食洗機は50℃以上の高温水流と洗浄力の強い専用洗剤で油を落とすため、木製のお椀や菜箸、漆器、金箔・銀彩入りの器、耐熱温度が低いプラスチック保存容器、クリスタルガラスは変形や剥がれの原因になります。またアルミ製の鍋や鉄フライパンも変色・サビが起きるため手洗いが必要です。普段使う茶碗や皿を買い足す際に「食洗機対応」表記のものへ少しずつ揃えていくと、手洗いに残る点数を最小限に減らせます。"),
+        ]),
+    ],
+    "faqs": [
+        ("賃貸アパートの調理台が幅35cmほどしかなくても置ける機種はありますか？", "本体幅約31cmのパーソナル機やミニサイズ機（SOLOTAやラクア mini Plusなど）であれば幅35cm前後のスペースにも収まる可能性があります。ただしコンロの火元から十分な距離（目安15〜30cm以上）が取れるか、排水ホースがシンクに届くか、扉を手前に開いた際に蛇口へ干渉しないかを必ず購入前に実測してください。"),
+        ("普段の手洗い用中性洗剤を数滴だけ入れて運転しても大丈夫ですか？", "台所用の中性洗剤は少量でも庫内で大量の泡が発生し、水漏れやセンサー異常・故障の原因になるため使用できません。必ず発泡を抑えた「食洗機専用洗剤（粉末・ジェル・タブレット）」を指定量だけ投入してください。"),
+        ("カレー皿やグラタン皿は予洗いなしでそのまま入れても綺麗になりますか？", "ご飯粒の乾いたこびりつき、グラタンの焦げ、固形の野菜くずなどはフィルター詰まりや洗い残しにつながるため、ゴムベラやキッチンペーパーで拭うか軽く水で流してからセットするのが基本です。油分そのものは高温水流で落ちるため、スポンジと洗剤でゴシゴシ予洗いする必要はありません。"),
+        ("冬にお湯で手洗いするのと食洗機を使うのでは、光熱費はどちらが高くなりますか？", "自治体の上下水道料金やガス種別（都市ガス・プロパンガス）によって前後しますが、冬場に給湯器でお湯を出しっぱなしにして手洗いするとガス代と水道代がかさみやすく、特にプロパンガス物件では食洗機（水道約2.5〜9L＋電気代1回十数円〜二十数円目安）の方が1回あたりの合計コストを抑えられるケースが多く見られます。"),
+        ("賃貸の退去時に原状回復トラブルにならないための注意点は？", "工事不要のタンク式であれば水栓を触らないため原状回復の工事自体が不要です。設置面の水滴跡や蒸気による壁紙の湿気を防ぐため、本体下に防水マットやステンレスプレートを敷き、排気口の上や背面に十分な空間を空けておくと綺麗な状態を保てます。"),
+    ],
+    "custom_pr_items": [
+        '<li><strong>新生活や一人暮らしの家電・家具をレンタルで試す：</strong><a href="https://px.a8.net/svt/ejp?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" rel="nofollow">かして！どっとこむ（家電・家具レンタル）</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" alt="" /></li>',
+        '<li><strong>姉妹サイト『クラカジ』の関連比較記事：</strong><a href="https://kurakaji.vercel.app/articles/cluster/single-life-dishwasher-necessity.html" target="_blank" rel="noopener">一人暮らしに食洗機は必要？置き場所・水道代の検証コラム</a></li>',
+    ],
+})

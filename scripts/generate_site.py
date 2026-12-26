@@ -295,6 +295,26 @@ img {{ max-width: 100%; height: auto; display: block; }}
   border: 1px solid var(--border);
   width: 100%;
 }}
+.dishwasher-card-grid {{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 18px;
+  align-items: start;
+}}
+.dishwasher-img-box {{
+  background: #fff;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+  padding: 10px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}}
+@media (max-width: 640px) {{
+  .dishwasher-card-grid {{ grid-template-columns: 1fr; }}
+  .dishwasher-img-box {{ max-width: 220px; margin: 0 auto; }}
+}}
 .cta-box {{
   background: var(--primary-light);
   border: 1px solid var(--primary);
@@ -725,7 +745,7 @@ def generate_category_page(cat: dict, cat_products: list, categories: list) -> s
           <p style="margin:4px 0 0;font-size:0.95rem;">家具・収納棚をまとめて探すなら：{AFFILIATE_LINKS["shirai"]}</p>
         </div>"""
 
-    cat_articles = [a for a in MATOME_ARTICLES if a["category"] == cat["slug"]][:5]
+    cat_articles = [a for a in MATOME_ARTICLES if a["category"] == cat["slug"]][:12]
     cat_art_html = "".join(
         f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a></li>'
         for a in cat_articles
@@ -1133,19 +1153,20 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         for a in related_articles
     )
 
-    pr_items = []
-    if article["category"] == "storage":
-        pr_items.append(f"<li><strong>収納家具・ラックを探す：</strong>{AFFILIATE_LINKS['shirai']}</li>")
-    if article["category"] == "kitchen":
-        pr_items.append(f"<li><strong>調理器具の注目アイテム：</strong>{AFFILIATE_LINKS['tobest']}</li>")
-    if article["slug"] in ("sleep-environment", "winter-dry-cold", "petit-gift"):
-        pr_items.append(f"<li><strong>おうち美容・ケアアイテム：</strong>{AFFILIATE_LINKS['wavewave']}</li>")
-    if article["slug"] in ("hitorigurashi-storage", "hitorigurashi-kitchen", "moving-essentials"):
-        pr_items.append(f"<li><strong>家電・家具をレンタルで揃える：</strong>{AFFILIATE_LINKS['kasite']}</li>")
-        pr_items.append(f"<li><strong>初期費用を抑えた一人暮らし物件：</strong>{AFFILIATE_LINKS['xross_oneroom']} / {AFFILIATE_LINKS['xross_house']}</li>")
-    if article["category"] == "interior" or article["slug"] in ("living-table-organization", "sleep-environment", "hobby-room"):
-        pr_items.append(f"<li><strong>ラグ・カーテン・おしゃれインテリア：</strong>{AFFILIATE_LINKS['cucan']} / {AFFILIATE_LINKS['indoorplus']} / {AFFILIATE_LINKS['acex']}</li>")
-    pr_items.append(f"<li><strong>幅広い日用品・雑貨を比較する：</strong>{AFFILIATE_LINKS['rakuten']}</li>")
+    pr_items = list(article["custom_pr_items"]) if "custom_pr_items" in article else []
+    if "custom_pr_items" not in article:
+        if article["category"] == "storage":
+            pr_items.append(f"<li><strong>収納家具・ラックを探す：</strong>{AFFILIATE_LINKS['shirai']}</li>")
+        if article["category"] == "kitchen":
+            pr_items.append(f"<li><strong>調理器具の注目アイテム：</strong>{AFFILIATE_LINKS['tobest']}</li>")
+        if article["slug"] in ("sleep-environment", "winter-dry-cold", "petit-gift"):
+            pr_items.append(f"<li><strong>おうち美容・ケアアイテム：</strong>{AFFILIATE_LINKS['wavewave']}</li>")
+        if article["slug"] in ("hitorigurashi-storage", "hitorigurashi-kitchen", "moving-essentials"):
+            pr_items.append(f"<li><strong>家電・家具をレンタルで揃える：</strong>{AFFILIATE_LINKS['kasite']}</li>")
+            pr_items.append(f"<li><strong>初期費用を抑えた一人暮らし物件：</strong>{AFFILIATE_LINKS['xross_oneroom']} / {AFFILIATE_LINKS['xross_house']}</li>")
+        if article["category"] == "interior" or article["slug"] in ("living-table-organization", "sleep-environment", "hobby-room"):
+            pr_items.append(f"<li><strong>ラグ・カーテン・おしゃれインテリア：</strong>{AFFILIATE_LINKS['cucan']} / {AFFILIATE_LINKS['indoorplus']} / {AFFILIATE_LINKS['acex']}</li>")
+        pr_items.append(f"<li><strong>幅広い日用品・雑貨を比較する：</strong>{AFFILIATE_LINKS['rakuten']}</li>")
     pr_links_html = f"""
         <section>
           <h2 class="section-title">関連ショップ・参考リンク（PR）</h2>
@@ -1186,14 +1207,26 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
           </div>
         </section>"""
 
-    conclusion_and_compare_html = f"""
+    if "custom_conclusion_html" in article:
+        conclusion_and_compare_html = article["custom_conclusion_html"]
+    else:
+        conclusion_and_compare_html = f"""
         <div class="conclusion-box">
           <strong>【結論】{esc(short_art)}のポイント</strong>
           <p style="margin:0;">{esc(article['description'])} 「{esc(kw_main)}」を軸に、自宅のスペースと用途に合うアイテムから選ぶのが{esc(short_art)}で失敗しない近道です。</p>
         </div>
         {compare_table_section}"""
 
+    lead_extra_html = "".join(f"<p>{esc(lp)}</p>" for lp in article.get("lead_paragraphs", []))
     extra_html = article.get("extra_html", "")
+    after_sections_html = ""
+    for h2_title, sub_items in article.get("sections_after_extra", []):
+        sub_html = "".join(
+            f"<h3>{esc(h3_title)}</h3><p>{esc(para)}</p>"
+            for h3_title, para in sub_items
+        )
+        after_sections_html += f'<section><h2 class="section-title">{esc(h2_title)}</h2>{sub_html}</section>'
+    prod_grid_heading = article.get("prod_grid_heading") or f"{short_art}に合うアイテム一覧"
 
     body = f"""
     <div class="container">
@@ -1206,13 +1239,15 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         </header>
 
         <p>{esc(article['description'])}</p>
+        {lead_extra_html}
 
         {conclusion_and_compare_html}
 
         {sections_html}
         {extra_html}
+        {after_sections_html}
 
-        {f'<section class="section"><h2 class="section-title">{esc(short_art)}に合うアイテム一覧</h2><div class="grid">{prod_cards}</div></section>' if prod_cards else ''}
+        {f'<section class="section"><h2 class="section-title">{esc(prod_grid_heading)}</h2><div class="grid">{prod_cards}</div></section>' if prod_cards else ''}
 
         <section>
           <h2 class="section-title">よくある質問（FAQ）</h2>
@@ -1263,7 +1298,7 @@ def generate_matome_page(article: dict, products: list, categories: list) -> str
         canonical_path=f"/articles/{article['slug']}/",
         body_html=body,
         categories=categories,
-        og_image=matched[0]["image"] if matched else "",
+        og_image=article.get("og_image") or (matched[0]["image"] if matched else ""),
         og_type="article",
         json_ld_list=[article_ld, faq_ld, breadcrumb_ld(crumbs)],
     )
