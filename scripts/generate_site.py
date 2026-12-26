@@ -28,7 +28,7 @@ TODAY_ISO = datetime.now().strftime("%Y-%m-%d")
 
 AFFILIATE_LINKS = {
     "shirai": '<a href="https://px.a8.net/svt/ejp?a8mat=4B89KS+9H3DEA+4D8Q+5YZ77" rel="nofollow">SHIRAI STORE</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B89KS+9H3DEA+4D8Q+5YZ77" alt="" />',
-    "rakuten": '<a href="//af.moshimo.com/af/c/click?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">楽天市場</a><img src="//i.moshimo.com/af/i/impression?a_id=5978901&p_id=54&pc_id=54&pl_id=27088" width="1" height="1" style="border:none;" alt="" />',
+    "rakuten": '<a href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2F&amp;m=https%3A%2F%2Fwww.rakuten.co.jp%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場</a>',
     "tobest": '<a href="//af.moshimo.com/af/c/click?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">TOBEST COOKER｜ゼロフライパン</a><img src="//i.moshimo.com/af/i/impression?a_id=5978904&p_id=7934&pc_id=22863&pl_id=100354" width="1" height="1" style="border:none;" alt="" />',
     "wavewave": '<a href="//af.moshimo.com/af/c/click?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" rel="nofollow" referrerpolicy="no-referrer-when-downgrade">WAVEWAVE｜Radiant Graceハイブリッド光美容器特別セット</a><img src="//i.moshimo.com/af/i/impression?a_id=5978905&p_id=7743&pc_id=22271&pl_id=99008" width="1" height="1" style="border:none;" alt="" />',
     "kasite": '<a href="https://px.a8.net/svt/ejp?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" rel="nofollow">かして！どっとこむ（家電・家具レンタル）</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGR8W+9C8NE+3F2U+5YJRM" alt="" />',
