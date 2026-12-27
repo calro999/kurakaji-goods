@@ -1285,3 +1285,143 @@ MATOME_ARTICLES.append({
         '<li><strong>姉妹サイト『クラカジ』の関連比較記事：</strong><a href="https://kurakaji.vercel.app/articles/cluster/single-life-dishwasher-necessity.html" target="_blank" rel="noopener">一人暮らしに食洗機は必要？置き場所・水道代の検証コラム</a></li>',
     ],
 })
+
+MATOME_ARTICLES.append({
+    "slug": "heated-vest-ranking-guide",
+    "title": "洗える電熱ベストの選び方とジャンル別おすすめランキング5選",
+    "category": "seasonal",
+    "category_label": "季節対策・防災",
+    "published_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "description": "モバイルバッテリー対応・洗濯可否・裏起毛やインナー向け薄手ニットなど、電熱ベストを電源・お手入れ・用途別に分析し、日常使いしやすい5モデルをランキング形式で比較します。",
+    "lead": "寒い朝の通勤や在宅ワーク中、暖房を強めても背中や肩まわりが冷えてつらいと感じることはありませんか。電熱ベストは電源方式や洗濯可否、生地の厚みを押さえて選べば、手持ちのモバイルバッテリーで手軽に体を温められます。",
+    "sections": [
+        ("電熱ベストのジャンル分けと分析軸（電源・洗濯・素材）", [
+            ("電源タイプは「市販USBモバイルバッテリー対応」が主流", "電熱ベストの電源は、大きく分けて「市販のUSB Type-Aモバイルバッテリー（5V/2A以上）を使うタイプ」と「専用バッテリーを使うタイプ」に分かれます。日常の通勤や室内利用では、スマホ充電と兼用しやすいUSBモバイルバッテリー対応モデルが扱いやすく、バッテリー別売りのウェア単体なら初期費用も抑えられます。"),
+            ("洗える・洗えないの違いと洗濯時の注意点", "汗や皮脂が気になるインナー用途では、洗濯可否の確認が欠かせません。今回取り上げるモデルは、バッテリーを外してUSB端子に防水キャップを付ける（またはポケットに収納する）ことで「洗濯機洗いOK」または「手洗いOK」に対応しています。乾燥機や漂白剤の使用は断線の原因になるため避けてください。"),
+            ("裏起毛・撥水アウター型と薄手ニット・インナー型の使い分け", "コートの下に着込むなら、着ぶくれしにくい薄手のニット生地やVネック切替ができるインナー型が向いています。一方、犬の散歩やアウトドア、自転車通勤でアウターとして羽織るなら、撥水加工や中綿入りのアウトドア型が風を通しにくく快適です。"),
+        ]),
+    ],
+    "extra_html": """
+        <section class="card" style="margin-top:24px;">
+          <h2>電熱ベスト ジャンル別比較一覧表</h2>
+          <div class="table-wrap" style="overflow-x:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>順位</th>
+                  <th>メーカー・商品名</th>
+                  <th>電源タイプ</th>
+                  <th>洗濯可否</th>
+                  <th>特徴・向く用途</th>
+                  <th>楽天市場</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1位</td>
+                  <td>アイリスオーヤマ HW-01OD</td>
+                  <td>USB（5V/2A以上・別売）</td>
+                  <td>洗濯機OK</td>
+                  <td>撥水加工・4段階調節・アウトドア</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01OD%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01OD%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td>2位</td>
+                  <td>山善 ニットヒートベスト YNHV-2024</td>
+                  <td>USB（5V/2A・別売）</td>
+                  <td>手洗いOK</td>
+                  <td>薄手ニット・背中＆腰2箇所・室内</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25B1%25E5%2596%2584%2520YNHV-2024%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25B1%25E5%2596%2584%2520YNHV-2024%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td>3位</td>
+                  <td>ラドウェザー 電熱ベスト</td>
+                  <td>USB（別売/セット有）</td>
+                  <td>手洗いOK</td>
+                  <td>多箇所発熱・3段階調節・通勤</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25B6%25E3%2583%25BC%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25B6%25E3%2583%25BC%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td>4位</td>
+                  <td>アイリスオーヤマ ウィメンズインナーベスト HW-01W</td>
+                  <td>USB（5V/2A以上・別売）</td>
+                  <td>洗濯機OK</td>
+                  <td>レディース・Vネック切替・軽量</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01W%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01W%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+                <tr>
+                  <td>5位</td>
+                  <td>広電（KODEN）USB電熱ベスト</td>
+                  <td>USB（別売）</td>
+                  <td>手洗いOK</td>
+                  <td>シンプル操作・3段階調節・普段使い</td>
+                  <td><a class="btn btn-primary" style="padding:6px 10px;font-size:0.8rem;white-space:nowrap;" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%2583%25E9%259B%25BB%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%2583%25E9%259B%25BB%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で見る</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:24px;">
+          <h2>日常使い・洗濯のしやすさで選んだ電熱ベストランキング5選</h2>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:18px 0;background:#fff;">
+            <span class="badge">1位｜洗濯機OK・撥水アウトドア</span>
+            <h3 style="margin:6px 0 12px;">1. アイリスオーヤマ ヒートウェアアウトドアベスト HW-01OD</h3>
+            <p>カーボンナノチューブヒーターを採用し、スイッチを入れてから素早く均一に温まるモデルです。市販のUSBモバイルバッテリー（5V/2A以上）に対応し、4段階の温度調節が可能。表地には撥水加工が施されているため小雨や雪の日の外出にも使いやすく、バッテリーを外せば洗濯機で丸洗いできる点が日常使いで高く評価できます。</p>
+            <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+              <li>消費電力：10W ／ サイズ展開：S・M・L・LL ／ カラー：ブラック・ネイビー</li>
+              <li>実売目安：8,000円〜16,000円前後（バッテリー有無により変動）</li>
+            </ul>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01OD%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01OD%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              <a class="btn" style="background:#232f3e;color:#fff;border:1px solid #232f3e;" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%83%AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%20HW-01OD&amp;tag=mattan0290c-22" target="_blank" rel="noopener noreferrer sponsored">Amazonで同じ商品を探す</a>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:18px 0;background:#fff;">
+            <span class="badge">2位｜薄手ニット・室内＆オフィス向け</span>
+            <h3 style="margin:6px 0 12px;">2. 山善（YAMAZEN）ニットヒートベスト YNHV-2024</h3>
+            <p>アクリル・ポリエステル・ナイロン・毛を混紡した薄手ニット生地を採用し、ジャケットやコートの下に着ても着ぶくれしにくいインナー向けモデルです。背中と腰の2箇所に発熱線を内蔵し、電源スイッチの色で高温（約45℃）・中温（約40℃）・低温（約35℃）の3段階を一目で判別できます。バッテリーを外せば手洗い可能です。</p>
+            <ul style="font-size:0.9rem;padding-left:18px;margin:8px 0 14px;">
+              <li>電源：USB Type-A（5V/2A・別売） ／ 発熱時間目安（5,000mAh）：低温約5時間30分</li>
+              <li>実売目安：4,900円〜7,800円前後</li>
+            </ul>
+            <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25B1%25E5%2596%2584%2520YNHV-2024%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B1%25B1%25E5%2596%2584%2520YNHV-2024%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:18px 0;background:#fff;">
+            <span class="badge">3位｜多箇所発熱・コスパ重視</span>
+            <h3 style="margin:6px 0 12px;">3. ラドウェザー（LAD WEATHER）電熱ベスト</h3>
+            <p>アウトドアブランドとして展開されているUSB給電式の電熱ベストです。首元・背中・腹部など複数エリアをカバーする設計と3段階の温度調節を備え、通勤からキャンプまで幅広く使えます。バッテリーを取り外しての手洗いに対応しています。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25B6%25E3%2583%25BC%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A9%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25B6%25E3%2583%25BC%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              <a class="btn" style="background:#232f3e;color:#fff;border:1px solid #232f3e;" href="https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%89%E3%82%A6%E3%82%A7%E3%82%B6%E3%83%BC%20%E9%9B%BB%25E7%2586%25B1%E3%83%99%E3%82%B9%E3%83%88&amp;tag=mattan0290c-22" target="_blank" rel="noopener noreferrer sponsored">Amazonで同じ商品を探す</a>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:18px 0;background:#fff;">
+            <span class="badge">4位｜レディース・Vネック対応</span>
+            <h3 style="margin:6px 0 12px;">4. アイリスオーヤマ ヒートウェアウィメンズインナーベスト HW-01W</h3>
+            <p>女性の体型に合わせたシルエットと、アウターの襟元から見えにくいVネック切替仕様を備えたインナーベストです。カーボンナノチューブヒーターによる4段階の温度調節と、バッテリーを外しての洗濯機洗いに対応しています。</p>
+            <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01W%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25A4%25E3%2583%25AA%25E3%2582%25B9%25E3%2582%25AA%25E3%2583%25BC%25E3%2583%25A4%25E3%2583%259E%2520HW-01W%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:18px 0;background:#fff;">
+            <span class="badge">5位｜シンプル操作・普段使い</span>
+            <h3 style="margin:6px 0 12px;">5. 広電（KODEN）USB電熱ベスト</h3>
+            <p>電気毛布や暖房器具を手掛ける広電のUSB給電式電熱ベストです。3段階の温度切り替えで操作がわかりやすく、手洗いによるお手入れにも対応しているため、室内での冷え対策用として導入しやすい1着です。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <a class="btn btn-primary" href="https://hb.afl.rakuten.co.jp/hgc/54d2a438.4bc4abc2.54d2a439.aa1be583/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%2583%25E9%259B%25BB%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25BA%2583%25E9%259B%25BB%2520%25E9%259B%25BB%25E7%2586%25B1%25E3%2583%2599%25E3%2582%25B9%25E3%2583%2588%2F" target="_blank" rel="noopener noreferrer sponsored">楽天市場で詳細を見る</a>
+              <a class="btn" style="background:#232f3e;color:#fff;border:1px solid #232f3e;" href="https://www.amazon.co.jp/s?k=%E5%BA%83%E9%9B%BB%20%E9%9B%BB%E7%86%B1%E3%83%99%E3%82%B9%E3%83%88&amp;tag=mattan0290c-22" target="_blank" rel="noopener noreferrer sponsored">Amazonで同じ商品を探す</a>
+            </div>
+          </div>
+        </section>
+    """,
+    "sections_after_extra": [],
+    "faqs": [
+        ("手持ちのスマホ用モバイルバッテリーでも電熱ベストは動きますか？", "出力が5V/2A以上のUSB Type-Aポートを備えた市販モバイルバッテリーであれば多くのUSB対応モデルで使用できます。ただし急速充電専用ポート（PDなど）では動作しない場合があるため、各商品の対応規格を確認してください。"),
+        ("電熱ベストを洗濯機で洗うときの注意点は？", "必ずバッテリーを取り外し、USBケーブルの端子に付属の防水キャップを装着（またはポケット内に収納してファスナーを閉じる）したうえで洗濯ネットに入れて洗ってください。乾燥機の使用は避け、陰干しで完全に乾かしてから通電します。"),
+    ],
+})
